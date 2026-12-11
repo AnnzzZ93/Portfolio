@@ -1,0 +1,2887 @@
+<!DOCTYPE html><html lang="en" data-lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yixuan Zhou (Ann) — Product Designer</title>
+<meta name="description" content="Portfolio of Yixuan Zhou (Ann), product, service and brand designer. Glasgow School of Art.">
+<link rel="icon" type="image/png" href="assets/logo/logo2.png">
+<!--
+  ============================================================================
+  维护说明（改文字 / 换图 / 加项目，主要看本文件 <script> 顶部的 DATA 数据区）
+  ----------------------------------------------------------------------------
+  1. 改个人信息、简介、联系方式：直接在下方 DATA.hero / DATA.about / DATA.contact 里改。
+  2. 改某个项目：在 DATA.projects 数组里找到对应项，改 title / body / meta / stages。
+  3. 新增一个项目：复制 projects 里任意一整项，粘贴到数组末尾，改 id、cat、文字与图片即可；
+     图片先放到本地后，用「编辑模式」在网页里点图替换，或把新图链接填到 stages 的 src。
+  4. 图片比例 / 布局：stage.layout 可选 solo（单图）、grid-2、grid-3、wall（照片墙，桌面 4 列 /
+     移动 2 列、等尺寸不裁切）、slider（双图轮播）、product（产品页）；
+     图框 frame 可选 cover（铺满裁切）/ contain（完整显示）；ratio 可选 r-16x9 / r-3x2 /
+     r-4x3 / r-4x5 / r-1x1。
+  6. 视频：item.type="video"。url=托管直链（YouTube 或 .mp4/.webm 直链，可随站点部署）；
+     local=上传到本机 IndexedDB 的文件 key（仅当前浏览器可见，正式部署前请换成 url 直链）；
+     thumb=封面，capEn/capZh=封面下方灰色小字简介。
+  7. PDF：item.type="pdf"。src=托管直链（pdf.js 站内翻页阅读，不下载）；poster=封面缩略图；
+     localPdf=本机上传的 PDF（同样只在本机可见）。
+  5. 网页内临时改：打开页面后点右下角「编辑」，可直接点文字修改、点图片换本地图；改动存在
+     本机浏览器，可用「导出 HTML」保存成新文件。注意：浏览器内改动不会自动写回这份源码。
+  ============================================================================
+-->
+<style>
+  @font-face{font-family:'Montserrat';src:url('assets/fonts/montserrat-bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap;}
+  @font-face{font-family:'Montserrat';src:url('assets/fonts/montserrat-extra-bold.ttf') format('truetype');font-weight:800;font-style:normal;font-display:swap;}
+  @font-face{font-family:'Barlow';src:url('assets/fonts/barlow-regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap;}
+  @font-face{font-family:'Barlow';src:url('assets/fonts/barlow-medium.ttf') format('truetype');font-weight:500;font-style:normal;font-display:swap;}
+  @font-face{font-family:'Barlow';src:url('assets/fonts/barlow-semi-bold.ttf') format('truetype');font-weight:600;font-style:normal;font-display:swap;}
+  @font-face{font-family:'Barlow';src:url('assets/fonts/barlow-bold.ttf') format('truetype');font-weight:700;font-style:normal;font-display:swap;}
+  @font-face{font-family:'Source Han Sans SC VF';src:url('assets/fonts/source-han-sans-sc-vf.woff2') format('woff2');font-weight:300 900;font-style:normal;font-display:swap;}
+
+  :root{
+    --ink:#0A0A0A; --paper:#FFFFFF; --grey:#767674; --grey-2:#9B9B99; --line:#E4E4E2; --soft:#F5F5F3;
+    --pad:56px; --maxw:1320px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    background:var(--paper);color:var(--ink);
+    font-family:'Barlow','Source Han Sans SC VF',Arial,sans-serif;
+    font-size:16.5px;line-height:1.65;font-weight:400;
+    -webkit-font-smoothing:antialiased;
+  }
+  html[data-lang="en"] .zh{display:none;}
+  html[data-lang="zh"] .en{display:none;}
+  html[data-lang="zh"] body{font-family:'Source Han Sans SC VF','Barlow',Arial,sans-serif;line-height:1.85;}
+  .zh{font-family:'Source Han Sans SC VF','Barlow',Arial,sans-serif;}
+  a{color:inherit;}
+  img{display:block;max-width:100%;}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad);}
+
+  .label{font-size:10.5px;letter-spacing:.4px;color:var(--grey);font-weight:600;}
+  .label-ink{color:var(--ink);}
+  .name{font-family:'Montserrat',Arial,sans-serif;font-weight:800;font-size:132px;line-height:.86;letter-spacing:-6px;}
+  .h-sec{font-family:'Montserrat',Arial,sans-serif;font-weight:800;font-size:64px;line-height:.95;letter-spacing:-3px;}
+  .h-proj{font-family:'Montserrat',Arial,sans-serif;font-weight:800;font-size:44px;line-height:1.04;letter-spacing:-2px;}
+  .h-proj .zh{font-family:'Source Han Sans SC VF',Arial,sans-serif;font-weight:700;font-size:38px;letter-spacing:0;}
+  .lead{font-size:26px;line-height:1.45;letter-spacing:-.2px;}
+  .body{font-size:16.5px;color:#2E2E2C;}
+  .body p+p{margin-top:14px;}
+  .cap{font-size:10.5px;letter-spacing:.3px;color:var(--grey-2);line-height:1.5;}
+  .cap:empty{display:none;}   /* 没有文字的图注不占位（含上下外边距） */
+
+  /* header */
+  .top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  .top-in{max-width:var(--maxw);margin:0 auto;padding:0 var(--pad);height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px;}
+  .logo{display:inline-flex;align-items:center;gap:11px;font-family:'Montserrat',Arial,sans-serif;font-weight:800;font-size:16px;letter-spacing:.2px;text-decoration:none;white-space:nowrap;color:var(--ink);}
+  .logo-mark{display:block;height:36px;width:auto;flex:none;}
+  .logo-name{white-space:nowrap;}
+  .logo-name .en{font-family:'Montserrat',Arial,sans-serif;font-weight:800;font-size:16px;letter-spacing:.2px;}
+  .logo-name .ann{font-family:'Barlow',Arial,sans-serif;font-weight:600;font-size:.62em;letter-spacing:.4px;color:var(--grey);margin-left:5px;}
+  .logo-name .zh{font-family:'Source Han Sans SC VF','Barlow',Arial,sans-serif;font-weight:700;font-size:17px;letter-spacing:1px;}
+  .top-nav{display:flex;gap:58px;margin-left:44px;margin-right:auto;}
+  .top-nav a{position:relative;display:inline-flex;align-items:center;text-decoration:none;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;font-weight:500;color:var(--ink);padding:3px 0;}
+  .top-nav a::after{content:"";position:absolute;left:50%;bottom:-9px;width:5px;height:5px;border-radius:50%;background:var(--ink);transform:translateX(-50%) scale(0);transition:transform .22s ease;}
+  .top-nav a.active::after{transform:translateX(-50%) scale(1);}
+  .top-nav a i{font-style:normal;color:var(--grey-2);margin-right:6px;font-size:9.5px;}
+  .lang{display:flex;align-items:center;gap:7px;font-size:10.5px;letter-spacing:1.3px;text-transform:uppercase;}
+  .lang button{background:none;border:0;padding:0 0 2px;font:inherit;color:var(--grey-2);cursor:pointer;letter-spacing:1.3px;}
+  .lang button.on{color:var(--ink);font-weight:600;border-bottom:1px solid var(--ink);}
+  .lang .sep{color:#CFCFCD;}
+
+  /* hero（现仅名字展示） */
+  .hero{padding-top:48px;padding-bottom:40px;}
+  .hero-nameonly{padding-top:10px;}
+  .hero-top{display:flex;justify-content:space-between;gap:20px;padding-bottom:18px;border-bottom:1px solid var(--ink);}
+  .hero-main{display:grid;grid-template-columns:1fr 260px;gap:48px;align-items:start;margin-top:34px;}
+  .portrait .frame{width:260px;height:316px;overflow:hidden;background:var(--soft);}
+  .portrait img{width:100%;height:100%;object-fit:cover;object-position:center 20%;filter:grayscale(100%) contrast(1.03);}
+  .hero-lower{display:grid;grid-template-columns:1.15fr .85fr;gap:72px;margin-top:44px;}
+  .statement .lead{max-width:560px;}
+  .statement .body{margin-top:18px;max-width:540px;color:#3A3A38;}
+  .facts{border-top:1px solid var(--line);}
+  .fact{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--line);font-size:12.5px;}
+  .fact .k{color:var(--grey-2);font-size:10px;letter-spacing:.3px;padding-top:3px;white-space:nowrap;}
+  .fact .v{text-align:right;font-weight:500;}
+
+  /* section head */
+  .sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding-bottom:16px;border-bottom:1px solid var(--ink);}
+  .sec-note{font-size:11.5px;letter-spacing:.3px;color:var(--grey);}
+
+  /* filter */
+  .filters{display:flex;flex-wrap:wrap;gap:10px;padding:18px 0 0;}
+  .chip{
+    appearance:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+    font-family:inherit;font-size:12px;letter-spacing:.6px;line-height:1;
+    padding:12px 16px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;
+    transition:background .18s ease,color .18s ease,border-color .18s ease;
+  }
+  .chip b{font-weight:600;font-size:10px;letter-spacing:1px;color:var(--grey-2);}
+  .chip:hover{border-color:var(--ink);}
+  .chip.on{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .chip.on b{color:#BDBDBB;}
+
+  /* entries */
+  .work{padding-top:26px;}
+  .entry{padding:64px 0 0;margin-top:64px;border-top:1px solid var(--line);}
+  .entry:first-of-type{border-top:0;}
+  .e-head{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:baseline;}
+  .e-no{font-size:10.5px;letter-spacing:2px;color:var(--grey-2);font-weight:600;}
+  .e-cat{font-size:10.5px;letter-spacing:.4px;color:var(--grey);font-weight:600;}
+  .e-meta-r{font-size:10.5px;letter-spacing:.3px;color:var(--grey-2);text-align:right;}
+  .e-title{margin-top:16px;max-width:940px;}
+  .e-sum{margin-top:12px;font-size:19px;line-height:1.5;color:#4A4A48;max-width:720px;}
+
+  /* media */
+  .media{margin-top:34px;}
+  .frame{position:relative;overflow:hidden;border:1px solid var(--line);background:#fff;min-height:0;min-width:0;}
+  .frame img{width:100%;height:100%;display:block;}
+  .frame--open{border:0;}
+  .pdf-open{position:absolute;right:12px;bottom:12px;display:inline-flex;align-items:center;gap:6px;padding:8px 12px;background:rgba(20,20,19,.82);color:#fff;text-decoration:none;font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;font-weight:600;border:0;font-family:inherit;cursor:pointer;}
+  .pdf-open:hover{background:var(--ink);}
+  .pdf-open-ic{font-size:12px;line-height:1;}
+  .frame--cover img{object-fit:cover;}
+  .frame--contain img{object-fit:contain;}
+  .frame--free{aspect-ratio:auto;}
+  .frame--free img{height:auto;object-fit:contain;}
+  .fig--narrow{max-width:700px;margin-left:auto;margin-right:auto;}
+  .frame--open{border:0;}
+
+  /* 可放大图片：非编辑态显示放大镜光标与角标 */
+  img.zoom-img{cursor:zoom-in;}
+  .frame:has(img.zoom-img)::after{content:"＋";position:absolute;top:10px;right:10px;width:30px;height:30px;display:flex;align-items:center;justify-content:center;background:rgba(20,20,19,.72);color:#fff;font-size:16px;line-height:1;opacity:0;transition:opacity .18s;pointer-events:none;}
+  .frame:has(img.zoom-img):hover::after{opacity:1;}
+  body.editing .frame:has(img.zoom-img)::after{display:none;}
+
+  /* 灯箱 */
+  .lightbox{position:fixed;inset:0;z-index:999;background:rgba(15,15,15,.92);display:none;}
+  .lightbox.open{display:flex;flex-direction:column;}
+  .lb-scroll{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;padding:26px 18px 18px;display:flex;align-items:center;justify-content:center;touch-action:pan-x pan-y;}
+  .lb-scroll.lb-draggable{cursor:grab;}
+  .lb-scroll.lb-dragging{cursor:grabbing;}
+  .lb-scroll img{display:block;max-width:96vw;max-height:88vh;width:auto;height:auto;object-fit:contain;flex:none;user-select:none;-webkit-user-drag:none;}
+  .lb-scroll img.lb-wide{max-width:none;max-height:80vh;height:80vh;width:auto;}
+  .lb-hint{position:absolute;left:50%;bottom:52px;transform:translateX(-50%);color:rgba(255,255,255,.75);font-size:11px;letter-spacing:.6px;pointer-events:none;white-space:nowrap;}
+  .lb-close{position:absolute;top:14px;right:16px;width:42px;height:42px;border:1px solid rgba(255,255,255,.55);background:transparent;color:#fff;font-size:22px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;}
+  .lb-close:hover{background:#fff;color:#111;}
+  .lb-cap{color:rgba(255,255,255,.72);font-size:12px;letter-spacing:.4px;text-align:center;padding:0 18px 12px;}
+
+  .r-16x9{--ar:1.7778;aspect-ratio:16/9;}
+  .r-3x2{--ar:1.5;aspect-ratio:3/2;}
+  .r-4x3{--ar:1.3333;aspect-ratio:4/3;}
+  .r-4x5{--ar:0.8;aspect-ratio:4/5;}
+  .r-1x1{--ar:1;aspect-ratio:1/1;}
+  .r-a4l{--ar:1.4142;aspect-ratio:1.414/1;}
+
+  /* video card */
+  .vid-a{position:relative;display:block;height:100%;}
+  .vid-a img{width:100%;height:100%;object-fit:cover;display:block;}
+  .vid-blank{display:block;width:100%;height:100%;background:#141412;}
+  .vid-play{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;border:1px solid rgba(255,255,255,.55);background:rgba(10,10,10,.32);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;line-height:1;transition:background .25s ease,transform .25s ease;}
+  .vid-a:hover .vid-play{background:rgba(10,10,10,.7);transform:scale(1.06);}
+  .vid-a.playing .vid-play{display:none;}
+  .vid-file{position:relative;}
+  .vid-empty{display:none;}
+  body.editing .vid-empty{display:block;}
+  .vid-empty .frame{display:flex;align-items:center;justify-content:center;border-style:dashed;color:var(--grey);font-size:10px;letter-spacing:.3px;background:#FAFAF9;}
+
+  /* inline pdf preview */
+  .pdf-note{padding:28px 0;text-align:center;font-size:12px;color:var(--grey);}
+  .m-grid{display:grid;gap:20px;margin-top:20px;}
+  .m-grid--2{grid-template-columns:repeat(2,1fr);}
+  .m-grid--3{grid-template-columns:repeat(3,1fr);}
+  /* partners：合作伙伴 logo 一行排开，等高、完整显示 */
+  .m-partners{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:20px;align-items:center;}
+  .m-partners figure{margin:0;min-width:0;display:flex;flex-direction:column;align-items:center;}
+  .m-partners .frame{border:0;background:transparent;width:100%;display:flex;align-items:center;justify-content:center;}
+  .m-partners .frame img{width:100%;height:100%;object-fit:contain;}
+  .m-partners .cap{margin-top:10px;text-align:center;}
+  .m-partners .cap:empty{display:none;}
+  @media (max-width:880px){ .m-partners{grid-template-columns:repeat(3,1fr);gap:16px;} }
+  @media (max-width:600px){ .m-partners{grid-template-columns:repeat(2,1fr);gap:12px;} }
+  figcaption{margin-top:10px;}
+
+  /* ---- Photo wall 照片墙：等尺寸多列网格，全部同屏平铺、不裁切、无轮播 ---- */
+  .m-wall{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 16px;margin-top:0;}
+  .m-wall>figure{margin:0;}
+  .m-wall .frame,.m-wall .frame--free{aspect-ratio:3/2;background:#fff;}
+  .m-wall .cap{margin-top:6px;font-size:10px;letter-spacing:.2px;line-height:1.45;}
+  .m-wall .rs-handle{width:16px;height:16px;}
+
+  /* ---- 内嵌视频播放器 ---- */
+  .vid-el{display:block;width:100%;height:100%;object-fit:contain;background:#141412;}
+  body.editing .frame .vid-el,body.editing .frame .vid-a{pointer-events:none;}
+  .vid-a{cursor:pointer;}
+  .vid-hit{position:absolute;inset:0;z-index:3;display:block;width:100%;height:100%;background:none;border:0;padding:0;cursor:pointer;}
+  .vid-note{position:absolute;left:0;right:0;bottom:0;padding:8px 10px;background:rgba(10,10,10,.72);color:#fff;font-size:10px;letter-spacing:.2px;line-height:1.4;}
+  .vid-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;background:#141412;color:#B9B9B6;font-size:11px;line-height:1.5;}
+  .vid-iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  /* 视频跨列放大：桌面三列时跨前两列，左缘对齐首图、右缘对齐第二图；窄屏回退整行 */
+  .m-grid--3 .span-2{grid-column:span 2;}
+  .m-grid--2 .span-2{grid-column:span 2;}
+  .m-grid--3 .span-3{grid-column:span 3;}
+  @media (max-width:600px){ .m-grid--3 .span-2,.m-grid--2 .span-2,.m-grid--3 .span-3{grid-column:auto;} }
+  /* YouTube 外链入口：封面态显示，开始播放后隐藏以免遮挡播放器 */
+  .vid-yt-link{position:absolute;top:12px;right:12px;z-index:4;display:inline-flex;align-items:center;gap:6px;padding:8px 12px;background:rgba(20,20,19,.82);color:#fff;text-decoration:none;font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:600;font-family:inherit;line-height:1;transition:background .18s ease;}
+  .vid-yt-link:hover{background:var(--ink);}
+  .frame:has(.vid-a[data-playing="1"]) .vid-yt-link{display:none;}
+  body.editing .vid-yt-link{display:none;}
+
+  /* ---- 站内 PDF 阅读器（覆盖层，无下载入口） ---- */
+  .pdfrd{position:fixed;inset:0;z-index:900;background:rgba(10,10,10,.985);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:none;flex-direction:column;}
+  .pdfrd.open{display:flex;}
+  .pdfrd-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:10px 16px;border-bottom:1px solid rgba(255,255,255,.14);color:#fff;}
+  .pdfrd-title{font-size:11px;letter-spacing:1.3px;text-transform:uppercase;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:44vw;}
+  .pdfrd-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;}
+  .pdfrd-b{display:inline-flex;align-items:center;justify-content:center;min-width:34px;height:30px;padding:0 10px;background:transparent;border:1px solid rgba(255,255,255,.32);color:#fff;font-family:inherit;font-size:11px;letter-spacing:.6px;cursor:pointer;}
+  .pdfrd-b:hover{background:#fff;color:#0A0A0A;border-color:#fff;}
+  .pdfrd-b:disabled{opacity:.3;cursor:default;}
+  .pdfrd-page,.pdfrd-zoom{font-size:11px;letter-spacing:1px;color:#D6D6D3;min-width:62px;text-align:center;}
+  .pdfrd-body{flex:1;overflow:auto;padding:20px;display:flex;align-items:center;justify-content:center;-webkit-overflow-scrolling:touch;}
+  .pdfrd-body canvas{display:block;background:#fff;box-shadow:0 8px 34px rgba(0,0,0,.55);}
+  .pdfrd-note{color:#D6D6D3;font-size:12px;padding:40px 0;text-align:center;}
+
+  /* duo outcome: auto model slider + manual usage slider */
+  .duo{align-items:start;}
+  .duo-col{min-width:0;}
+
+  /* product outcome: three views + main render + usage slider */
+  .product{align-items:start;}
+  .prod-col{min-width:0;}
+  .prod-col--media{min-width:0;}
+  .prod-showcase{display:grid;grid-template-columns:92px 1fr;gap:14px;align-items:start;}
+  .prod-showcase .prod-views{display:flex;flex-direction:column;gap:12px;}
+  .prod-showcase .prod-main{min-width:0;}
+  .pv{position:relative;aspect-ratio:1/1;overflow:hidden;background:transparent;}
+  .pv img{width:100%;height:100%;object-fit:contain;}
+  .pv-del{display:none;position:absolute;top:2px;right:2px;width:20px;height:20px;padding:0;line-height:1;font-size:12px;}
+  body.editing .pv-del{display:flex;align-items:center;justify-content:center;}
+  .pv-add{display:none;}
+  body.editing .pv-add{display:flex;align-items:center;justify-content:center;padding:6px 0;}
+  .pv-tools{display:none;align-items:center;gap:4px;}
+  body.editing .pv-tools{display:flex;}
+  .pv-tools .zoom-range{width:70px;}
+  .prod-main{min-width:0;}
+  .prod-main .frame{background:#fff;aspect-ratio:auto;}
+  .prod-col .m-slide{grid-template-columns:1fr;}
+
+  /* BOLL Research：情绪板 + 材质图同一行，严格等高、整屏完整显示；图注与图左对齐；手机单列 */
+  .fit-row{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:start;gap:24px;margin-top:0;}
+  .fit-row figure{margin:0;min-width:0;display:flex;flex-direction:column;align-items:flex-start;}
+  .fit-row .frame{border:0;background:transparent;display:block;}
+  .fit-row .frame img{display:block;height:min(52vh,470px,43vw);width:auto;max-width:100%;object-fit:contain;}
+  .fit-row .cap{margin-top:10px;}
+  @media (max-width:1100px){ .fit-row .frame img{height:min(46vh,420px,39vw);} }
+  @media (max-width:880px){ .fit-row .frame img{height:min(40vh,340px,38vw);} }
+  @media (max-width:600px){
+    .fit-row{grid-template-columns:1fr;justify-content:stretch;gap:18px;}
+    .fit-row figure{width:100%;}
+    .fit-row .frame img{height:auto;width:100%;}
+  }
+
+  /* Care Aware Final outcome：左画册；右毕业展图 + 视频上下堆叠，两列媒体等高（参考教堂 Colour Palette / LOGO+QR 堆叠） */
+  .outcome-duo{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch;margin-top:20px;}
+  .outcome-duo .od-col{min-width:0;display:flex;flex-direction:column;}
+  .outcome-duo .od-left figure{margin:0;display:flex;flex-direction:column;}
+  .outcome-duo .od-left .frame{flex:0 0 auto;}
+  .outcome-duo .od-right .od-stack{flex:1 1 auto;display:grid;grid-template-rows:auto 1fr;gap:16px;min-height:0;}
+  .outcome-duo .od-right figure{margin:0;min-width:0;display:flex;flex-direction:column;min-height:0;}
+  .outcome-duo .od-right .od-stack figure:first-child .frame{flex:0 0 auto;}
+  .outcome-duo .od-right .od-stack figure:last-child .frame{flex:1 1 auto;min-height:0;}
+  .outcome-duo .cap:empty{display:none;}
+  .outcome-duo .od-right .frame .vid-a{height:100%;}
+  /* 桌面端：左列画册框拉伸到与右列（图+视频）同高，caption 不参与对齐 */
+  @media (min-width:601px){
+    .outcome-duo .od-left figure{height:100%;min-height:0;}
+    .outcome-duo .od-left .frame{flex:1 1 auto;min-height:0;aspect-ratio:auto;}
+    .outcome-duo .od-left .cap{display:none;}
+  }
+  @media (max-width:900px){
+    .outcome-duo{gap:16px;}
+    .outcome-duo .od-right .od-stack{gap:14px;}
+  }
+  @media (max-width:600px){
+    .outcome-duo{grid-template-columns:1fr;gap:18px;}
+    .outcome-duo .od-right .od-stack{display:flex;flex-direction:column;grid-template-rows:none;}
+    .outcome-duo .od-right .od-stack figure:last-child .frame{flex:0 0 auto;}
+  }
+
+  /* resize handle (edit mode only) */
+  .rs-handle{display:none;position:absolute;right:0;bottom:0;width:26px;height:26px;align-items:center;justify-content:center;background:var(--ink);color:#fff;cursor:nwse-resize;font-size:13px;z-index:5;}
+  body.editing .rs-handle{display:flex;}
+  .rs-handle:hover{background:#3A3A38;}
+
+  /* project badge on index card */
+  .card-meta{flex-wrap:wrap;gap:6px 10px;}
+  .badge{display:inline-flex;align-items:center;padding:2px 8px;border:1px solid var(--line);border-radius:2px;letter-spacing:1.2px;}
+  .badge.group{background:var(--ink);color:#fff;border-color:var(--ink);}
+  .badge.individual{background:#fff;color:var(--grey);}
+  .name .ann{font-family:'Barlow',Arial,sans-serif;font-weight:500;font-size:.32em;letter-spacing:2px;color:var(--grey);margin-left:.25em;text-transform:uppercase;}
+
+  /* paired slider (two figures per view) */
+  .m-slider{overflow:hidden;}
+  .m-track{display:flex;transition:transform .5s cubic-bezier(.33,1,.68,1);}
+  .m-slide{flex:0 0 100%;display:grid;grid-template-columns:repeat(2,1fr);gap:20px;min-width:0;}
+  .m-slide.single{grid-template-columns:1fr;}
+  .m-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:16px;padding-top:12px;border-top:1px solid var(--line);}
+  .m-nav{display:flex;}
+  .m-btn{width:44px;height:38px;display:flex;align-items:center;justify-content:center;padding:0;background:none;border:1px solid var(--line);color:var(--ink);font-family:inherit;font-size:15px;line-height:1;cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease;}
+  .m-btn+.m-btn{border-left:0;}
+  .m-btn:hover:not([disabled]){background:var(--ink);border-color:var(--ink);color:#fff;}
+  .m-btn[disabled]{color:#CDCDCA;cursor:default;}
+  .m-idx{font-size:9.5px;letter-spacing:.3px;color:var(--grey);font-weight:600;}
+  .m-idx .m-hint{margin-right:14px;color:var(--grey-2);}
+  .stage .m-slider{margin-top:0;}
+
+  /* 单图相册等比缩小（fit）：按视口高度约束外框宽度并居中，手动/自动翻页时整图在一屏内完整可见 */
+  .m-slider--fit{--fit-reserve:262px;}
+  /* 幻灯片区域固定为一屏可用高度：图片在上、图注用 margin-top:auto 推到最底部，紧贴下方横线 */
+  .m-slider--fit .m-slide.single{display:flex;justify-content:center;align-items:stretch;
+    height:calc(100vh - var(--fit-reserve,262px));height:calc(100dvh - var(--fit-reserve,262px));}
+  .m-slider--fit .m-slide.single figure{width:100%;margin:0;display:flex;flex-direction:column;height:100%;}
+  .m-slider--fit .m-slide.single .cap{margin-top:auto;}
+  .m-slider--fit .m-slide.single .frame{
+    width:min(100%, calc((100vh - var(--fit-reserve,262px)) * var(--ar,1.7778)));
+    width:min(100%, calc((100dvh - var(--fit-reserve,262px)) * var(--ar,1.7778)));
+    margin-left:auto;margin-right:auto;
+  }
+  /* 灰色图注与照片左缘对齐：图注宽度与照片外框一致（--ar 由 initSliders 从外框同步到 figure） */
+  .m-slider--fit .m-slide.single .cap{
+    width:min(100%, calc((100vh - var(--fit-reserve,262px)) * var(--ar,1.7778)));
+    width:min(100%, calc((100dvh - var(--fit-reserve,262px)) * var(--ar,1.7778)));
+    margin-left:auto;margin-right:auto;
+  }
+  /* 控制条位置保持不变：桌面端箭头、提示与页码整体靠左（不随图注居中而移动）；右侧 Contact 浮标在最右，互不遮挡 */
+  @media (min-width:601px){
+    .m-slider--fit .m-bar{justify-content:flex-start;}
+  }
+  @media (max-width:600px){
+    .m-slider--fit .m-slide.single .frame,
+    .m-slider--fit .m-slide.single .cap{width:100%;}
+  }
+  /* slider-grid：同一栏内先放相册、再放常规网格（Final outcome 小册子 + 原图片） */
+  .stage .m-slider-grid .m-grid{margin-top:22px;}
+
+  /* pdf-row：两份 PDF 并排一行、等高，各自可滚动，也可打开全屏阅读器 */
+  .pdf-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch;}
+  .pdf-panel{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);background:#fff;}
+  .pdf-panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);}
+  .pdf-panel-title{font-size:11px;letter-spacing:.4px;font-weight:600;color:var(--ink);min-width:0;line-height:1.4;}
+  .pdf-panel-open{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;background:var(--ink);color:#fff;border:0;font-family:inherit;font-size:10px;letter-spacing:1.2px;text-transform:uppercase;font-weight:600;cursor:pointer;}
+  .pdf-panel-open:hover{opacity:.86;}
+  .pdf-panel-body{flex:1 1 auto;min-height:0;height:clamp(440px,64vh,700px);overflow:auto;background:#F5F5F3;padding:14px;-webkit-overflow-scrolling:touch;}
+  .pdf-panel-body--img{display:flex;align-items:center;justify-content:center;overflow:hidden;}
+  .pdf-panel-img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;box-shadow:0 1px 2px rgba(0,0,0,.10);}
+  .pdf-inline{display:block;}
+  .pdf-inline .pdf-note{padding:28px 0;}
+  .pdf-inline canvas{display:block;width:100%;height:auto;margin:0 auto 12px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.10);}
+  .pdf-inline canvas:last-child{margin-bottom:0;}
+  .stage .pdf-row + .m-grid{margin-top:22px;}
+  @media (max-width:760px){
+    .pdf-row{grid-template-columns:1fr;}
+    .pdf-panel-body{height:62vh;}
+  }
+
+  /* text block (meta table removed) */
+  .e-text{display:block;margin-top:40px;max-width:920px;}
+  .e-members{margin-top:8px;font-size:11px;letter-spacing:.4px;color:var(--grey);line-height:1.6;}
+
+  /* about */
+  .about{padding-top:120px;padding-bottom:40px;}
+  .about-profile{display:grid;grid-template-columns:260px 1fr;gap:48px;align-items:start;margin-top:44px;}
+  .about-profile--stack .portrait{margin:0;}
+  .about-profile--stack .about-profile-txt{min-width:0;}
+  .about-name{font-family:'Montserrat',Arial,sans-serif;font-weight:800;font-size:46px;line-height:.95;letter-spacing:-1.5px;}
+  .about-name .zh{font-family:'Source Han Sans SC VF',Arial,sans-serif;font-weight:700;font-size:38px;letter-spacing:0;}
+  .about-name .ann{font-size:.55em;letter-spacing:0;}
+  .about-bio{margin-top:26px;}
+  .about-bio .about-lead{font-size:29px;line-height:1.34;letter-spacing:-.4px;max-width:680px;}
+  .about-bio .about-copy{margin-top:20px;max-width:680px;}
+  .about-bio .about-copy p{margin-bottom:16px;color:#3A3A38;}
+  .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:72px;margin-top:64px;}
+  #work,#about,#cv,#contact{scroll-margin-top:84px;}
+  .about-lead{font-size:34px;line-height:1.32;letter-spacing:-.6px;max-width:620px;}
+  .about-copy{margin-top:24px;max-width:620px;}
+  .about-facts{display:flex;gap:56px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line);}
+  .cvcard{border:1px solid var(--line);padding:26px 26px 24px;align-self:start;}
+  .cvcard .label{margin-bottom:16px;}
+  .cvcard dl{display:grid;grid-template-columns:92px 1fr;gap:12px 14px;font-size:13px;line-height:1.6;}
+  .cvcard dt{color:var(--grey-2);font-size:10px;letter-spacing:.3px;padding-top:4px;}
+  .btn{display:flex;align-items:center;justify-content:space-between;margin-top:22px;padding:15px 18px;background:var(--ink);color:#fff;text-decoration:none;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;font-weight:600;}
+  .btn span.ar{font-size:14px;letter-spacing:0;}
+
+  /* 联系方式（About 信息栏内的紧凑块复用 .mails / .links） */
+  .mails{display:flex;flex-wrap:wrap;gap:44px;margin-top:8px;}
+  .mails .k{display:block;margin-bottom:8px;}
+  .mails a{font-size:17px;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:3px;}
+  .links a{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;}
+  .links a:first-child{border-top:1px solid var(--ink);}
+
+  /* About 信息栏内的紧凑联系块（原独立 Contact 大区块已并入 About） */
+  .about-contact-mini{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);}
+  .about-contact-mini .mails{gap:34px;margin-top:2px;}
+  .about-contact-mini .mails a{font-size:15px;}
+  .about-contact-mini .links{margin-top:14px;}
+  .about-contact-mini .links a{padding:10px 0;font-size:11px;}
+  .footer{display:flex;justify-content:space-between;gap:20px;margin-top:70px;padding-top:18px;border-top:1px solid var(--line);font-size:10px;letter-spacing:.3px;color:var(--grey-2);}
+
+  /* fixed contact */
+  .contact-fab{
+    position:fixed;right:24px;bottom:24px;z-index:60;
+    display:inline-flex;align-items:center;gap:9px;
+    background:var(--ink);color:#fff;text-decoration:none;
+    padding:13px 18px;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;font-weight:600;
+  }
+  .contact-fab .dot{width:5px;height:5px;background:#fff;opacity:.55;border-radius:50%;}
+
+  /* index cards */
+  .index{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 24px;margin-top:30px;padding-bottom:58px;border-bottom:1px solid var(--line);}
+  .card{text-decoration:none;display:block;}
+  .card .frame{aspect-ratio:4/5;border:0;background:var(--soft);overflow:hidden;}
+  .card .frame img{width:100%;height:100%;object-fit:cover;transition:opacity .25s ease;}
+  .card:hover .frame img{opacity:.9;}
+  .card-meta{display:flex;justify-content:space-between;gap:10px;margin-top:12px;font-size:9.5px;letter-spacing:.3px;color:var(--grey);}
+  .card-t{margin-top:9px;font-size:19px;font-weight:600;line-height:1.28;letter-spacing:-.2px;}
+  .card:hover .card-t{text-decoration:underline;text-underline-offset:3px;}
+  .card-d{margin-top:7px;font-size:12.5px;line-height:1.55;color:var(--grey);}
+
+  /* question band */
+  .qband{margin-top:26px;background:#5F5F5C;color:#fff;padding:30px 32px;}
+  .qband p{font-size:27px;line-height:1.38;letter-spacing:-.4px;font-weight:500;}
+  .qband .zh{font-size:23px;line-height:1.62;letter-spacing:.2px;}
+
+  .entry{scroll-margin-top:88px;}
+
+  /* stage */
+  .stage{margin-top:40px;}
+  .stage-h{display:flex;align-items:baseline;gap:16px;padding-bottom:9px;border-bottom:1px solid var(--ink);margin-bottom:20px;}
+  .stage-no{font-size:10px;letter-spacing:1.9px;color:var(--grey-2);font-weight:600;}
+  .stage-name{font-size:10.5px;letter-spacing:.4px;font-weight:600;}
+  .stage .m-grid{margin-top:0;}
+  .stage--nolabel .stage-h{display:none;}
+  /* 无边框阶段：图片不加外框、不留白底（用于 Development 这类整版拼图） */
+  .stage--frameless .frame{border:0;background:transparent;box-shadow:none;}
+  .stage--frameless .frame img{border:0;}
+  body.editing .stage--nolabel .stage-h{display:flex;}
+  .stage-solo{margin-top:0;}
+
+  /* ===== 教堂项目 · 参考图排版 board（Research–Develop / Final Outcomes） ===== */
+  .cb-board{margin-top:0;}
+  .cb-row{display:grid;gap:22px;align-items:stretch;margin-top:28px;}
+  .cb-row:first-child{margin-top:0;}
+  .cb-fig{margin:0;min-width:0;display:flex;flex-direction:column;}
+  .cb-frame{position:relative;width:100%;overflow:hidden;background:#fff;border:1px solid var(--line);aspect-ratio:4/3;}
+  .cb-frame img{position:absolute;inset:0;width:100%;height:100%;display:block;}
+  .cb-frame--cover img{object-fit:cover;}
+  .cb-frame--contain img{object-fit:contain;}
+  .cb-fig>.cap{margin-top:9px;}
+  .cb-ph{display:flex;align-items:center;justify-content:center;text-align:center;background:#D9D9D6;border-color:#D9D9D6;padding:26px;}
+  .cb-ph .en,.cb-ph .zh{font-size:clamp(15px,1.3vw,21px);font-weight:600;color:#3B3B39;line-height:1.5;letter-spacing:.2px;max-width:88%;}
+  /* 第1行第4列：logo + QR 上下叠放；QR 块贴底，使其图注与同行其它图注对齐 */
+  .cb-stack-body{flex:1 1 auto;display:flex;flex-direction:column;min-height:0;}
+  .cb-stack-qr-item{margin-top:auto;}
+  .cb-stack-logo{width:78%;}
+  .cb-stack-qr-item .cb-frame{width:68%;}
+  .cb-stack .cb-frame{border:0;background:transparent;}
+  .cb-stack .cb-frame img{object-position:left center;}
+  .cb-stack-item .cap{margin-top:7px;}
+  /* Final Outcomes 末尾两张竖版展板：限宽居中，避免单张过高 */
+  .cb-row--posters{justify-items:center;}
+  .cb-row--posters .cb-fig{width:100%;max-width:500px;justify-self:center;}
+  /* 平板：第1行 2×2，logo/QR 横排；单图行占满整行；统一裁切比例 */
+  @media (max-width:900px){
+    .cb-row{gap:16px;margin-top:22px;align-items:stretch;}
+    .cb-row--r1{grid-template-columns:1fr 1fr !important;}
+    .cb-row--r2{grid-template-columns:1fr 1fr !important;}
+    .cb-row--r3,.cb-row--r4{grid-template-columns:1fr !important;}
+    .cb-row--r5{grid-template-columns:1fr 1fr !important;}
+    .cb-row--r1 .cb-fig:nth-child(1) .cb-frame,
+    .cb-row--r1 .cb-fig:nth-child(2) .cb-frame{aspect-ratio:4/5 !important;}
+    .cb-row--r1 .cb-fig:nth-child(3) .cb-frame{aspect-ratio:3/4 !important;}
+    .cb-row--r1 .cb-fig:nth-child(3) .cb-frame img{object-fit:contain !important;}
+    .cb-row--r2 .cb-frame{aspect-ratio:4/3 !important;}
+    .cb-row--r3 .cb-frame,.cb-row--r4 .cb-frame{aspect-ratio:16/10 !important;}
+    .cb-row--r5 .cb-frame{aspect-ratio:4/3 !important;}
+    /* 平板：logo/QR 竖向叠放，与左侧配色板等高 */
+    .cb-stack-body{flex-direction:column;gap:0;}
+    .cb-stack-qr-item{margin-top:auto;}
+    .cb-stack-logo{width:64%;}
+    .cb-stack-qr-item .cb-frame{width:56%;}
+  }
+  /* 手机：全部单列 */
+  @media (max-width:600px){
+    .cb-row{grid-template-columns:1fr !important;gap:14px;margin-top:18px;align-items:stretch;}
+    /* 思维导图竖版按原比例、头脑风暴横版按原比例，避免裁掉内容 */
+    .cb-row--r1 .cb-fig:nth-child(1) .cb-frame{aspect-ratio:3/4 !important;}
+    .cb-row--r1 .cb-fig:nth-child(2) .cb-frame{aspect-ratio:4/3 !important;}
+    .cb-row--r1 .cb-fig:nth-child(3) .cb-frame{aspect-ratio:823/1690 !important;}
+    .cb-row--r1 .cb-fig:nth-child(3) .cb-frame img{object-fit:contain !important;}
+    .cb-row--r2 .cb-frame,
+    .cb-row--r3 .cb-frame,.cb-row--r4 .cb-frame,
+    .cb-row--r5 .cb-frame{aspect-ratio:4/3 !important;}
+    /* logo/QR 横排，节省纵向空间 */
+    .cb-stack-body{flex-direction:row;gap:12px;}
+    .cb-stack-qr-item{margin-top:0;}
+    .cb-stack-logo-item,.cb-stack-qr-item{flex:1 1 0;min-width:0;}
+    .cb-stack-logo,.cb-stack-qr-item .cb-frame{width:100%;aspect-ratio:1/1 !important;}
+    .cb-fig>.cap,.cb-stack-item .cap{font-size:10px;}
+    .cb-ph{min-height:210px;padding:20px;}
+    .cb-ph .en,.cb-ph .zh{font-size:15px;}
+  }
+
+  /* ===== 编辑模式工具栏：默认访客模式隐藏，仅 ?edit=1 时显示 ===== */
+  .edit-bar{position:fixed;left:24px;bottom:24px;z-index:70;display:none;flex-direction:column;gap:8px;}
+  body.edit-mode .edit-bar{display:flex;}
+  .edit-bar .eb-row{display:flex;gap:8px;}
+  .eb-btn{appearance:none;border:1px solid var(--ink);background:#fff;color:var(--ink);font-family:inherit;font-size:10.5px;letter-spacing:1.6px;text-transform:uppercase;font-weight:600;padding:11px 15px;cursor:pointer;transition:background .18s,color .18s;}
+  .eb-btn:hover{background:var(--soft);}
+  .eb-btn.primary{background:var(--ink);color:#fff;}
+  .eb-btn.primary.on{background:#3A3A38;}
+  .eb-hint{font-size:10px;letter-spacing:1.2px;color:var(--grey);max-width:250px;line-height:1.5;background:rgba(255,255,255,.96);border:1px solid var(--line);padding:8px 10px;}
+
+  /* ===== 项目 / 图组 / 单图 管理工具条（仅编辑态显示） ===== */
+  .pm-bar{display:none;align-items:center;flex-wrap:wrap;gap:6px;}
+  body.editing .pm-bar{display:flex;}
+  .pm-project{margin:0 0 18px;padding:10px 12px;border:1px dashed var(--line);background:var(--soft);}
+  .pm-stage{margin-left:auto;}
+  .pm-fig{display:none;gap:10px;flex-wrap:wrap;margin-top:8px;align-items:center;}
+  body.editing .pm-fig{display:flex;}
+  .pm-group{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding-right:10px;border-right:1px solid var(--line);}
+  .pm-group:last-child{border-right:0;padding-right:0;}
+  .zoom-range{width:110px;appearance:none;accent-color:var(--ink);cursor:pointer;}
+  .zoom-val{font-size:9.5px;letter-spacing:.5px;color:var(--grey);min-width:36px;}
+  .pm-btn.is-hidden{display:none;}
+  body.editing img.img-edit{cursor:grab;touch-action:none;}
+  body.editing img.img-edit.panning{cursor:grabbing;}
+  .pm-btn{appearance:none;font-family:inherit;font-size:10px;letter-spacing:.6px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:6px 10px;cursor:pointer;}
+  .pm-btn:hover{border-color:var(--ink);}
+  .pm-btn.danger{color:#B33333;}
+  .pm-select{font-family:inherit;font-size:10px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:5px 6px;max-width:130px;}
+  .pm-label{font-size:9.5px;letter-spacing:.2px;color:var(--grey-2);}
+  .add-project{display:none;margin-top:34px;border:1px dashed var(--line);background:#fff;padding:22px;text-align:center;cursor:pointer;font-family:inherit;font-size:12px;letter-spacing:.3px;color:var(--grey);}
+  body.editing .add-project{display:block;}
+  .add-project:hover{border-color:var(--ink);color:var(--ink);}
+  .ph-svg{background:var(--soft);}
+
+  body.editing .editable{outline:1px dashed #B9B9B6;outline-offset:3px;cursor:text;border-radius:2px;}
+  body.editing .editable:hover{outline-color:var(--ink);}
+  body.editing img{cursor:pointer;}
+  body.editing img:hover{outline:1px solid var(--ink);outline-offset:2px;}
+  body.editing .contact-fab{display:none;}
+
+  /* ===== tablet ===== */
+  @media (max-width:1100px){
+    :root{--pad:40px;}
+    .name{font-size:104px;letter-spacing:-4px;}
+    .h-sec{font-size:54px;letter-spacing:-2px;}
+    .h-proj{font-size:38px;}
+    .hero-main{grid-template-columns:1fr 220px;gap:32px;}
+    .about-profile{grid-template-columns:220px 1fr;gap:32px;}
+    .about-profile .portrait .frame{width:220px;height:268px;}
+    .portrait .frame{width:220px;height:268px;}
+    .hero-lower{gap:48px;}
+    .about-grid{gap:48px;}
+    .lead{font-size:23px;}
+    .index{grid-template-columns:repeat(2,1fr);}
+    .m-wall{grid-template-columns:repeat(3,1fr);}
+  }
+  @media (max-width:880px){
+    :root{--pad:28px;}
+    .top-in{height:62px;}
+    .top-nav{gap:20px;margin-left:24px;}
+    .top-nav a i{display:none;}
+    .name{font-size:78px;letter-spacing:-3px;}
+    .h-sec{font-size:44px;letter-spacing:-1.6px;}
+    .hero-main{grid-template-columns:1fr;gap:0;}
+    .portrait{display:block;margin-top:30px;width:240px;}
+    .portrait .frame{width:240px;height:292px;}
+    .about-profile{grid-template-columns:1fr;gap:0;}
+    .about-profile .portrait{margin:0 0 30px;}
+    .hero-lower{grid-template-columns:1fr;gap:32px;margin-top:34px;}
+    .statement .lead{max-width:none;}
+    .m-grid--3{grid-template-columns:repeat(2,1fr);}
+    .m-wall{grid-template-columns:repeat(3,1fr);gap:14px 12px;}
+    .pdfrd-title{max-width:60vw;}
+    .pdfrd-body{padding:12px;}
+    .index{grid-template-columns:repeat(2,1fr);gap:26px 18px;}
+    .qband{padding:24px 22px;}
+    .qband p{font-size:23px;}
+    .about-grid{grid-template-columns:1fr;gap:34px;}
+    .about-lead{font-size:27px;}
+    .entry{padding-top:44px;margin-top:44px;}
+    .e-head{grid-template-columns:1fr;row-gap:8px;}
+    .e-meta-r{grid-column:1;text-align:left;}
+  }
+  /* ===== mobile ===== */
+  @media (max-width:600px){
+    :root{--pad:20px;}
+    body{font-size:16px;}
+    .top-in{height:58px;gap:12px;}
+    .logo{gap:8px;}
+    .logo-mark{height:26px;}
+    .logo-name .en{font-size:13px;letter-spacing:.1px;}
+    .logo-name .zh{font-size:14px;letter-spacing:.5px;}
+    .logo-name .ann{font-size:.6em;margin-left:4px;}
+    .top-nav{gap:15px;margin-left:14px;}
+    .top-nav a{font-size:9.5px;letter-spacing:1.4px;}
+    .name{font-size:48px;letter-spacing:-2px;line-height:.94;}
+    .about-profile{margin-top:30px;}
+    .portrait{width:100%;max-width:300px;margin-top:0;}
+    .about-profile .portrait .frame{width:100%;height:auto;aspect-ratio:4/5;}
+    .h-sec{font-size:34px;letter-spacing:-1.2px;}
+    .h-proj{font-size:28px;letter-spacing:-1px;}
+    .h-proj .zh{font-size:24px;}
+    .about-name{font-size:32px;letter-spacing:-1px;}
+    .about-name .zh{font-size:28px;}
+    .lead{font-size:20px;}
+    .e-sum{font-size:16.5px;}
+    .chip{padding:10px 12px;font-size:11px;}
+    .filters{gap:8px;}
+    .m-grid{gap:14px;margin-top:14px;}
+    .m-grid--2,.m-grid--3{grid-template-columns:1fr;}
+    .m-wall{grid-template-columns:repeat(2,1fr);gap:10px 8px;}
+    .m-wall .cap{font-size:9.5px;}
+    .pdfrd-top{padding:8px 10px;gap:8px;}
+    .pdfrd-title{max-width:52vw;font-size:10px;}
+    .pdfrd-b{height:28px;min-width:30px;padding:0 8px;font-size:10px;}
+    .pdfrd-page,.pdfrd-zoom{min-width:52px;font-size:10px;}
+    .pdfrd-body{padding:8px;}
+    .m-slide{grid-template-columns:1fr;gap:14px;}
+    .prod-showcase{grid-template-columns:1fr;}
+    .prod-views{flex-direction:row;}
+    .prod-views .pv{flex:1;}
+    .prod-views .pv-add{flex:0 0 56px;}
+    .m-bar{margin-top:12px;padding-top:10px;}
+    .m-idx .m-hint{display:none;}
+    .m-btn{width:42px;height:36px;}
+    .index{grid-template-columns:1fr;gap:30px;}
+    .qband p{font-size:19px;line-height:1.45;}
+    .qband .zh{font-size:17px;}
+    .frame--contain{aspect-ratio:auto;}
+    .frame--contain img{height:auto;}
+    .e-text{margin-top:28px;}
+    .about-lead{font-size:23px;}
+    .mails{gap:26px;}
+    .mails a{font-size:15px;}
+    .footer{flex-direction:column;gap:6px;}
+    .contact-fab{right:16px;bottom:16px;padding:11px 14px;font-size:9.5px;}
+    .edit-bar{left:16px;bottom:16px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="#work" aria-label="Yixuan Zhou (Ann) — Work">
+      <img class="logo-mark" src="assets/logo/logo2.png" alt="" width="22" height="40" decoding="async">
+      <span class="logo-name">
+        <span class="en" data-eid="logo-en">Yixuan Zhou<span class="ann">(Ann)</span></span>
+        <span class="zh" data-eid="logo-zh">周怡萱</span>
+      </span>
+    </a>
+    <nav class="top-nav">
+      <a href="#work"><span class="en">Work</span><span class="zh">作品</span></a>
+      <a href="#about"><span class="en">About</span><span class="zh">关于</span></a>
+    </nav>
+    <div class="lang">
+      <button type="button" data-setlang="en" class="on">EN</button>
+      <span class="sep">/</span>
+      <button type="button" data-setlang="zh">中文</button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= WORK（首屏即作品；原仅名字的 HERO 已按需求移除，顶部 logo/名字点击回到 Work） ================= -->
+<section class="work wrap" id="work">
+  <div class="sec-head">
+    <div>
+      <div class="label" style="margin-bottom:12px;"><span class="en">Selected Work</span><span class="zh">精选作品</span></div>
+      <h2 class="h-sec"><span class="en">Work</span><span class="zh">作品</span></h2>
+    </div>
+    <div class="sec-note"><span id="work-count">04</span> <span class="en">projects · 4 categories</span><span class="zh">个项目 · 4 个类别</span></div>
+  </div>
+
+  <div class="filters" role="group" aria-label="Filter projects by category">
+    <button class="chip on" type="button" data-filter="all"><span class="en">All work</span><span class="zh">全部作品</span><b data-count="all">04</b></button>
+    <button class="chip" type="button" data-filter="product"><span class="en">Product Design</span><span class="zh">产品设计</span><b data-count="product">02</b></button>
+    <button class="chip" type="button" data-filter="service"><span class="en">Service Design</span><span class="zh">服务设计</span><b data-count="service">01</b></button>
+    <button class="chip" type="button" data-filter="brand"><span class="en">Brand Design</span><span class="zh">品牌设计</span><b data-count="brand">01</b></button>
+    <button class="chip" type="button" data-filter="other"><span class="en">Other</span><span class="zh">其他</span><b data-count="other">00</b></button>
+  </div>
+
+  <!-- ===== PROJECT INDEX（由 DATA.projects 渲染） ===== -->
+  <div class="index" id="index"></div>
+
+  <!-- ===== PROJECT ENTRIES（由 DATA.projects 渲染） ===== -->
+  <div id="entries"></div>
+  <div id="add-project-slot"></div>
+
+  <div style="height:26px"></div>
+</section>
+
+<!-- ================= ABOUT（唯一完整简介区：原 Hero 信息 + 原 About + 原 Contact 已合并） ================= -->
+<section class="about wrap" id="about">
+  <div class="sec-head">
+    <div>
+      <div class="label" style="margin-bottom:12px;"><span class="en">About</span><span class="zh">关于</span></div>
+      <h2 class="h-sec"><span class="en">My Profile</span><span class="zh">关于我</span></h2>
+    </div>
+    <div class="sec-note"><span class="en">Portfolio / 2026</span><span class="zh">作品集 / 2026</span></div>
+  </div>
+
+  <!-- My Profile：横线下方依次为 照片 → 名字 → 简介；已删除冗余角色行与旧版简介 -->
+  <div class="about-profile about-profile--stack">
+    <figure class="portrait">
+      <div class="frame"><img id="img-portrait" data-eid="img-portrait" alt="Portrait of Yixuan Zhou (Ann)"></div>
+    </figure>
+    <div class="about-profile-txt">
+      <h3 class="about-name">
+        <span class="en" data-eid="hero-name-en">YIXUAN ZHOU <span class="ann">(Ann)</span></span>
+        <span class="zh" data-eid="hero-name-zh">周怡萱</span>
+      </h3>
+      <div class="about-bio">
+        <p class="about-lead en" data-eid="about-lead-en">Hello, I am Ann. I’m a designer and a ‘life observer’!</p>
+        <p class="about-lead zh" data-eid="about-lead-zh">你好，我是 Ann。我是一名设计师，也是一个“生活观察者”！</p>
+        <div class="about-copy body">
+          <p class="en" data-eid="about-p1-en">I love making, crafting, and experimenting with strange ideas. Always inspired by life experience, I want to create something that can strike a chord. For me, design is more than just creating products that meet needs or solve problems, it’s about how people and things coexist. And it is also a way of showing how you see the world and how you interact with it.</p>
+          <p class="zh" data-eid="about-p1-zh">我热爱制作与手工，也喜欢用各种奇怪的想法做实验。灵感总是来自生活体验，我想创造出能引起共鸣的作品。对我来说，设计不只是创造满足需求或解决问题的产品，它关乎人与物如何共存；它也是一种展现你如何看待世界、以及如何与世界互动的方式。</p>
+          <p class="en" data-eid="about-p2-en">I would love to hear more ideas about design! And I hope my work can spark reflection on everyday life, society, and ‘what is good design.’ 😀</p>
+          <p class="zh" data-eid="about-p2-zh">我很乐意听到更多关于设计的想法！也希望我的作品能让人反思日常生活、社会，以及“什么是好设计”。😀</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="about-grid">
+    <div>
+      <div class="facts" id="hero-facts"></div>
+      <div class="about-facts">
+        <div>
+          <div class="label" style="margin-bottom:8px;"><span class="en">Approach</span><span class="zh">方法</span></div>
+          <div style="font-size:13.5px;color:#3A3A38;line-height:1.7;" class="en" data-eid="about-approach-en">Research-led, hands-on,<br>slightly disobedient.</div>
+          <div style="font-size:13.5px;color:#3A3A38;line-height:1.7;" class="zh" data-eid="about-approach-zh">以研究为起点，动手，<br>带一点不听话。</div>
+        </div>
+        <div>
+          <div class="label" style="margin-bottom:8px;"><span class="en">Languages</span><span class="zh">语言</span></div>
+          <div style="font-size:13.5px;color:#3A3A38;line-height:1.7;" class="en" data-eid="about-lang-en">Chinese (native)<br>English (fluent)</div>
+          <div style="font-size:13.5px;color:#3A3A38;line-height:1.7;" class="zh" data-eid="about-lang-zh">中文（母语）<br>英文（流利）</div>
+        </div>
+      </div>
+
+      <div class="about-contact-mini" id="contact">
+        <div class="label" style="margin-bottom:14px;"><span class="en">Contact</span><span class="zh">联系</span></div>
+        <div class="mails" id="contact-mails"></div>
+        <div class="links" id="contact-links" style="margin-top:16px;"></div>
+        <p class="body en" data-eid="contact-note-en" style="margin-top:18px;color:#767674;font-size:14px;max-width:480px;">If you would like to talk about a project, a role, or simply an idea about objects — write to me.</p>
+        <p class="body zh" data-eid="contact-note-zh" style="margin-top:18px;color:#767674;font-size:14px;max-width:480px;">如果你愿意聊一个项目、一个岗位，或者只是一个关于“物”的想法——写信给我。</p>
+      </div>
+    </div>
+
+    <div class="cvcard" id="cv">
+      <div class="label"><span class="en">Curriculum Vitae</span><span class="zh">个人简历</span></div>
+      <dl id="cv-list"></dl>
+      <a class="btn" id="cv-link" href="assets/cv/简历-设计师.png" download="简历-设计师.png">
+        <span class="en">Download CV</span>
+        <span class="zh">下载简历</span>
+        <span class="ar">↓</span>
+      </a>
+      <div class="cap" style="margin-top:12px;"><span class="en">One page · A4 · English</span><span class="zh">单页 · A4 · 英文</span></div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <span data-eid="footer-copy">© 2026 Yixuan Zhou (Ann)</span>
+    <span class="en">Portfolio — Glasgow · Guangzhou</span>
+    <span class="zh">个人作品集 — 格拉斯哥 · 广州</span>
+  </div>
+</section>
+
+<a class="contact-fab" href="#contact"><span class="dot"></span><span class="en">Contact</span><span class="zh">联系</span></a>
+
+<!-- 编辑模式工具栏 -->
+<div class="edit-bar" id="edit-bar">
+  <div class="eb-row">
+    <button type="button" class="eb-btn primary" id="eb-toggle">编辑</button>
+    <button type="button" class="eb-btn" id="eb-export">导出 HTML</button>
+    <button type="button" class="eb-btn" id="eb-reset">还原默认</button>
+  </div>
+  <div class="eb-hint" id="eb-hint" hidden>点文字可改；点图片可换本地图；用项目/图片组/单图旁的按钮增删项目与图片。点文字可改，点图可换。项目 / 图组 / 单图旁有增删、替换与 ↑↓ 排序。视频支持「上传本地视频」或「视频直链」；PDF 点封面上的「在线阅读」在站内翻页。改动存本机，导出 HTML 固化。</div>
+</div>
+
+<input type="file" id="img-picker" accept="image/*" hidden>
+<input type="file" id="video-picker" accept="video/*" hidden>
+<input type="file" id="pdf-picker" accept="application/pdf" hidden>
+
+<script src="assets/wtm-pdfs.js"></script>
+<script>
+/* ============================================================================
+   ① 数据区：改个人信息 / 项目 / 联系方式，主要在这里
+   ========================================================================== */
+const DATA = {
+  /* 头像与首页信息 */
+  portrait: "assets/profile/portrait.png",
+
+  facts: [
+    { kEn:"Based in",   kZh:"所在地",   vEn:"Glasgow · Guangzhou", vZh:"格拉斯哥 · 广州" },
+    { kEn:"Focus",      kZh:"方向",     vEn:"Objects · Material culture · Service", vZh:"物件 · 材料文化 · 服务" },
+    { kEn:"Status",    kZh:"状态",     vEn:"Open to graduate roles", vZh:"开放应届岗位机会" }
+  ],
+
+  /* 简历卡片 */
+  cv: {
+    pdf: "assets/cv/简历-设计师.png",
+    rows: [
+      { kEn:"Education", kZh:"学历",
+        vEn:"Glasgow School of Art — BA (Hons) Product Design, School of Innovation & Technology, 2026",
+        vZh:"格拉斯哥艺术学院 — 产品设计 文学士（荣誉），创新与技术学院，2026" },
+      { kEn:"Practice", kZh:"实践",
+        vEn:"V&A Museum, London — volunteer<br>London Design Week — volunteer<br>GSA Winter School — studio programme<br>Canton Fair (140th) — volunteer supervisor<br>Healthcare service design — research project",
+        vZh:"伦敦 V&A 博物馆 — 志愿者<br>伦敦设计周 — 志愿者<br>GSA Winter School — 工作坊课程<br>第 140 届广交会 — 馆内志愿者督导<br>医疗服务设计 — 研究项目" },
+      { kEn:"Capabilities", kZh:"能力",
+        vEn:"Critical & speculative design · prototyping · user research · workshop facilitation · editorial layout",
+        vZh:"批判与推测设计 · 原型制作 · 用户研究 · 工作坊引导 · 版式设计" }
+    ]
+  },
+
+  /* 联系方式 */
+  mails: [
+    { label:"Email",    addr:"annzyx2021@163.com" },
+    { label:"Academic", addr:"y.zhou13@student.gsa.ac.uk" }
+  ],
+  links: [
+    { en:"LinkedIn",            zh:"领英",       href:"https://www.linkedin.com/",           arrow:"↗" },
+    { en:"GSA Showcase 2026",   zh:"GSA 毕业展 2026", href:"https://gsashowcase.net/yixuan-zhou-ann/", arrow:"↗" },
+    { en:"CV / PDF",            zh:"简历 / PDF", href:"assets/cv/Ann-Zhou-CV.pdf", arrow:"↓" }
+  ],
+
+  /* 项目列表：新增项目时复制一整项即可
+     stage.layout: solo | grid-2 | grid-3 | slider
+     item.frame: cover | contain | free ; item.ratio: r-16x9 | r-3x2 | r-4x3 | r-4x5 | 留空 */
+  projects: [
+    {
+      id:"p1", cat:"product", year:"2026", yr:2026, team:"individual",
+      cover:"assets/phone-centred-design/cover.jpg",
+      catEn:"Product Design · Critical Objects", catZh:"产品设计 · 批判性物件",
+      title:"Phone-Centred Design",
+      titleZh:"以手机为中心的设计",
+      cardEn:"Three overly convenient objects, built to question how much convenience we are willing to design for.",
+      cardZh:"三个“过度便利”的物件，用来追问我们愿意为便利设计到什么程度。",
+      quote: { en:"“What if phone use became the primary design driver for everyday objects?”", zh:"“如果让使用手机成为日常物件的首要设计驱动，会发生什么？”" },
+      body: {
+        en:[
+          "The project began with a confusion about design: some good designs lead to dependency — smartphones, cars — and the products built around them, which appear to answer user needs, actually reinforce addictive behaviour. I call these **overly convenient designs**.",
+          "The three objects are not product proposals. They are physical arguments: each one makes an invisible habit visible, and each one is comfortable enough to be tempting."
+        ],
+        zh:[
+          "“以手机为中心的设计”是我格拉斯哥艺术学院毕业学年期间自主发起的一个设计项目。",
+          "该项目源于我对设计本身的困惑：一些优秀的设计有时会导致人们对它们的依赖（例如智能手机、汽车等），而围绕这些设计出现的一些产品，看似满足了用户需求，实际上却加剧了成瘾行为（例如个性化推荐算法、床头手机支架等）。我将这些过度便捷的设计统称为**“过度便捷型设计”**。在本项目中，我将以手机为例进行探讨。",
+          "智能手机从根本上改变了人们的生活方式、沟通方式以及体验世界的方式。它们也重塑了日常行为，催生了以持续连接为核心的习惯。如今，许多产品都在支持并优化以智能手机为中心的日常流程，往往在不知不觉中加深了用户的依赖。",
+          "“以手机为中心的设计”是一个批判性设计项目，它提出了这样一个问题：如果手机使用成为产品设计的主要驱动力，情况会怎样？受苹果设计语言的启发，该项目围绕智能手机的使用行为重新设计了日常用品，并创作了三款“过度便捷型”产品。",
+          "通过将“过度便捷型设计”作为一种批判性视角，该项目为讨论与反思创造了空间——质疑过度便捷如何加剧依赖，以及我们如今应如何使用和设计产品。"
+        ]
+      },
+      meta:[
+        { kEn:"Role",    kZh:"角色", vEn:"Designer, maker, writer", vZh:"设计、制作、写作" },
+        { kEn:"Context", kZh:"背景", vEn:"Final-year project, Glasgow School of Art", vZh:"本科毕业设计，格拉斯哥艺术学院" },
+        { kEn:"Type",    kZh:"类型", vEn:"Critical design, product design", vZh:"批判性设计、产品设计" },
+        { kEn:"Objects", kZh:"物件", vEn:"Scrolling Chair<br>Swiping Bowl<br>Filtering Lens", vZh:"滑动座椅<br>滑动碗<br>过滤镜片" }
+      ],
+      stages:[
+        { no:"01", name:{en:"Research",zh:"调研"}, layout:"slider", slideSize:1, fit:true, items:[
+          { type:"pdf", src:"assets/phone-centred-design/research-sketch-1.pdf", poster:"assets/phone-centred-design/research-sketch-1.jpg", alt:"What if… — design directions and scenario cards", frame:"contain", ratio:"r-a4l", capEn:"What if… — design directions and scenario cards", capZh:"如果……——设计方向与情景卡片" },
+          { type:"pdf", src:"assets/phone-centred-design/research-sketch-2.pdf", poster:"assets/phone-centred-design/research-sketch-2.jpg", alt:"Sketch models — phone-using moments turned into objects", frame:"contain", ratio:"r-a4l", capEn:"Sketch models — phone-using moments turned into objects", capZh:"草模——把使用手机的场景变成物件" },
+          { type:"pdf", src:"assets/phone-centred-design/research-sketch-3.pdf", poster:"assets/phone-centred-design/research-sketch-3.jpg", alt:"Selected sketch models with feedback", frame:"contain", ratio:"r-a4l", capEn:"Selected sketch models and feedback", capZh:"选定的草模与反馈" },
+          { src:"assets/phone-centred-design/research-04-icons.png", alt:"The three objects as line icons", frame:"contain", ratio:"r-16x9", capEn:"The three objects — Scrolling Chair, Swiping Bowl, Filtering Lens", capZh:"三个物件——滑动座椅、滑动碗、过滤镜片" }
+        ]},
+        { no:"02", name:{en:"Develop",zh:"发展"}, layout:"slider", slideSize:1, fit:true, frameless:true, items:[
+          { src:"assets/phone-centred-design/develop-moodboard.png", alt:"Moodboard — tech, sarcastic, modern, bold, weirdo, metal and white plastic", frame:"contain", ratio:"r-16x9", capEn:"Moodboard — tech, bold, slightly weirdo", capZh:"情绪板——科技、大胆、带一点怪" },
+          { src:"assets/phone-centred-design/develop-chair.png", alt:"Scrolling Chair development — sketches, cardboard and plywood prototypes", frame:"contain", ratio:"r-16x9", capEn:"Scrolling Chair — sketches and prototypes to metal frame with plywood", capZh:"滑动座椅——从草图、纸板到金属框架与胶合板" },
+          { src:"assets/phone-centred-design/develop-chair-steps.jpg", alt:"Scrolling Chair — three-step sitting sequence", frame:"contain", ratio:"r-3x2", capEn:"Scrolling Chair — the sitting sequence", capZh:"滑动座椅——就座的三步动作" },
+          { src:"assets/phone-centred-design/develop-bowl.png", alt:"Swiping Bowl development — material tests and phone holder studies", frame:"contain", ratio:"r-16x9", capEn:"Swiping Bowl — material tests and the ceramic phone-holder bowl", capZh:"滑动碗——材料测试与陶瓷手机支架碗" },
+          { src:"assets/phone-centred-design/develop-bowl-steps.jpg", alt:"Swiping Bowl — four-step eating sequence", frame:"contain", ratio:"r-3x2", capEn:"Swiping Bowl — the eating sequence", capZh:"滑动碗——用餐的四步动作" },
+          { src:"assets/phone-centred-design/develop-lens.png", alt:"Filtering Lens development — observation and wire frame tests", frame:"contain", ratio:"r-16x9", capEn:"Filtering Lens — observation and wireframe tests", capZh:"过滤镜片——观察与金属丝框架测试" },
+          { src:"assets/phone-centred-design/develop-lens-steps.jpg", alt:"Filtering Lens — four-step use sequence", frame:"contain", ratio:"r-3x2", capEn:"Filtering Lens — the use sequence", capZh:"过滤镜片——使用的四步动作" }
+        ]},
+        { no:"03", name:{en:"Final outcome",zh:"最终成果"}, layout:"grid-3", items:[
+          { src:"assets/phone-centred-design/chair-studio.png", alt:"Scrolling Chair, plywood and aluminium", frame:"contain", ratio:"r-1x1", zoom:1, tx:0, ty:0, capEn:"Scrolling Chair", capZh:"滑动座椅" },
+          { src:"assets/phone-centred-design/swiping-bowl-white.png", alt:"Swiping Bowl, ceramic and metal", frame:"contain", ratio:"r-1x1", zoom:1.8, tx:-0.62, ty:1.1, capEn:"Swiping Bowl", capZh:"滑动碗" },
+          { src:"assets/phone-centred-design/filtering-lens-stand.png", alt:"Filtering Lens, framed glasses and tube", frame:"contain", ratio:"r-1x1", zoom:1, tx:0, ty:0, capEn:"Filtering Lens", capZh:"过滤镜片" },
+          { src:"assets/phone-centred-design/cover.jpg", alt:"Scrolling Chair in use", frame:"cover", ratio:"r-4x5", capEn:"Chair in use", capZh:"座椅使用中" },
+          { src:"assets/phone-centred-design/s3i2-src.jpg", alt:"Swiping Bowl in use", frame:"cover", ratio:"r-4x5", capEn:"Bowl in use", capZh:"碗使用中" },
+          { src:"assets/phone-centred-design/s3i3-src.jpg", alt:"Filtering Lens in use", frame:"cover", ratio:"r-4x5", capEn:"Lens in use", capZh:"镜片使用中" },
+          { type:"video", url:"assets/phone-centred-design/final-outcome.mp4", thumb:"assets/phone-centred-design/final-outcome-poster.jpg", alt:"Phone-Centred Design — final outcome video", frame:"cover", ratio:"r-16x9", span:3, zoom:1, tx:0, ty:0, capEn:"", capZh:"" }
+        ]}
+      ]
+    },
+    {
+      id:"p2", cat:"service", year:"2026", yr:2026, team:"individual",
+      cover:"assets/whats-the-matter/cover.jpg",
+      catEn:"Service Design · Learning System", catZh:"服务设计 · 学习系统",
+      title:"‘What’s the Matter?’",
+      titleZh:"‘What’s the Matter?’ 材料学习包",
+      cardEn:"Set in a 2036 future world: a learning kit and a school policy that help pupils read the materials they wear every day.",
+      cardZh:"设定在 2036 年的未来情境：一套学习工具与一份学校政策，帮助小学生读懂每天穿在身上的材料。",
+      body: {
+        en:[
+          "By 2036, microplastic pollution had become a major health concern, with synthetic clothing identified as a key source of indoor airborne particles. As a model school in Scotland, Brinton Primary adopted an indoor no-synthetic-fibre policy and, with MatterLabs™, created this kit: clothing cards, a biodegradability detector, a “micro monster” detective game and a policy pack for families.",
+          "The kit turns a lifecycle reading of synthetic fabric — manufacture, dye and finish, clean, daily wear — into numbers a nine-year-old can hold, so the lesson starts from evidence rather than instruction."
+        ],
+        zh:[
+          "到 2036 年，微塑料污染已成为重要的健康议题，合成面料衣物被认定为室内空气颗粒物的主要来源之一。作为苏格兰的示范学校，Brinton 小学推行“室内无合成纤维”政策，并与 MatterLabs™ 一同做出这套工具：衣物卡片、可降解检测仪、“微塑料小怪物”侦探游戏，以及面向家庭的政策手册。",
+          "这套工具把合成面料的生命周期——生产、染整、清洁、日常穿着——转化成九岁孩子也能握住的具体数字，让课程从证据出发，而不是从说教出发。"
+        ]
+      },
+      meta:[
+        { kEn:"Role",    kZh:"角色", vEn:"Concept, game design, graphic & product", vZh:"概念、游戏设计、平面与产品" },
+        { kEn:"Context", kZh:"背景", vEn:"Personal project, built on the CFE future world", vZh:"个人项目，建立在 CFE 未来世界之上" },
+        { kEn:"Setting", kZh:"设定", vEn:"Brinton Primary, Scotland (fictional)", vZh:"苏格兰 Brinton 小学（虚构）" },
+        { kEn:"Format",  kZh:"形式", vEn:"Learning kit · School policy", vZh:"学习工具 · 学校政策" }
+      ],
+      stages:[
+        { no:"01", name:{en:"Research",zh:"调研"}, layout:"slider", slideSize:1, fit:true, items:[
+          { src:"assets/whats-the-matter/cfe-research-1.jpg", alt:"CFE research — why focus on synthetic fibre", frame:"contain", ratio:"r-16x9", lightbox:true, capEn:"Research — why focus on synthetic fibre", capZh:"调研——为何聚焦合成纤维" },
+          { src:"assets/whats-the-matter/cfe-research-2.jpg", alt:"Synthetic-fibre lifecycle: manufacture, dye and finish, clean, daily wear", frame:"contain", ratio:"r-16x9", lightbox:true, capEn:"Lifecycle — manufacture, dye and finish, clean, daily wear", capZh:"生命周期——生产、染整、清洁、日常穿着" },
+          { src:"assets/whats-the-matter/cfe-research-3.jpg", alt:"Estimated human exposure to indoor and outdoor microplastic particles", frame:"contain", ratio:"r-16x9", lightbox:true, capEn:"Estimated human exposure — indoor vs outdoor", capZh:"人体暴露估算——室内与室外" },
+          { src:"assets/whats-the-matter/does-1.jpg", alt:"Design opportunities brainstorm map", frame:"contain", ratio:"r-16x9", lightbox:true, capEn:"Design opportunities — brainstorm map", capZh:"设计机会——头脑风暴图" }
+        ]},
+        { no:"02", name:{en:"School Policy",zh:"学校政策"}, layout:"slider", slideSize:1, fit:true, items:[
+          { src:"assets/whats-the-matter/school-policy-1.jpg", alt:"Indoor Health & Clothing Policy 2035 — parent letter, commitments and policy cover", frame:"contain", ratio:"r-a4l", lightbox:true, capEn:"School policy — parent letter, commitments and the 2035 policy", capZh:"学校政策——家长信、承诺与 2035 政策" },
+          { src:"assets/whats-the-matter/school-policy-2.jpg", alt:"Responsibilities, approved and forbidden fibres, indoor and outdoor dress requirements", frame:"contain", ratio:"r-a4l", lightbox:true, capEn:"School policy — fibres, dress and locker requirements", capZh:"学校政策——纤维、着装与储物柜要求" }
+        ]},
+        { no:"03", name:{en:"User journey",zh:"使用流程"}, layout:"grid-2", items:[
+          { src:"assets/whats-the-matter/s2i1-src.jpg", alt:"Nine-step classroom user journey", frame:"contain", ratio:"r-4x5", capEn:"Classroom journey — nine steps from first contact to family decision", capZh:"课堂流程——从初次接触到家庭决定的九个步骤" },
+          { src:"assets/whats-the-matter/s2i2-src.jpg", alt:"Touch, detect and mark: three actions of the kit", frame:"contain", ratio:"r-4x5", capEn:"Using moment — touch, detect, mark", capZh:"使用场景——触摸、检测、标记" }
+        ]},
+        { no:"04", name:{en:"Final outcome",zh:"最终成果"}, layout:"pdf-row", gridCols:2,
+          pdfs:[
+            { key:"cfe-booklet", src:"assets/whats-the-matter/cfe-booklet.pdf", titleEn:"CFE booklet", titleZh:"CFE 小册子" },
+            { img:"assets/whats-the-matter/da-he-zi.png", src:"assets/whats-the-matter/da-he-zi.pdf", titleEn:"Big box — what's inside", titleZh:"工具包包装盒" }
+          ],
+          items:[
+            { src:"assets/whats-the-matter/s3i1-src.jpg", alt:"The What's the Matter learning kit on an exhibition desk", frame:"cover", ratio:"r-3x2", capEn:"Kit at the degree show — cards, detector, stickers, policy pack", capZh:"毕业展上的套装——卡片、检测仪、贴纸、政策手册" },
+            { src:"assets/whats-the-matter/cover.jpg", alt:"Visitors handling the clothing cards", frame:"cover", ratio:"r-3x2", capEn:"Exhibition visit — handling the clothing cards", capZh:"展出现场——观众翻阅衣物卡片" }
+          ]
+        }
+      ]
+    },
+    {
+      id:"p3", cat:"brand", year:"2026", yr:2026, team:"group",
+      members:{ en:"Gregory Anderson · Yixuan Zhou (Ann) · Maryam Rashid · Mark Gillespie · Conor Quinn",
+                zh:"Gregory Anderson · 周怡萱（Ann）· Maryam Rashid · Mark Gillespie · Conor Quinn" },
+      cover:"assets/matterlabs/cfe-cover.jpg", coverPos:"50% 50%",
+      catEn:"Brand Design · Future Scenario", catZh:"品牌设计 · 未来情境",
+      title:"MatterLabs™", titleZh:"MatterLabs™ 纤维处理实验室",
+      cardEn:"A remediation brand for a world that has to live with what it has already made.",
+      cardZh:"一个面向“必须与既有之物共存”的世界的材料修复品牌。",
+      body: {
+        en:[
+          "From our collaborative project Creating Future Experience, exhibited at the Advanced Research Centre in Glasgow, our group employed an iterative, research-led approach to develop this design proposal in response to the theme of Planetary Health: Civic. To contextualise the project, we developed a future narrative grounded in current trajectories and plausible environmental and socio-political shifts.",
+          "In 2035, the climate crisis reached a critical tipping point, triggering widespread global restructuring and the strict enforcement of the Polluter Pays Principle. This shift led to a dramatic reduction in material extraction, petrochemical manufacturing, and exploitative labour practices, compelling industries to account for the environmental and social costs embedded within global production systems.",
+          "As these systemic changes unfolded, society began to confront the toxic material cultures that had long underpinned consumerism and industrial growth. Efforts toward ecological repair became inseparable from broader attempts to restore relationships with land, reconfigure material circulation, and reshape collective attitudes toward consumption and responsibility.",
+          "However, despite these transformations, harmful substances remain embedded in everyday life, from synthetic fibres shedding microplastics to toxic dyes and chemical residues persisting within products and environments. This raises a central question: how can society address the long-term legacy of contamination already woven into modern material culture?",
+          "In response, the team behind MatterLabs™ emerged to confront the consequences of historic manufacturing practices through a series of remediation technologies and treatment processes. Their work enables society to continue using existing materials and products while actively reducing their environmental and biological harm."
+        ],
+        zh:[
+          "在我们的合作项目 Creating Future Experience 中，我们采用了一种以研究为导向的迭代方法，围绕“行星健康：公民”（Planetary Health: Civic）这一主题，为格拉斯哥高级研究中心（Advanced Research Centre）的展览开发了这个设计方案。为了给项目提供背景，我们基于当前的发展趋势以及合理的环境和社会政治变迁，构建了一个未来叙事。",
+          "2035年，气候危机达到了一个关键的临界点，引发了全球范围内的广泛重组，并严格实施了“污染者付费原则”（Polluter Pays Principle）。这一转变导致原材料开采、石化产品生产以及剥削性劳工实践大幅减少，迫使各行业正视全球生产体系中潜藏的环境与社会成本。",
+          "随着这些系统性变革的推进，社会开始直面长期以来支撑消费主义和工业增长的有毒物质文化。生态修复的努力与更广泛的行动密不可分——这些行动旨在重建人与土地的关系、重构物质的循环方式，并重塑公众对消费和责任的集体态度。",
+          "然而，尽管发生了这些转变，有害物质依然深植于日常生活之中：从释放微纤维的合成纤维，到残留在产品和环境中的有毒染料及化学残留物。这引出了一个核心问题：社会应如何应对已然融入现代物质文化的长期污染遗留问题？",
+          "为应对这一挑战，MatterLabs™ 团队应运而生，他们通过一系列修复技术和处理工艺，致力于解决历史制造实践所带来的后果。他们的工作使社会在继续使用现有材料和产品的同时，能够积极降低其对环境及生物健康的危害。"
+        ]
+      },
+      meta:[
+        { kEn:"Team",    kZh:"团队", vEn:"Gregory Anderson, Yixuan Zhou (Ann), Kexin Zou, Maryam Rashid, Mark Gillespie, Conor Quinn", vZh:"Gregory Anderson、Yixuan Zhou（Ann）、Kexin Zou、Maryam Rashid、Mark Gillespie、Conor Quinn" },
+        { kEn:"Context", kZh:"背景", vEn:"Creating Future Experience · Planetary Health: Civic", vZh:"创造未来体验 · 行星健康：公民" },
+        { kEn:"Output",  kZh:"产出", vEn:"Identity, packaging, exhibit, facility mock-up", vZh:"品牌识别、包装、展览、装置模型" },
+        { kEn:"Venue",   kZh:"场地", vEn:"Advanced Research Centre, Glasgow", vZh:"格拉斯哥高级研究中心" }
+      ],
+      stages:[
+        { no:"05", name:{en:"Final outcome",zh:"最终成果"}, layout:"solo", items:[
+          { src:"assets/matterlabs/s1i1-src.jpg", alt:"MatterLabs exhibit at the Advanced Research Centre", frame:"cover", ratio:"r-3x2", capEn:"Installation view — treated products, sample trays and the project’s data wall", capZh:"展出现场——处理后的产品、样品托盘与数据墙" }
+        ]},
+        { layout:"grid-2", items:[
+          { src:"assets/matterlabs/cover.jpg", alt:"MatterLabs treatment facility and material samples", frame:"cover", ratio:"r-4x3", capEn:"Treatment facility and material samples", capZh:"修复装置与材料样本" },
+          { src:"assets/matterlabs/exhibition-detail.jpg", alt:"A polyester T-shirt undergoing neutralisation", frame:"cover", ratio:"r-4x3", zoom:1, tx:0, ty:0, capEn:"Neutralisation — polyester T-shirt inside the facility", capZh:"中和处理——装置内的聚酯 T 恤" }
+        ]}
+      ]
+    },
+    {
+      id:"p4", cat:"product", year:"2025", yr:2025, team:"individual",
+      cover:"assets/boll/boll-card-crop.jpg",
+      catEn:"Product Design · Tableware", catZh:"产品设计 · 餐具",
+      title:"BOLL",
+      cardEn:"Tableware for eating alone — pieces that will not sit still, and a fork that slows the meal down.",
+      cardZh:"为独居用餐设计的餐具——不肯安分的器物，与一把让一顿饭慢下来的叉子。",
+      body: { en:[], zh:[] },
+      meta:[
+        { kEn:"Role",    kZh:"角色", vEn:"Concept, form development, prototyping", vZh:"概念、形态开发、原型制作" },
+        { kEn:"Context", kZh:"背景", vEn:"Self-directed project, 2025", vZh:"自主项目，2025" },
+        { kEn:"Setting", kZh:"设定", vEn:"Solo dining at home", vZh:"独居在家用餐" },
+        { kEn:"Output",  kZh:"产出", vEn:"Six-piece tableware family · prototypes", vZh:"六件餐具系列 · 原型" }
+      ],
+      stages:[
+        { no:"01", name:{en:"Project brief",zh:"项目简报"}, layout:"solo", items:[
+          { src:"assets/boll/boll-brief.jpg", alt:"Project brief for BOLL: dinner at home, alone", frame:"contain", frameFree:true, capEn:"", capZh:"" }
+        ]},
+        { no:"02", name:{en:"Research",zh:"调研"}, layout:"fit-row", soloGap:true, items:[
+          { src:"assets/boll/boll-moodboard.jpg", alt:"Moodboard: cozy chair, metal plate, ceramic mug and material samples", frame:"contain", capEn:"Moodboard — cozy, relaxed, funny, interactive", capZh:"情绪板——舒适、放松、有趣、可互动" },
+          { src:"assets/boll/boll-texture.jpg", alt:"Material and texture exploration for BOLL", frame:"contain", capEn:"", capZh:"" }
+        ]},
+        { no:"03", name:{en:"Design development",zh:"设计开发"}, layout:"solo", items:[
+          { src:"assets/boll/boll-measurement.jpg", alt:"Measurement drawings of the bowl and the dish", frame:"contain", frameFree:true, capEn:"", capZh:"" }
+        ]},
+        { no:"04", name:{en:"Final outcome — Unbalanced Bowl",zh:"最终成果——不平衡碗"}, layout:"product",
+          views:[
+            { src:"assets/boll/bowl-1.jpg", alt:"Unbalanced Bowl, top view", frame:"cover", ratio:"r-1x1", capEn:"", capZh:"" },
+            { src:"assets/boll/bowl-2.jpg", alt:"Unbalanced Bowl, foot view", frame:"cover", ratio:"r-1x1", capEn:"", capZh:"" },
+            { src:"assets/boll/bowl-4.jpg", alt:"Unbalanced Bowl, side view", frame:"cover", ratio:"r-1x1", capEn:"", capZh:"" }
+          ],
+          renders:[
+            { src:"assets/boll/boll-bowl-r1.jpg", alt:"Unbalanced Bowl render, three-quarter view", frame:"contain", ratio:"r-1x1", capEn:"", capZh:"" },
+            { src:"assets/boll/boll-bowl-r2.jpg", alt:"Unbalanced Bowl render, side view", frame:"contain", ratio:"r-1x1", capEn:"", capZh:"" }
+          ],
+          items:[
+            { src:"assets/boll/boll-use-1.jpg", alt:"Tomato picked up with the comb fork while holding the bowl", frame:"cover", ratio:"r-4x3", capEn:"", capZh:"" },
+            { src:"assets/boll/boll-use-2.jpg", alt:"Bread held in the bowl with one hand", frame:"cover", ratio:"r-4x3", capEn:"", capZh:"" }
+          ]},
+        { no:"05", name:{en:"Final outcome — Unbalanced Plate",zh:"最终成果——不平衡碟"}, layout:"product",
+          views:[
+            { src:"assets/boll/plate-1.jpg", alt:"Unbalanced Plate, top view", frame:"cover", ratio:"r-1x1", capEn:"", capZh:"" },
+            { src:"assets/boll/plate-2.jpg", alt:"Unbalanced Plate, underside view", frame:"cover", ratio:"r-1x1", capEn:"", capZh:"" },
+            { src:"assets/boll/plate-3.jpg", alt:"Unbalanced Plate, side view", frame:"cover", ratio:"r-1x1", capEn:"", capZh:"" }
+          ],
+          renders:[
+            { src:"assets/boll/boll-plate-r1.jpg", alt:"Unbalanced Plate render, three-quarter view", frame:"contain", ratio:"r-1x1", capEn:"", capZh:"" },
+            { src:"assets/boll/boll-plate-r2.jpg", alt:"Unbalanced Plate render, top view", frame:"contain", ratio:"r-1x1", capEn:"", capZh:"" }
+          ],
+          items:[
+            { src:"assets/boll/boll-use-3.jpg", alt:"Plate held in the hand while eating", frame:"cover", ratio:"r-4x3", capEn:"", capZh:"" },
+            { src:"assets/boll/boll-use-4.jpg", alt:"Food gathered inside the plate, hands and fork fully visible", frame:"cover", ratio:"r-4x3", capEn:"", capZh:"" }
+          ]}
+      ]
+    },
+    {
+      id:"p5", cat:"service", year:"2023", yr:2023, team:"group",
+      members:{ en:"Ann (YiXuan) Zhou · Gregory Anderson · Georgiana Carrington · LiMa Zhao",
+                zh:"周怡萱（Ann）· Gregory Anderson · Georgiana Carrington · LiMa Zhao" },
+      cover:"assets/care-aware/cover.png",
+      catEn:"Service Design · Young Carers", catZh:"服务设计 · 青年照料者",
+      title:"Care Aware",
+      cardEn:"A school programme, activity journal and exhibition supporting young carers through life-skills classes and a peer navigator role.",
+      cardZh:"一套面向青年照料者的学校项目、活动手册与展览，通过生活技能课程和同伴导航员角色提供支持。",
+      quote: { en:"“How do we support the supporters before caring becomes a burden?”", zh:"“在照料成为负担之前，我们如何支持这些支持者？”" },
+      body: {
+        en:[
+          "Care Aware responds to a brief set by product design lecturers in partnership with North Ayrshire Health and Social Care Partnership — designing a connected service around a moment of transition for people with learning disabilities and other marginalised groups, their families and communities. Working under the theme ‘Supporting the Supporters’, the group focused on young carers.",
+          "The Care Aware Curriculum is a proposed programme for schools to identify young carers and students who need extra support without isolating them. Life-skills classes — cooking, finance, wellbeing — help destigmatise the word ‘carer’, while a new role, the care skills navigator, acts as an ambassador who organises the classes, educates peers, identifies those who need help and signposts community resources. The outputs are a prototype website, the Caring Chef activity journal, and a degree-show exhibition."
+        ],
+        zh:[
+          "Care Aware 项目是与NHS下属的 North Ayrshire HSCP 合作完成的服务设计项目——围绕学习障碍人士及其家人和社区在某个过渡时刻的需求进行设计。该项目以“Supporting the Supporters”为主题，重点关注年轻照护者。",
+          "Care Aware 课程计划是一项为学校量身打造的方案，旨在识别出需要额外支持的年轻照护者及学生，同时避免将他们孤立起来。通过烹饪、理财、身心健康等生活技能课程，帮助消除“照护者”一词的负面标签。此外，项目还设立了一个新角色——照护技能大使，其作为推广者负责组织课程、向同龄人普及相关知识、识别需要帮助的学生，并为他们指引社区资源。项目成果包括一个网站、活动手册以及在 Mitchell Library 举行的展览。"
+        ]
+      },
+      meta:[
+        { kEn:"Team",    kZh:"团队", vEn:"Ann (YiXuan) Zhou, Gregory Anderson, Georgiana Carrington, LiMa Zhao", vZh:"周奕璇（Ann）、Gregory Anderson、Georgiana Carrington、LiMa Zhao" },
+        { kEn:"Context", kZh:"背景", vEn:"Group project, with North Ayrshire Health and Social Care Partnership", vZh:"小组作业，合作方：北艾尔郡健康与社会照料伙伴关系" },
+        { kEn:"Setting", kZh:"设定", vEn:"School transition · Young carers", vZh:"学校过渡阶段 · 青年照料者" },
+        { kEn:"Output",  kZh:"产出", vEn:"Prototype website · Activity journal · Exhibition", vZh:"原型网站 · 活动手册 · 展览" }
+      ],
+      stages:[
+        { no:"01", name:{en:"Research",zh:"前期调研"}, layout:"slider", slideSize:2, items:[
+          { type:"pdf", src:"assets/care-aware/s1i1-src.pdf", poster:"assets/care-aware/s1i1-poster.jpg", alt:"Research insight 01", frame:"contain", ratio:"r-4x5", capEn:"Insight 01 — Professional carers and unpaid care", capZh:"调研 01 — 专业照料者与无偿照料" },
+          { type:"pdf", src:"assets/care-aware/s1i2-src.pdf", poster:"assets/care-aware/s1i2-poster.jpg", alt:"Research insight 02", frame:"contain", ratio:"r-4x5", capEn:"Insight 02 — Learning disability awareness", capZh:"调研 02 — 学习障碍认知" },
+          { type:"pdf", src:"assets/care-aware/s1i3-src.pdf", poster:"assets/care-aware/s1i3-poster.jpg", alt:"Research insight 03", frame:"contain", ratio:"r-4x5", capEn:"Insight 03 — Rights and discrimination", capZh:"调研 03 — 权利与歧视" },
+          { type:"pdf", src:"assets/care-aware/s1i4-src.pdf", poster:"assets/care-aware/s1i4-poster.jpg", alt:"Research insight 04", frame:"contain", ratio:"r-4x5", capEn:"Insight 04 — LD nurse crisis", capZh:"调研 04 — 学习障碍护理人员短缺" }
+        ]},
+        { no:"02", name:{en:"Curriculum",zh:"课程方案"}, layout:"solo", items:[
+          { type:"pdf", src:"assets/care-aware/s3i1-src.pdf", poster:"assets/care-aware/s3i1-poster.jpg", alt:"Care Aware Curriculum", frame:"contain", ratio:"r-16x9", capEn:"Care Aware Curriculum", capZh:"Care Aware 课程方案" }
+        ]},
+        { no:"03", name:{en:"Website & videos",zh:"原型网站与影像"}, layout:"solo", items:[
+          { type:"pdf", src:"assets/care-aware/care-aware-website.pdf", poster:"assets/care-aware/care-website-poster.jpg", alt:"Care Aware prototype website — QR code, features and partner sign-up", frame:"contain", ratio:"r-3x2", capEn:"Prototype website — scan the QR code, features and school sign-up", capZh:"原型网站——扫码进入、网站功能与学校报名" }
+        ]},
+        { no:"04", name:{en:"Final outcome",zh:"最终成果"}, layout:"outcome-duo", items:[
+          { type:"pdf", inline:true, src:"assets/care-aware/s5i1-src.pdf", poster:"assets/care-aware/s5i1-poster.jpg", alt:"Caring Chef activity journal", frame:"contain", ratio:"r-4x5", capEn:"Caring Chef — activity journal (brochure)", capZh:"《Caring Chef》活动手册（画册）" },
+          { src:"assets/care-aware/s5i2-src.jpg", alt:"Degree-show exhibition", frame:"cover", ratio:"r-3x2", capEn:"Degree-show exhibition", capZh:"毕业展现场" },
+          { type:"video", url:"assets/care-aware/file.mp4", thumb:"assets/care-aware/file-poster.jpg", alt:"Degree-show exhibition video", frame:"contain", ratio:"r-16x9", capEn:"", capZh:"" }
+        ]},
+        { no:"05", name:{en:"Partners",zh:"合作伙伴"}, layout:"partners", items:[
+          { src:"assets/care-aware/ercc.png", alt:"ERCC partner logo", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/care-aware/halff.jpg", alt:"HALFF partner logo", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/care-aware/neighbourhood-networks.png", alt:"Neighbourhood Networks partner logo", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/care-aware/sdsfer.png", alt:"SDS Forum (SDSFER) partner logo", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/care-aware/stay-safe.jpg", alt:"Stay Safe partner logo", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" }
+        ]}
+      ]
+    },
+    {
+      id:"p6", cat:"brand", year:"2026", yr:2026, team:"group",
+      members:{ en:"Yixuan Zhou (Ann) · Paola · Bruce Jian · Clarisse · Loris · Robin",
+                zh:"周怡萱（Ann）· Paola · Bruce Jian · Clarisse · Loris · Robin" },
+      cover:"assets/st-laurence-church/bulletin-cover.jpg",
+      catEn:"Brand Design · Community Space", catZh:"品牌设计 · 社区空间",
+      title:"Rebirth: St. Laurence Church", titleZh:"圣劳伦斯教堂改造",
+      cardEn:"Rebranding a historic church in a ski town as a year-round community hub.",
+      cardZh:"将滑雪小镇上的历史教堂打造为四季运营的社区活动中心品牌。",
+      body: {
+        en:[
+          "Due to declining attendance, St. Laurence Church, after being acquired, is planned to be transformed into a community activity center. The city where it is located is a ski resort, but the church's owners hope it can attract people to events year-round, with the revenue used for the church's maintenance.",
+          "We treated St. Laurence Church as a brand: we redesigned its logo, planned festivals for all four seasons, and redefined the colors for each season. Drawing inspiration from the church's stained glass and floral elements, we designed an event bulletin board “The Luminous Cycle”, a rotatable floor and window installation that incorporates the characteristics of stained glass “Reflective Floor Mural”, and an foldable infinity zine. Through a special folding method and color blending, the zine visually represents the cycle of the four seasons."
+        ],
+        zh:[
+          "由于教众减少，被收购后的圣劳伦斯教堂计划改造为社区活动中心。它所在的城市是一座滑雪胜地，但教堂的拥有者希望它一年四季都能吸引人们前来参加活动，所得收入用于教堂的维护。",
+          "我们把圣劳伦斯教堂作为一个品牌来打造：重新设计了 logo，规划了四季可以举行的节日，并重新定义了四季的颜色。结合教堂彩色花窗与鲜花元素，我们设计了活动公告栏、一个结合彩窗特点的可旋转地面装置，以及一本 infinity zine——以特殊的折叠方式和颜色融合，表现四季轮转的意象。"
+        ]
+      },
+      stages:[
+        { no:"01", name:{en:"Research",zh:"实地调研"}, layout:"slider", auto:true, slideSize:1, fit:true, items:[
+          { src:"assets/st-laurence-church/church.jpg", alt:"St. Laurence Church exterior", frame:"cover", ratio:"r-3x2", capEn:"Field photo — church exterior", capZh:"实地拍摄——教堂外观" },
+          { src:"assets/st-laurence-church/photo-1.jpg", alt:"Carved pew end detail", frame:"cover", ratio:"r-3x2", capEn:"Field photo — carved pew end", capZh:"实地拍摄——长椅末端雕花" },
+          { src:"assets/st-laurence-church/field-2-replace.jpg", alt:"Stained glass windows", frame:"cover", ratio:"r-3x2", capEn:"Field photo — stained glass windows", capZh:"实地拍摄——彩色花窗" },
+          { src:"assets/st-laurence-church/field-3.jpg", alt:"Narrow window in darkness", frame:"cover", ratio:"r-3x2", capEn:"Field photo — light through the narrow window", capZh:"实地拍摄——暗光中的窄窗" },
+          { src:"assets/st-laurence-church/field-4.jpg", alt:"Rose window and stained glass", frame:"cover", ratio:"r-3x2", capEn:"Field photo — rose window above the stained glass", capZh:"实地拍摄——花窗上方的玫瑰窗" },
+          { src:"assets/st-laurence-church/field-5-replace.jpg", alt:"Nave from the balcony", frame:"cover", ratio:"r-3x2", capEn:"Field photo — nave from the balcony", capZh:"实地拍摄——二层俯瞰中殿" },
+          { src:"assets/st-laurence-church/photo-6.jpg", alt:"Framed historical photograph", frame:"cover", ratio:"r-3x2", capEn:"Field photo — framed historical view", capZh:"实地拍摄——装裱的历史照片" },
+          { src:"assets/st-laurence-church/photo-7.jpg", alt:"Pew number plaque 37", frame:"cover", ratio:"r-3x2", capEn:"Field photo — pew number plaque", capZh:"实地拍摄——长椅编号牌" }
+        ]},
+        { no:"02", name:{en:"Research – Develop",zh:"调研——构思与开发"}, layout:"board", rows:[
+          { cls:"cb-row--r1", colsStyle:"1.12fr 1.13fr 0.70fr 1fr", cols:[
+            { t:"img", src:"assets/st-laurence-church/mindmap.jpg", alt:"Gathering mind map on whiteboard", ar:"163/228", fit:"cover", pos:"center", lightbox:true,
+              capEn:"Mindmap, how to make the church rebirth", capZh:"思维导图——如何让教堂重获新生" },
+            { t:"img", src:"assets/st-laurence-church/brainstorm.jpg", alt:"Seasonal calendar brainstorm with sticky notes", ar:"165/228", fit:"cover", pos:"center", lightbox:true,
+              capEn:"Brainstorm, activities for 4 seasons", capZh:"头脑风暴——四季活动规划" },
+            { t:"img", src:"assets/st-laurence-church/palette-board.jpg", alt:"Four-season colour palette", ar:"102/228", fit:"cover", pos:"center", lightbox:true,
+              capEn:"Colour Palette", capZh:"四季配色" },
+            { t:"stack", items:[
+              { src:"assets/st-laurence-church/logo.jpg", alt:"St Laurence Church redesigned logo", ar:"107/100", fit:"contain", lightbox:true, capEn:"LOGO redesign", capZh:"Logo 重设计" },
+              { src:"assets/st-laurence-church/qr-website.jpg", alt:"Website QR code", ar:"107/92", fit:"contain", lightbox:true, capEn:"Website QRcode redesign", capZh:"网站二维码重设计" }
+            ]}
+          ]},
+          { cls:"cb-row--r2", colsStyle:"1.60fr 1fr", cols:[
+            { t:"img", src:"assets/st-laurence-church/activity-exhibit.jpg", alt:"Acrylic activity cards and material samples", ar:"1782/1323", fit:"contain", pos:"center", lightbox:true,
+              capEn:"The Acrylic Activity Cards, which can be inserted into the Luminous Cycle, and the material choices", capZh:"可插入发光循环装置的亚克力活动卡，以及材料选择" },
+            { t:"img", src:"assets/st-laurence-church/bulletin-size.jpg", alt:"Dimension diagram of the Luminous Cycle", ar:"196/233", fit:"contain", pos:"center", lightbox:true,
+              capEn:"Actual size of the Cycle", capZh:"循环装置实际尺寸" }
+          ]}
+        ]},
+        { no:"03", name:{en:"Final Outcomes",zh:"最终成果"}, layout:"board", rows:[
+          { cls:"cb-row--r4", colsStyle:"2.06fr 1fr", cols:[
+            { t:"img", src:"assets/st-laurence-church/bulletin.jpg", alt:"The Luminous Cycle rotating bulletin installation", ar:"403/255", fit:"cover", pos:"center", lightbox:true,
+              capEn:"The Luminous Cycle displays all the activities held by the church in the four quarters in a rotating manner", capZh:"发光循环装置以旋转方式展示教堂一年四季举办的所有活动" }
+          ]},
+          { cls:"cb-row--r5", colsStyle:"1fr 1fr", cols:[
+            { t:"img", src:"assets/st-laurence-church/floor.jpg", alt:"Reflective floor mural capturing window light", ar:"293/195", fit:"cover", pos:"center", lightbox:true,
+              capEn:"Reflective Floor Mural, captures light from windows and reinterprets it", capZh:"反光地面壁画——捕捉窗光并加以重新诠释" },
+            { t:"img", src:"assets/st-laurence-church/booklet-synthesis.jpg", alt:"Foldable infinity zine", ar:"293/195", fit:"cover", pos:"center", lightbox:true,
+              capEn:"Foldable infinity zine, introduces the space's new possibilities", capZh:"可折叠的无限 zine，展现空间的新可能" }
+          ]},
+          { cls:"cb-row--r6 cb-row--posters", colsStyle:"1fr 1fr", cols:[
+            { t:"img", src:"assets/st-laurence-church/poster1.jpg", alt:"Development board — historic value", ar:"1402/1985", fit:"contain", pos:"center", lightbox:true,
+              capEn:"Development board — historic value", capZh:"设计展板——历史价值" },
+            { t:"img", src:"assets/st-laurence-church/poster-visibility.jpg", alt:"Development board — visibility and local identity", ar:"1402/1985", fit:"contain", pos:"center", lightbox:true,
+              capEn:"Development board — visibility and local identity", capZh:"设计展板——可见性与本地认同" }
+          ]}
+        ]}
+      ]
+    },
+    {
+      id:"p7", cat:"other", year:"2026", yr:2026, team:"individual",
+      cover:"assets/people-make-glasgow/cover.jpg",
+      catEn:"Other · City Brand Study", catZh:"其他 · 城市品牌研究",
+      title:"People Make Glasgow", titleZh:"People Make Glasgow 设计提案",
+      cardEn:"A GSA Winter School brief: reading Glasgow’s city brand through the traces people leave on Sauchiehall Street.",
+      cardZh:"GSA 冬令营项目提案：从人们在 Sauchiehall 街留下的痕迹，重新阅读格拉斯哥的城市品牌。",
+      body: {
+        en:[
+          "A project proposal for the GSA Winter School 2026, built on one question: how can city branding and product design reinterpret the slogan “People Make Glasgow” by revealing the physical traces of human–land interaction on Sauchiehall Street?",
+          "The brief opens with a brand analysis — the fully bespoke logo, the magenta #CF0058 and grey #928B8D palette, Proxima Nova for body text, photography made of real personal stories, and a manifesto written to be direct, ambitious and unapologetic. Then the difficult part: what local people and international students actually say about it. Pride and warmth, but also “people make Glasgow clatty”, and a slogan pasted onto a bin that ends up reading as irony.",
+          "Walking my daily route from Haldane to Sauchiehall Street, I photographed every logo I met and every mark people had left on the street — stickers, graffiti, tape holding a railing together, a scarf dropped outside a shop window. These, rather than the banners, are how people make Glasgow. The proposal folds those man-made traces back into the city’s own logo and asks how public facilities, not posters, could carry the brand."
+        ],
+        zh:[
+          "这是 GSA Winter School 2026 的项目提案，围绕一个问题展开：城市品牌与产品设计，能否通过揭示 Sauchiehall 街上人与土地互动的物理痕迹，重新诠释“People Make Glasgow”这句标语？",
+          "提案从品牌分析开始——完全定制的字体标志、洋红 #CF0058 与灰 #928B8D 的配色、正文使用的 Proxima Nova、由真实个人故事构成的摄影，以及一个直接、雄心勃勃、不加修饰的品牌宣言。接下来是更困难的部分：本地人与国际学生究竟怎么看。既有骄傲与温暖，也有“people make Glasgow clatty”，以及把标语贴到垃圾桶上之后产生的反讽。",
+          "沿着我每天上学从 Haldane 到 Sauchiehall 街的路线，我拍下了路上遇到的每一个标志，以及人们留在街道上的每一处痕迹——贴纸、涂鸦、缠住栏杆的胶带、落在橱窗外的围巾。相比挂起的横幅，这些才是人们“做”出格拉斯哥的方式。提案把这些人为痕迹折回城市自身的标志里，并追问：承载品牌的能不能是公共设施，而不只是海报。"
+        ]
+      },
+      stages:[
+        { no:"01", name:{en:"Photo wall — traces on the street",zh:"照片墙——街道上的痕迹"}, layout:"wall", items:[
+          { src:"assets/people-make-glasgow/photo-12.jpg", alt:"PEOPLE MAKE GLASGOW banners hanging above Sauchiehall Street", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/people-make-glasgow/photo-09.jpg", alt:"Pink bin reading PEOPLE MAKE SAUCHIEHALL STREET in the rain", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/people-make-glasgow/photo-06.jpg", alt:"Street bin with a PEOPLE MAKE GLASGOW CLEANER sticker", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/people-make-glasgow/photo-10.jpg", alt:"Primark window with the Rita Ora campaign poster", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/people-make-glasgow/photo-11.jpg", alt:"Primark window lettering EVERY MOVE COUNTS", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/people-make-glasgow/photo-07.jpg", alt:"Corner wall covered in posters, graffiti and peeling paint", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/people-make-glasgow/photo-04.jpg", alt:"Graffiti tags under a brick underpass", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/people-make-glasgow/photo-03.jpg", alt:"Rusted railing repaired with tape and cable ties", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/people-make-glasgow/photo-08.jpg", alt:"Sticker and red spray paint on a shopfront glass", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/people-make-glasgow/photo-05.jpg", alt:"Scarf left on the pavement outside a shop window", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/people-make-glasgow/photo-02.jpg", alt:"Grass verge at the kerb with windblown litter", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
+          { src:"assets/people-make-glasgow/photo-01.jpg", alt:"Sauchiehall Street at dusk with a tower crane overhead", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" }
+        ]},
+        { no:"02", name:{en:"Project brief",zh:"项目 brief"}, layout:"solo", items:[
+          { type:"pdf", src:"assets/people-make-glasgow/brief-lite.pdf", poster:"assets/people-make-glasgow/pdf-cover-01.jpg", alt:"People Make Glasgow — GSA Winter School project brief", frame:"contain", ratio:"r-16x9", capEn:"Project brief — People Make Glasgow (PDF, 13 pages)", capZh:"项目 brief —— People Make Glasgow（PDF，共 13 页）" }
+        ]}
+      ]
+    }
+  ]
+};
+
+/* ============================================================================
+   ② 运行状态与渲染：项目 / 图片的增删改、排版与比例调整都在这一层
+   ========================================================================== */
+(function(){
+  function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+  function fmt(s){ return esc(s).replace(/\*\*(.+?)\*\*/g,"<strong>$1</strong>"); }
+  function pad(n){ return n<10?("0"+n):(""+n); }
+  function ytId(u){
+    if(!u) return "";
+    var m=String(u).match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/))([A-Za-z0-9_-]{11})/);
+    if(m) return m[1];
+    return /^[A-Za-z0-9_-]{11}$/.test(String(u).trim()) ? String(u).trim() : "";
+  }
+  function catLabel(cat,lang){
+    var map={product:["Product Design","产品设计"],service:["Service Design","服务设计"],brand:["Brand Design","品牌设计"],other:["Other","其他"]};
+    var m=map[cat]||map.other; return lang==="zh"?m[1]:m[0];
+  }
+
+  var STORE_PROJECTS="portfolio-v1-projects";
+  var STORE_EDITS="portfolio-v1-edits";
+  var STORE_REMOVED="portfolio-v1-removed";
+  var STORE_META="portfolio-v1-meta";
+
+  /* ===== 进入编辑模式的唯一入口：网址带 ?edit=1（默认访客模式）。
+     导出的锁定快照(seed.locked)即使带 ?edit=1 也不允许进入编辑。 ===== */
+  var EDIT_MODE=false;
+
+  /* ===== 导出文件自带的固化数据 #portfolio-seed；工作文件没有该标签时用源码 DATA ===== */
+  function readSeed(){
+    try{
+      var el=document.getElementById('portfolio-seed');
+      if(!el) return null;
+      var s=JSON.parse(el.textContent||'null');
+      return (s&&typeof s==='object')?s:null;
+    }catch(e){ return null; }
+  }
+  var SEED=readSeed();
+  var SEED_LOCKED=!!(SEED&&SEED.locked);
+  EDIT_MODE=!SEED_LOCKED && /[?&]edit=1(&|$)/.test(location.search);
+  /* 每次导出产生唯一 seedId；工作文件用固定版本号，便于将来整体更新时让旧本机草稿自动备份迁移 */
+  /* 工作文件的版本号由 DATA 内容算出：只要源码里的 DATA 变了，旧的本机草稿就自动失效
+     （loadProjects 会先把旧草稿备份到 portfolio-v1-backup-* 再切到新内容），
+     不会出现「改了 DATA 但页面还是旧样子」的情况。导出文件仍用 seed.seedId。 */
+  function contentSeedId(obj){
+    var txt;
+    try{ txt=JSON.stringify(obj); }catch(e){ txt=''; }
+    var h=5381;
+    for(var i=0;i<txt.length;i++){ h=((h<<5)+h+txt.charCodeAt(i))>>>0; }
+    return 'data-'+h.toString(36);
+  }
+  var BASE_PROJECTS=(SEED&&Array.isArray(SEED.projects))?SEED.projects:DATA.projects;
+  var SEED_ID=(SEED&&SEED.seedId)?String(SEED.seedId):contentSeedId(BASE_PROJECTS);
+  var BASE_EDITS=(SEED&&SEED.edits&&typeof SEED.edits==='object')?SEED.edits:{text:{},img:{}};
+  var BASE_REMOVED=(SEED&&Array.isArray(SEED.removed))?SEED.removed:[];
+  var storeMigrated=false;
+
+  function readMeta(){ try{ return JSON.parse(localStorage.getItem(STORE_META))||{}; }catch(e){ return {}; } }
+  function writeMeta(){ try{ localStorage.setItem(STORE_META,JSON.stringify({seedId:SEED_ID})); }catch(e){} }
+  /* 旧草稿不删除：版本不一致时，把本机旧存档整体另存为带时间戳的备份键 */
+  function backupLegacyStore(){
+    try{
+      var stamp=new Date().toISOString().replace(/[:.]/g,'-');
+      var dump={at:new Date().toISOString(), seedId:SEED_ID,
+        projects:localStorage.getItem(STORE_PROJECTS),
+        edits:localStorage.getItem(STORE_EDITS),
+        removed:localStorage.getItem(STORE_REMOVED)};
+      localStorage.setItem('portfolio-v1-backup-'+stamp, JSON.stringify(dump));
+    }catch(e){}
+  }
+
+  /* 占位图（新增项目 / 待替换图片） */
+  var PLACEHOLDER="data:image/svg+xml;charset=utf-8,"+encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#F5F5F3"/><text x="50%" y="50%" fill="#9B9B99" font-family="Arial" font-size="22" text-anchor="middle" dominant-baseline="middle">图片占位 · 点击替换</text></svg>');
+
+  function normBody(b){
+    b=b||{en:"",zh:""};
+    b.en=Array.isArray(b.en)?b.en.map(fmt).join("<br><br>"):(b.en?fmt(b.en):"");
+    b.zh=Array.isArray(b.zh)?b.zh.map(fmt).join("<br><br>"):(b.zh?fmt(b.zh):"");
+    return b;
+  }
+  /* 单张图片归一化：容器参数（ratio/frame/cw/ch）与图片内部参数（zoom/tx/ty）相互独立 */
+  function normItem(it){
+    if(!it||typeof it!=="object") return it;
+    it.zoom=Number.isFinite(+it.zoom)&&+it.zoom>0?+it.zoom:1;
+    it.tx=Number.isFinite(+it.tx)?+it.tx:0;
+    it.ty=Number.isFinite(+it.ty)?+it.ty:0;
+    return it;
+  }
+  function normProject(p){
+    p.cat=p.cat||"product"; p.year=p.year||"2026";
+    p.yr=Number.isFinite(+p.yr)?+p.yr:(parseInt(p.year,10)||2026);
+    p.team=p.team==="group"?"group":"individual";
+    p.catEn=p.catEn||""; p.catZh=p.catZh||""; p.title=p.title||"Untitled";
+    p.cardEn=p.cardEn||""; p.cardZh=p.cardZh||""; p.cover=p.cover||PLACEHOLDER;
+    p.body=normBody(p.body); p.meta=p.meta||[]; p.stages=p.stages||[];
+    p.stages.forEach(function(st){
+      ["items","models","views","renders","sliderItems"].forEach(function(k){
+        if(Array.isArray(st[k])) st[k].forEach(normItem);
+      });
+    });
+    return p;
+  }
+
+  function rememberRemoved(id){
+    try{
+      var list=JSON.parse(localStorage.getItem(STORE_REMOVED))||[];
+      if(list.indexOf(id)<0) list.push(id);
+      localStorage.setItem(STORE_REMOVED,JSON.stringify(list));
+    }catch(e){}
+  }
+  /* 读取优先级：① 与当前固化版本(seedId)匹配的本机草稿 → ② 导出文件自带 seed / 源码 DATA。
+     版本不一致（含旧版无 meta 的草稿）时，先把旧草稿备份到带时间戳的键，再用固化基线，绝不直接删除。 */
+  function loadProjects(){
+    var meta=readMeta();
+    var stored=null;
+    try{ var raw=JSON.parse(localStorage.getItem(STORE_PROJECTS)); if(Array.isArray(raw)) stored=raw.map(normProject); }catch(e){}
+    if(stored && meta.seedId===SEED_ID){
+      var removed=[];
+      try{ removed=JSON.parse(localStorage.getItem(STORE_REMOVED))||[]; }catch(e){ removed=[]; }
+      var have={}; stored.forEach(function(pp){ have[pp.id]=1; });
+      var added=false;
+      BASE_PROJECTS.forEach(function(pp){
+        if(have[pp.id]||removed.indexOf(pp.id)>=0) return;
+        stored.push(normProject(JSON.parse(JSON.stringify(pp)))); added=true;
+      });
+      if(added){ try{ localStorage.setItem(STORE_PROJECTS,JSON.stringify(stored)); }catch(e){} }
+      return stored;
+    }
+    /* 无匹配草稿：若存在旧存档，先备份（保留编辑记录） */
+    if(stored) backupLegacyStore();
+    storeMigrated=true;
+    var base=JSON.parse(JSON.stringify(BASE_PROJECTS)).map(normProject);
+    try{ if(BASE_REMOVED.length) localStorage.setItem(STORE_REMOVED,JSON.stringify(BASE_REMOVED)); }catch(e){}
+    writeMeta();
+    try{ localStorage.setItem(STORE_PROJECTS,JSON.stringify(base)); }catch(e){}
+    return base;
+  }
+  function loadEdits(){
+    if(storeMigrated){
+      var be=JSON.parse(JSON.stringify(BASE_EDITS));
+      try{ localStorage.setItem(STORE_EDITS,JSON.stringify(be)); }catch(e){}
+      return be;
+    }
+    var meta=readMeta();
+    try{
+      var raw=JSON.parse(localStorage.getItem(STORE_EDITS));
+      if(raw && meta.seedId===SEED_ID) return raw;
+    }catch(e){}
+    return JSON.parse(JSON.stringify(BASE_EDITS));
+  }
+
+  var state={ projects:loadProjects() };
+  window.__state=state;
+  var edits=loadEdits();
+  var editing=EDIT_MODE, pickedPtr=null, videoPtr=null, pdfPtr=null;
+  var picker=document.getElementById('img-picker');
+  var vPicker=document.getElementById('video-picker');
+  var pPicker=document.getElementById('pdf-picker');
+
+  function saveProjects(){ if(!editing) return; try{ localStorage.setItem(STORE_PROJECTS,JSON.stringify(state.projects)); }catch(e){ alert('本机存储空间不足，大图未能全部保存；建议压缩图片后再试，或先点「导出 HTML」固化当前内容。'); } }
+  function saveEdits(){ if(!editing) return; try{ localStorage.setItem(STORE_EDITS,JSON.stringify(edits)); }catch(e){} }
+
+  /* ---- 路径指针：定位到 state 字段，如 projects.0.title ---- */
+  function resolvePtr(ptr){
+    var parts=ptr.replace(/\[(\d+)\]/g,'.$1').split('.').filter(Boolean);
+    if(parts[0]!=='projects') return null;
+    var cur=state.projects;
+    for(var i=1;i<parts.length;i++){
+      var k=parts[i];
+      if(i===parts.length-1) return {parent:cur,key:k};
+      cur=cur[k]; if(cur==null) return null;
+    }
+    return null;
+  }
+  function setPtr(ptr,val){ var r=resolvePtr(ptr); if(r){ console.log("SETPTR",ptr,String(val).slice(0,60)); r.parent[r.key]=val; } }
+
+  function blankProject(){
+    var pid='p'+Date.now().toString(36);
+    return normProject({ id:pid, cat:"product", year:"2026", yr:2026, team:"individual", catEn:"New Project", catZh:"新项目",
+      title:"Untitled Project", cardEn:"", cardZh:"", quote:null,
+      body:{en:"Describe this project…",zh:"描述这个项目…"}, meta:[], stages:[blankStage()] });
+  }
+  function blankStage(){ return {no:"01",name:{en:"Overview",zh:"概览"},layout:"solo",items:[blankItem("solo")]}; }
+  function blankItem(layout){
+    var ratio=layout==="grid-3"?"r-1x1":((layout==="solo"||layout==="wall")?"r-3x2":"r-4x3");
+    return {src:PLACEHOLDER,alt:"",frame:"contain",ratio:ratio,zoom:1,tx:0,ty:0,capEn:"",capZh:""};
+  }
+
+  /* 自动适配：仅生成初始图片框比例，不限制后续手动调整；特殊排版结构保持不变 */
+  function autoRatio(layout,arrKey){
+    if(arrKey==="views"||arrKey==="renders"||arrKey==="models") return "r-1x1";
+    if(layout==="grid-3") return "r-1x1";
+    if(layout==="partners") return "r-3x2";
+    if(layout==="solo"||layout==="wall") return "r-3x2";
+    return "r-4x3";
+  }
+  function applyAutoFit(st){
+    ["items","models","views","renders"].forEach(function(k){
+      if(Array.isArray(st[k])) st[k].forEach(function(it){
+        it.ratio=autoRatio(st.layout,k);
+        it.cw=""; it.ch="";
+        it.frameFree=false;
+      });
+    });
+  }
+
+  /* ================= 静态区渲染（首页 / 简历 / 联系） ================= */
+  function renderStatic(){
+    var factsEl=document.getElementById("hero-facts");
+    factsEl.innerHTML=DATA.facts.map(function(f){
+      var v=f.mail?'<a href="mailto:'+esc(f.mail)+'" style="text-decoration:none;border-bottom:1px solid var(--line)">'+esc(f.mail)+'</a>':esc(f.vEn);
+      var vZh=f.mail?esc(f.mail):esc(f.vZh);
+      return '<div class="fact"><span class="k en">'+esc(f.kEn)+'</span><span class="k zh">'+esc(f.kZh)+'</span><span class="v en">'+v+'</span><span class="v zh">'+vZh+'</span></div>';
+    }).join("");
+    document.getElementById("img-portrait").src=(SEED&&SEED.portrait)?SEED.portrait:DATA.portrait;
+    document.getElementById("cv-link").href=(SEED&&SEED.cvPdf)?SEED.cvPdf:DATA.cv.pdf;
+    document.getElementById("cv-list").innerHTML=DATA.cv.rows.map(function(r){
+      return '<dt><span class="en">'+esc(r.kEn)+'</span><span class="zh">'+esc(r.kZh)+'</span></dt><dd class="en">'+r.vEn+'</dd><dd class="zh">'+r.vZh+'</dd>';
+    }).join("");
+    document.getElementById("contact-mails").innerHTML=DATA.mails.map(function(m){
+      return '<div><span class="label">'+esc(m.label)+'</span><a href="mailto:'+esc(m.addr)+'">'+esc(m.addr)+'</a></div>';
+    }).join("");
+    var linkData=(SEED&&Array.isArray(SEED.links))?SEED.links:DATA.links;
+    document.getElementById("contact-links").innerHTML=linkData.map(function(l){
+      return '<a href="'+esc(l.href)+'" target="_blank" rel="noopener"><span class="en">'+esc(l.en)+'</span><span class="zh">'+esc(l.zh)+'</span><span>'+esc(l.arrow)+'</span></a>';
+    }).join("");
+    document.querySelectorAll('[data-eid]').forEach(function(el){
+      var id=el.getAttribute('data-eid');
+      if(el.tagName==='IMG'){ if(edits.img[id]) el.src=edits.img[id]; }
+      else { if(edits.text[id]!=null) el.innerHTML=edits.text[id]; }
+    });
+  }
+
+  /* ================= 作品索引卡片 ================= */
+  function renderIndex(){
+    document.getElementById("index").innerHTML=state.projects.map(function(p,pi){
+      return '<a class="card" href="#'+p.id+'" data-cat="'+esc(p.cat)+'">'+
+        '<div class="frame"><img src="'+esc(p.cover||PLACEHOLDER)+'" alt="'+esc(p.title)+'"'+(p.coverPos?' style="object-position:'+esc(p.coverPos)+'"':'')+'></div>'+
+        '<div class="card-meta"><span class="en">'+esc(p.year)+'-'+(p.team==="group"?"Group":"Individual")+'</span><span class="zh">'+esc(p.year)+(p.team==="group"?"-小组":"-个人")+'</span>'+
+          '<span class="en">'+esc(catLabel(p.cat,"en"))+'</span><span class="zh">'+esc(catLabel(p.cat,"zh"))+'</span></div>'+
+        '<div class="card-t">'+
+          (p.titleZh
+            ? '<span class="en" data-ptr="projects.'+pi+'.title">'+esc(p.title)+'</span><span class="zh" data-ptr="projects.'+pi+'.titleZh">'+esc(p.titleZh)+'</span>'
+            : '<span data-ptr="projects.'+pi+'.title">'+esc(p.title)+'</span>')+
+        '</div>'+
+        '<p class="card-d en" data-ptr="projects.'+pi+'.cardEn">'+esc(p.cardEn)+'</p>'+
+        '<p class="card-d zh" data-ptr="projects.'+pi+'.cardZh">'+esc(p.cardZh)+'</p></a>';
+    }).join("");
+  }
+
+  /* ================= 项目详情 ================= */
+  function renderEntries(){
+    var entriesEl=document.getElementById("entries");
+    entriesEl.innerHTML=state.projects.map(function(p,pi){
+      var head='<div class="e-head">'+
+        '<span class="e-cat en" data-ptr="projects.'+pi+'.catEn">'+esc(p.catEn)+'</span>'+
+        '<span class="e-cat zh" data-ptr="projects.'+pi+'.catZh">'+esc(p.catZh)+'</span>'+
+        '<span class="e-meta-r" data-ptr="projects.'+pi+'.year">'+esc(p.year)+'</span></div>'+
+        '<div class="e-title"><h3 class="h-proj">'+
+          (p.titleZh
+            ? '<span class="en" data-ptr="projects.'+pi+'.title">'+esc(p.title)+'</span><span class="zh" data-ptr="projects.'+pi+'.titleZh">'+esc(p.titleZh)+'</span>'
+            : '<span data-ptr="projects.'+pi+'.title">'+esc(p.title)+'</span>')+
+        '</h3>'+
+          (p.team==="group"&&p.members?
+            '<p class="e-members"><span class="en" data-ptr="projects.'+pi+'.members.en">'+esc(p.members.en)+'</span><span class="zh" data-ptr="projects.'+pi+'.members.zh">'+esc(p.members.zh)+'</span></p>':"")+
+        '</div>';
+
+      var pmProject='<div class="pm-bar pm-project"><span class="pm-label">项目</span>'+
+        '<button type="button" class="pm-btn" data-act="add-stage" data-pi="'+pi+'">+ 图片组</button>'+
+        '<button type="button" class="pm-btn danger" data-act="del-project" data-pi="'+pi+'">删除项目</button></div>';
+
+      var quote=p.quote?'<div class="qband"><p class="en" data-ptr="projects.'+pi+'.quote.en">'+esc(p.quote.en)+'</p><p class="zh" data-ptr="projects.'+pi+'.quote.zh">'+esc(p.quote.zh)+'</p></div>':"";
+
+      /* 简介两语都为空时不渲染文本块（也不留多余间距） */
+      var hasBody=!!((p.body.en&&p.body.en.replace(/\s/g,''))||(p.body.zh&&p.body.zh.replace(/\s/g,'')));
+      var text=hasBody?('<div class="e-text"><div>'+
+        '<div class="body en" data-ptr="projects.'+pi+'.body.en">'+p.body.en+'</div>'+
+        '<div class="body zh" data-ptr="projects.'+pi+'.body.zh">'+p.body.zh+'</div></div></div>'):'';
+
+      var stages=p.stages.map(function(st,si){ return renderStage(pi,si,st); }).join("");
+      return '<article class="entry" data-cat="'+p.cat+'" id="'+p.id+'">'+pmProject+head+quote+text+stages+'</article>';
+    }).join("");
+
+    var slot=document.getElementById("add-project-slot");
+    if(slot) slot.innerHTML='<button type="button" class="add-project" id="add-project-btn">+ 新增项目</button>';
+  }
+
+  function stageControls(pi,si,st){
+    var layouts=[["solo","单列"],["grid-2","两列横排"],["grid-3","三列横排"],["wall","照片墙"],["partners","合作伙伴"],["slider","双图轮播"],["slider-grid","相册+网格"],["pdf-row","PDF并排"],["product","产品页"]];
+    var opts=layouts.map(function(l){return '<option value="'+l[0]+'"'+(st.layout===l[0]?' selected':'')+'>'+l[1]+'</option>';}).join("");
+    return '<div class="pm-bar pm-stage">'+
+      '<select class="pm-select" data-act="set-layout" data-pi="'+pi+'" data-si="'+si+'">'+opts+'</select>'+
+      '<button type="button" class="pm-btn" data-act="auto-fit" data-pi="'+pi+'" data-si="'+si+'">自动适配</button>'+
+      '<button type="button" class="pm-btn" data-act="add-item" data-pi="'+pi+'" data-si="'+si+'">+ 图片</button>'+
+      '<button type="button" class="pm-btn" data-act="add-video" data-pi="'+pi+'" data-si="'+si+'">+ 视频</button>'+
+      '<button type="button" class="pm-btn" data-act="add-pdf" data-pi="'+pi+'" data-si="'+si+'">+ PDF</button></div>';
+  }
+
+  /* 图片内部 transform 样式：只作用于 <img>，绝不改变 Container 尺寸 */
+  function imgTransform(it){
+    var z=Number.isFinite(+it.zoom)&&+it.zoom>0?+it.zoom:1;
+    var x=Number.isFinite(+it.tx)?+it.tx:0, y=Number.isFinite(+it.ty)?+it.ty:0;
+    return "transform:translate("+x+"%,"+y+"%) scale("+z+");transform-origin:center center;";
+  }
+  function imgTouched(it){
+    var z=Number.isFinite(+it.zoom)?+it.zoom:1;
+    var x=Number.isFinite(+it.tx)?+it.tx:0, y=Number.isFinite(+it.ty)?+it.ty:0;
+    return Math.abs(z-1)>0.001||Math.abs(x)>0.001||Math.abs(y)>0.001;
+  }
+
+  /* 就地提交图片编辑：只更新数据与当前 DOM，不重渲染，避免轮播 currentIndex 被重置 */
+  function commitImgEdit(base,patch){
+    Object.keys(patch).forEach(function(k){ setPtr(base+'.'+k,patch[k]); });
+    var r=resolvePtr(base); if(!r) return;
+    var it=r.parent[r.key];
+    var img=document.querySelector('img.img-edit[data-item="'+base+'"]');
+    if(img) img.setAttribute('style',imgTransform(it));
+    document.querySelectorAll('[data-ptr="'+base+'"]').forEach(function(ctl){
+      if(ctl.classList.contains('zoom-range')) ctl.value=(+it.zoom).toFixed(2);
+      var grp=ctl.closest('.pm-group')||ctl.closest('.pv-tools');
+      if(grp){
+        grp.querySelectorAll('.zoom-val').forEach(function(n){n.textContent=Math.round(it.zoom*100)+'%';});
+        grp.querySelectorAll('[data-act="reset-img"]').forEach(function(n){
+          n.classList.toggle('is-hidden',!imgTouched(it));
+        });
+      }
+    });
+    saveProjects();
+  }
+
+  function figControls(base,it){
+    var fopts=[["cover","铺满裁切"],["contain","完整显示"]].map(function(f){return '<option value="'+f[0]+'"'+(it.frame===f[0]?' selected':'')+'>'+f[1]+'</option>';}).join("");
+    var ropts=[["","自由"],["r-16x9","横幅 16:9"],["r-3x2","横幅 3:2"],["r-4x3","方幅 4:3"],["r-4x5","竖幅 4:5"],["r-1x1","方形 1:1"]].map(function(r){return '<option value="'+r[0]+'"'+(it.ratio===r[0]?' selected':'')+'>'+r[1]+'</option>';}).join("");
+    var repl = it.type==="pdf"
+      ? '<button type="button" class="pm-btn" data-act="upload-pdf" data-ptr="'+base+'">上传本地 PDF</button>'+
+        '<button type="button" class="pm-btn" data-act="set-pdf" data-ptr="'+base+'">PDF 直链</button>'+
+        '<button type="button" class="pm-btn" data-act="repl-img" data-ptr="'+base+'.poster">替换封面</button>'
+      : (it.type==="video"
+        ? '<button type="button" class="pm-btn" data-act="upload-video" data-ptr="'+base+'">上传本地视频</button>'+
+          '<button type="button" class="pm-btn" data-act="set-video" data-ptr="'+base+'">视频直链</button>'+
+          '<button type="button" class="pm-btn" data-act="repl-img" data-ptr="'+base+'.thumb">换封面</button>'
+        : '<button type="button" class="pm-btn" data-act="repl-img" data-ptr="'+base+'.src">替换图</button>');
+    var sizeBtn=(it.cw||it.ch)?' <button type="button" class="pm-btn" data-act="reset-size" data-ptr="'+base+'">还原框尺寸</button>':"";
+    var z=Number.isFinite(+it.zoom)?+it.zoom:1;
+    return '<div class="pm-bar pm-fig">'+
+      '<div class="pm-group"><span class="pm-label">容器</span>'+
+        '<select class="pm-select" data-act="set-frame" data-ptr="'+base+'" data-field="frame">'+fopts+'</select>'+
+        '<select class="pm-select" data-act="set-ratio" data-ptr="'+base+'" data-field="ratio">'+ropts+'</select>'+sizeBtn+'</div>'+
+      '<div class="pm-group"><span class="pm-label">图片</span>'+
+        '<button type="button" class="pm-btn" data-act="zoom-out" data-ptr="'+base+'">−</button>'+
+        '<input type="range" class="zoom-range" min="0.5" max="3" step="0.01" value="'+z.toFixed(2)+'" data-act="set-zoom" data-ptr="'+base+'">'+
+        '<button type="button" class="pm-btn" data-act="zoom-in" data-ptr="'+base+'">＋</button>'+
+        '<span class="zoom-val">'+Math.round(z*100)+'%</span>'+
+        '<button type="button" class="pm-btn'+(imgTouched(it)?'':' is-hidden')+'" data-act="reset-img" data-ptr="'+base+'">重置图片</button></div>'+
+      '<div class="pm-group">'+repl+
+        '<button type="button" class="pm-btn" data-act="move-item" data-ptr="'+base+'" data-dir="up" title="前移">↑</button>'+
+        '<button type="button" class="pm-btn" data-act="move-item" data-ptr="'+base+'" data-dir="down" title="后移">↓</button>'+
+        '<button type="button" class="pm-btn danger" data-act="del-item" data-ptr="'+base+'">'+(it.type==="video"?"删除视频":"删除图")+'</button></div></div>';
+  }
+
+  function renderStage(pi,si,st){
+    var items=st.items||[];
+    var head=(st.no||st.name)?'<div class="stage-h">'+
+      '<span class="stage-name"><span class="en" data-ptr="projects.'+pi+'.stages['+si+'].name.en">'+esc(st.name?st.name.en:"")+'</span><span class="zh" data-ptr="projects.'+pi+'.stages['+si+'].name.zh">'+esc(st.name?st.name.zh:"")+'</span></span>'+
+      stageControls(pi,si,st)+'</div>':'<div class="stage-h">'+stageControls(pi,si,st)+'</div>';
+
+    function figure(it,ii,baseOverride){
+      /* 注意：本函数也直接传给 Array.map，其第三参是数组，只有字符串才视为显式 base */
+      var base=(typeof baseOverride==="string")?baseOverride:('projects.'+pi+'.stages['+si+'].items['+ii+']');
+      var frameCls="frame"+(it.frame==="cover"?" frame--cover":it.frame==="contain"?" frame--contain":"")+
+        (it.frameFree?" frame--free":"")+(it.frameOpen?" frame--open":"")+(it.ratio?" "+it.ratio:"");
+      var figCls=(it.narrow?"fig--narrow":"")+(it.span?(" span-"+it.span):"");
+      var sizeStyle="";
+      if(it.cw) sizeStyle+="width:"+it.cw+"%;";
+      if(it.ch) sizeStyle+="height:"+it.ch+"px;";
+      var media;
+      if(it.type==="video"){
+        var vurl=it.url||"";
+        if(!vurl && !it.local){
+          return '<figure class="'+figCls+' vid-empty">'+
+            '<div class="'+frameCls+'"><span class="en">＋ Video</span><span class="zh">＋ 视频</span></div>'+
+            '<figcaption class="cap en" data-ptr="'+base+'.capEn">'+esc(it.capEn||"")+'</figcaption>'+
+            '<figcaption class="cap zh" data-ptr="'+base+'.capZh">'+esc(it.capZh||"")+'</figcaption>'+
+            figControls(base,it)+'</figure>';
+        }
+        var vid=ytId(vurl), isFile=/\.(mp4|webm|ogg|ogv|mov|m4v)(\?|#|$)/i.test(vurl);
+        if(vid && !isFile){
+          /* 外部托管（YouTube）：先显示封面，点击后在页内播放，不跳转 */
+          var t=it.thumb||("https://i.ytimg.com/vi/"+vid+"/hqdefault.jpg");
+          media='<div class="vid-a" data-embed="'+esc(vid)+'">'+
+            '<img class="img-edit" src="'+esc(t)+'" alt="'+esc(it.alt||"Video")+'" data-ptr="'+base+'.thumb" data-item="'+base+'" style="'+imgTransform(it)+'">'+
+            '<span class="vid-play">▶</span></div>'+
+            '<a class="vid-yt-link" href="https://www.youtube.com/watch?v='+vid+'" target="_blank" rel="noopener noreferrer"><span class="en">Watch on YouTube ↗</span><span class="zh">在 YouTube 打开 ↗</span></a>';
+        } else {
+          /* 直链视频文件 / 本地文件：原生播放器（暂停、音量、进度、全屏） */
+          media='<div class="vid-a vid-file">'+
+            '<video class="vid-el" controls playsinline preload="metadata" webkit-playsinline'+
+            (it.thumb?' poster="'+esc(it.thumb)+'"':'')+
+            (vurl?' src="'+esc(vurl)+'"':'')+
+            (it.local?' data-local="'+esc(it.local)+'"':'')+'>'+
+            '<span class="en">Your browser cannot play this video.</span><span class="zh">此浏览器无法播放该视频。</span></video>'+
+            '<span class="vid-play">▶</span></div>';
+        }
+      } else if(it.type==="pdf"){
+        var poster=it.poster||it.src||PLACEHOLDER;
+        var viewId="pv-"+pi+"-"+si+"-"+ii;
+        media='<img class="img-edit" src="'+esc(poster)+'" alt="'+esc(it.alt||"PDF preview")+'" data-ptr="'+base+'.poster" data-item="'+base+'" style="'+imgTransform(it)+'">'+
+          '<button type="button" class="pdf-open" data-act="open-reader" data-src="'+esc(it.src||"")+'" data-local="'+esc(it.localPdf||"")+'" data-title="'+esc(it.pdfTitle||it.alt||"PDF")+'">'+
+          '<span class="pdf-open-ic">◧</span><span class="pdf-open-tx en">Read online</span><span class="pdf-open-tx zh">在线阅读</span></button>';
+      } else {
+        media='<img class="img-edit'+(it.lightbox?' zoom-img':'')+'"'+(it.lightbox?' data-zoom="1"':'')+' src="'+esc(it.src||PLACEHOLDER)+'" alt="'+esc(it.alt||"")+'" data-ptr="'+base+'.src" data-item="'+base+'" style="'+imgTransform(it)+'">';
+      }
+      var handle='<div class="rs-handle" data-rs="'+base+'"><span class="rs-ic">⇲</span></div>';
+      return '<figure class="'+figCls+'">'+
+        '<div class="'+frameCls+'"'+(sizeStyle?' style="'+sizeStyle+'"':'')+'>'+media+handle+'</div>'+
+        '<figcaption class="cap en" data-ptr="'+base+'.capEn">'+esc(it.capEn||"")+'</figcaption>'+
+        '<figcaption class="cap zh" data-ptr="'+base+'.capZh">'+esc(it.capZh||"")+'</figcaption>'+
+        figControls(base,it)+'</figure>';
+    }
+
+    function sliderHtml(slideItems, opts){
+      opts=opts||{}; var size=opts.size||2;
+      var slides=[]; for(var i=0;i<slideItems.length;i+=size) slides.push(slideItems.slice(i,i+size));
+      var slideCls=size===1?"m-slide single":"m-slide";
+      var basePath=opts.basePath||('projects.'+pi+'.stages['+si+'].items');
+      return '<div class="m-slider'+(opts.auto?" auto":"")+(opts.fit?" m-slider--fit":"")+'"'+(opts.auto?' data-auto="1"':'')+' tabindex="0" role="group"><div class="m-track">'+
+        slides.map(function(sl,g){return '<div class="'+slideCls+'">'+sl.map(function(it,k){return figure(it,g*size+k,basePath+'['+(g*size+k)+']');}).join("")+'</div>';}).join("")+
+        '</div><div class="m-bar"><div class="m-nav">'+
+        '<button type="button" class="m-btn" data-prev aria-label="Previous">←</button>'+
+        '<button type="button" class="m-btn" data-next aria-label="Next">→</button></div>'+
+        '<span class="m-idx"><span class="m-hint en">'+(opts.auto?"Auto-play":"Swipe or use arrows")+'</span><span class="m-hint zh">'+(opts.auto?"自动播放":"左右滑动")+'</span><span data-idx>01</span> / '+pad(slides.length)+'</span></div></div>';
+    }
+
+    var inner="";
+    if(st.layout==="slider"){
+      inner=sliderHtml(items,{size:st.slideSize||2, auto:st.auto, fit:st.fit});
+    } else if(st.layout==="grid-2"){ inner='<div class="m-grid m-grid--2">'+items.map(figure).join("")+'</div>'; }
+    else if(st.layout==="grid-3"){ inner='<div class="m-grid m-grid--3">'+items.map(figure).join("")+'</div>'; }
+    else if(st.layout==="wall"){ inner='<div class="m-wall">'+items.map(figure).join("")+'</div>'; }
+    else if(st.layout==="partners"){ inner='<div class="m-partners">'+items.map(figure).join("")+'</div>'; }
+    else if(st.layout==="slider-grid"){
+      var sgItems=st.sliderItems||[];
+      var sgHtml=sgItems.length?sliderHtml(sgItems,{size:1,auto:st.auto,fit:st.fit,basePath:'projects.'+pi+'.stages['+si+'].sliderItems'}):'';
+      inner='<div class="m-slider-grid">'+sgHtml+'<div class="m-grid m-grid--'+(st.gridCols||2)+'">'+items.map(figure).join("")+'</div></div>';
+    }
+    else if(st.layout==="pdf-row"){
+      var pdfs=st.pdfs||[];
+      var pdfHtml='<div class="pdf-row">'+pdfs.map(function(pd){
+        var psrc=esc(pd.src||"");
+        var pkey=esc(pd.key||"");
+        var tEn=esc(pd.titleEn||"PDF"), tZh=esc(pd.titleZh||pd.titleEn||"PDF");
+        var panelBody=pd.img
+          ? '<div class="pdf-panel-body pdf-panel-body--img"><img class="pdf-panel-img" src="'+esc(pd.img)+'" alt="'+esc(pd.titleEn||"PDF preview")+'"></div>'
+          : '<div class="pdf-panel-body"><div class="pdf-inline"'+(pkey?' data-pdf-key="'+pkey+'"':'')+' data-pdf-src="'+psrc+'"></div></div>';
+        return '<div class="pdf-panel">'+
+          '<div class="pdf-panel-head">'+
+            '<span class="pdf-panel-title"><span class="en">'+tEn+'</span><span class="zh">'+tZh+'</span></span>'+
+            (pd.img?'':'<button type="button" class="pdf-panel-open" data-act="open-reader"'+(pkey?' data-pdf-key="'+pkey+'"':'')+' data-src="'+psrc+'" data-title="'+tEn+'">'+
+              '<span class="en">Read online</span><span class="zh">在线阅读</span></button>')+
+          '</div>'+
+          panelBody+
+        '</div>';
+      }).join("")+'</div>';
+      var pdfGrid=items.length?'<div class="m-grid m-grid--'+(st.gridCols||2)+'">'+items.map(figure).join("")+'</div>':'';
+      inner=pdfHtml+pdfGrid;
+    }
+    else if(st.layout==="duo"){
+      inner='<div class="m-grid m-grid--2 duo">'+
+        '<div class="duo-col">'+sliderHtml(st.models||[],{auto:true,size:1,basePath:'projects.'+pi+'.stages['+si+'].models'})+'</div>'+
+        '<div class="duo-col">'+sliderHtml(items,{size:2})+'</div></div>';
+    }
+    else if(st.layout==="product"){
+      var stageBase='projects.'+pi+'.stages['+si+']';
+      function thumb(it,ii){
+        var b=stageBase+'.views['+ii+']';
+        var z=Number.isFinite(+it.zoom)?+it.zoom:1;
+        return '<div class="pv"><img class="img-edit" src="'+esc(it.src||PLACEHOLDER)+'" alt="'+esc(it.alt||"")+'" data-ptr="'+b+'.src" data-item="'+b+'" style="'+imgTransform(it)+'">'+
+          '<button type="button" class="pm-btn pv-del" data-act="del-item" data-ptr="'+b+'">×</button></div>'+
+          '<div class="pm-bar pv-tools"><button type="button" class="pm-btn" data-act="zoom-out" data-ptr="'+b+'">−</button>'+
+          '<input type="range" class="zoom-range" min="0.5" max="3" step="0.01" value="'+z.toFixed(2)+'" data-act="set-zoom" data-ptr="'+b+'">'+
+          '<button type="button" class="pm-btn" data-act="zoom-in" data-ptr="'+b+'">＋</button>'+
+          '<button type="button" class="pm-btn'+(imgTouched(it)?'':' is-hidden')+'" data-act="reset-img" data-ptr="'+b+'">重置</button></div>';
+      }
+      var viewsHtml='<div class="prod-views">'+(st.views||[]).map(thumb).join("")+
+        '<button type="button" class="pm-btn pv-add" data-act="add-view" data-pi="'+pi+'" data-si="'+si+'">+ 视图</button></div>';
+      inner='<div class="m-grid m-grid--2 product">'+
+        '<div class="prod-col prod-col--media"><div class="prod-showcase">'+viewsHtml+
+          '<div class="prod-main">'+sliderHtml(st.renders||[],{size:1,auto:true,basePath:stageBase+'.renders'})+'</div></div></div>'+
+        '<div class="prod-col">'+sliderHtml(items,{size:1})+'</div></div>';
+    }
+    else if(st.layout==="board"){
+      var bBase='projects.'+pi+'.stages['+si+']';
+      function boardImg(col,path){
+        var cls='img-edit'+(col.lightbox?' zoom-img':'');
+        var zoomAttr=col.lightbox?' data-zoom="1"':'';
+        var op=col.pos?('object-position:'+col.pos+';'):'';
+        return '<figure class="cb-fig">'+
+          '<div class="cb-frame '+(col.fit==="contain"?"cb-frame--contain":"cb-frame--cover")+'" style="aspect-ratio:'+col.ar+'">'+
+            '<img class="'+cls+'"'+zoomAttr+' src="'+esc(col.src||PLACEHOLDER)+'" alt="'+esc(col.alt||"")+'" data-ptr="'+path+'.src" data-item="'+path+'" style="'+op+'">'+
+          '</div>'+
+          '<figcaption class="cap en" data-ptr="'+path+'.capEn">'+esc(col.capEn||"")+'</figcaption>'+
+          '<figcaption class="cap zh" data-ptr="'+path+'.capZh">'+esc(col.capZh||"")+'</figcaption>'+
+        '</figure>';
+      }
+      function boardCell(col,ri,ci){
+        var path=bBase+'.rows['+ri+'].cols['+ci+']';
+        if(col.t==="ph"){
+          return '<figure class="cb-fig">'+
+            '<div class="cb-frame cb-ph" style="aspect-ratio:'+col.ar+'">'+
+              '<span class="en" data-ptr="'+path+'.textEn">'+esc(col.textEn||"")+'</span>'+
+              '<span class="zh" data-ptr="'+path+'.textZh">'+esc(col.textZh||"")+'</span>'+
+            '</div>'+
+            '<figcaption class="cap en" data-ptr="'+path+'.capEn">'+esc(col.capEn||"")+'</figcaption>'+
+            '<figcaption class="cap zh" data-ptr="'+path+'.capZh">'+esc(col.capZh||"")+'</figcaption>'+
+          '</figure>';
+        }
+        if(col.t==="stack"){
+          var itemsHtml=(col.items||[]).map(function(it,k){
+            var ip=path+'.items['+k+']';
+            var itemCls=k===0?'cb-stack-logo-item':'cb-stack-qr-item';
+            var frameCls=k===0?'cb-stack-logo':'';
+            return '<div class="cb-stack-item '+itemCls+'">'+
+              '<div class="cb-frame cb-frame--contain '+frameCls+'" style="aspect-ratio:'+it.ar+'">'+
+                '<img class="img-edit'+(it.lightbox?' zoom-img':'')+'"'+(it.lightbox?' data-zoom="1"':'')+' src="'+esc(it.src||PLACEHOLDER)+'" alt="'+esc(it.alt||"")+'" data-ptr="'+ip+'.src" data-item="'+ip+'">'+
+              '</div>'+
+              '<div class="cap en" data-ptr="'+ip+'.capEn">'+esc(it.capEn||"")+'</div>'+
+              '<div class="cap zh" data-ptr="'+ip+'.capZh">'+esc(it.capZh||"")+'</div>'+
+            '</div>';
+          }).join("");
+          return '<figure class="cb-fig cb-stack"><div class="cb-stack-body">'+itemsHtml+'</div></figure>';
+        }
+        return boardImg(col,path);
+      }
+      inner='<div class="cb-board">'+(st.rows||[]).map(function(row,ri){
+        var tpl=row.colsStyle?(' style="grid-template-columns:'+row.colsStyle+'"'):"";
+        return '<div class="cb-row'+(row.cls?(' '+row.cls):"")+'"'+tpl+'>'+
+          (row.cols||[]).map(function(col,ci){return boardCell(col,ri,ci);}).join("")+
+        '</div>';
+      }).join("")+'</div>';
+    }
+    else if(st.layout==="fit-row"){
+      inner='<div class="fit-row">'+items.map(figure).join("")+'</div>';
+    }
+    else if(st.layout==="outcome-duo"){
+      /* Care Aware Final outcome：左列画册；右列毕业展图 + 视频上下堆叠，两列媒体等高 */
+      inner='<div class="outcome-duo">'+
+        '<div class="od-col od-left">'+figure(items[0],0)+'</div>'+
+        '<div class="od-col od-right"><div class="od-stack">'+figure(items[1],1)+figure(items[2],2)+'</div></div>'+
+      '</div>';
+    }
+    else { inner='<div class="stage-solo">'+items.map(figure).join("")+'</div>'; }
+
+    var gapStyle=st.soloGap?' style="margin-top:24px;"':"";
+    var cls="stage"+(st.layout==="partners"?" stage--nolabel":"")+(st.frameless?" stage--frameless":"");
+    return '<div class="'+cls+'"'+gapStyle+'>'+head+inner+'</div>';
+  }
+
+  /* ================= 交互：语言 / 筛选 / 轮播 ================= */  function initLang(){
+    var root=document.documentElement, btns=document.querySelectorAll('[data-setlang]');
+    function setLang(lang){ root.setAttribute('data-lang',lang);
+      for(var i=0;i<btns.length;i++){ btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang')===lang); } }
+    for(var i=0;i<btns.length;i++){ btns[i].addEventListener('click',function(){ setLang(this.getAttribute('data-setlang')); }); }
+    setLang('en');
+  }
+
+  function initFilter(){
+    var chips=document.querySelectorAll('[data-filter]');
+    var entries=document.querySelectorAll('.entry, .card');
+    var counted=document.querySelectorAll('.entry');
+    var counts={all:0};
+    for(var j=0;j<counted.length;j++){
+      var el=counted[j], cat=el.getAttribute('data-cat');
+      if(el.getAttribute('data-project')==='0'){ counts[cat]=counts[cat]||0; continue; }
+      counts[cat]=(counts[cat]||0)+1; counts.all++;
+    }
+    var out=document.querySelectorAll('[data-count]');
+    for(var k=0;k<out.length;k++){ var key=out[k].getAttribute('data-count'); out[k].textContent=pad(counts[key]||0); }
+    var wc=document.getElementById('work-count'); if(wc) wc.textContent=pad(counts.all);
+    function apply(cat){
+      for(var m=0;m<chips.length;m++){ chips[m].classList.toggle('on', chips[m].getAttribute('data-filter')===cat); }
+      for(var n=0;n<entries.length;n++){ var c=entries[n].getAttribute('data-cat');
+        entries[n].style.display=(cat==='all'||c===cat)?'':'none'; }
+    }
+    for(var m=0;m<chips.length;m++){ chips[m].addEventListener('click',function(){ apply(this.getAttribute('data-filter')); }); }
+  }
+
+  function initSliders(){
+    var sliders=document.querySelectorAll('.m-slider');
+    for(var s=0;s<sliders.length;s++){
+      (function(el){
+        var track=el.querySelector('.m-track'), slides=el.querySelectorAll('.m-slide'),
+            prev=el.querySelector('[data-prev]'), next=el.querySelector('[data-next]'),
+            idx=el.querySelector('[data-idx]'), total=slides.length, cur=0;
+        var auto=el.getAttribute('data-auto')==="1", timer=null, paused=false;
+        function go(n){
+          if(!total) return;
+          n=(n+total)%total;
+          cur=n;
+          track.style.transform='translateX(-'+(cur*100)+'%)';
+          prev.disabled=total<=1; next.disabled=total<=1;
+          if(idx) idx.textContent=pad(cur+1);
+        }
+        prev.addEventListener('click',function(){ go(cur-1); });
+        next.addEventListener('click',function(){ go(cur+1); });
+        el.addEventListener('keydown',function(e){ if(e.key==='ArrowLeft'){go(cur-1);e.preventDefault();} if(e.key==='ArrowRight'){go(cur+1);e.preventDefault();} });
+        var x0=null;
+        el.addEventListener('pointerdown',function(e){ if(e.target.closest('.m-btn')) return; x0=e.clientX; });
+        el.addEventListener('pointerup',function(e){ if(x0===null) return; var dx=e.clientX-x0; x0=null; if(Math.abs(dx)>45) go(dx<0?cur+1:cur-1); });
+        el.addEventListener('pointercancel',function(){ x0=null; });
+        if(auto){
+          function tick(){ if(!paused) go(cur+1); }
+          timer=setInterval(tick,4200);
+          el.addEventListener('mouseenter',function(){ paused=true; });
+          el.addEventListener('mouseleave',function(){ paused=false; });
+          el.addEventListener('focusin',function(){ paused=true; });
+          el.addEventListener('focusout',function(){ paused=false; });
+        }
+        go(0);
+      })(sliders[s]);
+    }
+    /* fit 相册：把外框的比例变量 --ar 同步到 figure，让灰色图注宽度与照片一致、左缘对齐 */
+    var fitFigs=document.querySelectorAll('.m-slider--fit .m-slide.single figure');
+    for(var fi=0;fi<fitFigs.length;fi++){
+      var fig=fitFigs[fi], fr=fig.querySelector('.frame');
+      if(fr){ var ar=getComputedStyle(fr).getPropertyValue('--ar'); if(ar&&ar.trim()) fig.style.setProperty('--ar',ar.trim()); }
+    }
+  }
+
+  /* ================= 编辑态绑定 ================= */
+  var CONTROL_TAGS=['SELECT','INPUT','TEXTAREA','BUTTON','A','IMG','TEXTAREA'];
+  function onPtrInput(e){
+    var el=e.currentTarget;
+    if(CONTROL_TAGS.indexOf(el.tagName)>=0) return;
+    var ptr=el.getAttribute('data-ptr');
+    setPtr(ptr, el.innerHTML);
+    saveProjects();
+  }
+  function onEidInput(e){
+    var el=e.currentTarget, id=el.getAttribute('data-eid');
+    edits.text[id]=el.innerHTML; saveEdits();
+  }
+  function bindEditing(){
+    document.querySelectorAll('[data-ptr]').forEach(function(el){
+      if(el.tagName==='IMG'||CONTROL_TAGS.indexOf(el.tagName)>=0) return;
+      el.setAttribute('contenteditable','true');
+      el.classList.add('editable');
+      el.addEventListener('input',onPtrInput);
+    });
+    /* 静态区（首页/预留位等）data-eid 文字同样可编辑；图片走点击替换流程 */
+    document.querySelectorAll('[data-eid]').forEach(function(el){
+      if(el.tagName==='IMG'||CONTROL_TAGS.indexOf(el.tagName)>=0) return;
+      el.setAttribute('contenteditable','true');
+      el.classList.add('editable');
+      el.addEventListener('input',onEidInput);
+    });
+  }
+
+  function parentItem(base){
+    var parts=base.replace(/\[(\d+)\]/g,'.$1').split('.').filter(Boolean);
+    var cur=state.projects, arr=null, idx=null;
+    for(var i=1;i<parts.length;i++){
+      var k=parts[i];
+      if(i===parts.length-2 && Array.isArray(cur[k])){ arr=cur[k]; idx=Number(parts[i+1]); break; }
+      cur=cur[k];
+    }
+    return {arr:arr, idx:idx};
+  }
+
+  /* ================= PDF 内嵌预览（pdf.js 懒加载） ================= */
+  var PDFJS_SRC="assets/vendor/pdf.min.js";
+  var PDFJS_WRK="assets/vendor/pdf.worker.min.js";
+  function loadPdf(url,view){
+    view.innerHTML='<div class="pdf-note"><span class="en">Loading PDF…</span><span class="zh">正在载入 PDF…</span></div>';
+    function fail(){ view.innerHTML='<div class="pdf-note"><span class="en">Inline preview unavailable — use “Open PDF”.</span><span class="zh">无法内嵌预览，请点「打开 PDF」。</span></div>'; }
+    function run(){
+      try{
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc=PDFJS_WRK;
+        fetch(url,{credentials:"omit"}).then(function(res){
+          if(!res.ok) throw new Error("HTTP "+res.status);
+          return res.arrayBuffer();
+        }).then(function(buf){
+          return window.pdfjsLib.getDocument({data:new Uint8Array(buf)}).promise;
+        }).then(function(pdf){
+          view.innerHTML='';
+          var pages=pdf.numPages, done=0;
+          /* 单页文档：按可视高度适配，整页放下、无需滚动 */
+          var single=pages===1;
+          var box=view.parentNode;
+          var maxH=Math.max(320,(box&&box.clientHeight?box.clientHeight:560)-28);
+          var w=Math.max(260,(view.clientWidth||600)-28);
+          var targetW=Math.min(w*1.8,1100);
+          var chain=Promise.resolve();
+          for(var i=1;i<=pages;i++){
+            (function(p){
+              chain=chain.then(function(){
+                return pdf.getPage(p).then(function(pg){
+                  var vp=pg.getViewport({scale:1});
+                  var scale=targetW/vp.width;
+                  if(single) scale=Math.min(scale, maxH/vp.height);
+                  var v2=pg.getViewport({scale:scale});
+                  var cv=document.createElement('canvas');
+                  cv.width=v2.width; cv.height=v2.height; cv.className='pdf-page';
+                  if(single) cv.style.width='auto';
+                  view.appendChild(cv);
+                  return pg.render({canvasContext:cv.getContext('2d'),viewport:v2}).promise;
+                }).then(function(){ done++;
+                  if(done===pages) view.setAttribute('data-ready','1');
+                });
+              });
+            })(i);
+          }
+          chain.catch(function(){});
+        }).catch(fail);
+      }catch(e){ fail(); }
+    }
+    if(window.pdfjsLib) return run();
+    var s=document.createElement('script');
+    s.src=PDFJS_SRC; s.onload=run; s.onerror=fail;
+    document.head.appendChild(s);
+  }
+
+  /* 页面内并排 PDF：优先用内嵌 base64 数据包（file:// 直接打开也能读），否则走相对路径 fetch */
+  function initInlinePdfs(){
+    var nodes=document.querySelectorAll('.pdf-inline');
+    for(var i=0;i<nodes.length;i++){
+      var el=nodes[i];
+      if(el.getAttribute('data-init')) continue;
+      el.setAttribute('data-init','1');
+      var key=el.getAttribute('data-pdf-key');
+      var src=el.getAttribute('data-pdf-src')||"";
+      var dataUri=(key&&window.WTM_PDFS&&window.WTM_PDFS[key])?window.WTM_PDFS[key]:"";
+      if(dataUri) loadPdf(dataUri,el);
+      else if(src) loadPdf(src,el);
+    }
+  }
+
+  /* ================= 站内 PDF 阅读器（翻页 / 页码 / 缩放 / 适宽，无下载入口） ================= */
+  var rdEl=null, rdSrc="", rdPdf=null, rdDocCache={}, rdPage=1, rdZoom=1, rdFit='auto';
+
+  function ensurePdfJs(){
+    return new Promise(function(res,rej){
+      if(window.pdfjsLib){ res(window.pdfjsLib); return; }
+      var sc=document.createElement('script');
+      sc.src=PDFJS_SRC;
+      sc.onload=function(){ window.pdfjsLib?res(window.pdfjsLib):rej(new Error("pdfjs")); };
+      sc.onerror=function(){ rej(new Error("pdfjs")); };
+      document.head.appendChild(sc);
+    });
+  }
+  function loadPdfDoc(url){
+    if(!url) return Promise.reject(new Error("no src"));
+    if(rdDocCache[url]) return Promise.resolve(rdDocCache[url]);
+    return ensurePdfJs().then(function(lib){
+      lib.GlobalWorkerOptions.workerSrc=PDFJS_WRK;
+      return fetch(url,{credentials:"omit"}).then(function(res){
+        if(!res.ok) throw new Error("HTTP "+res.status);
+        return res.arrayBuffer();
+      }).then(function(buf){
+        return lib.getDocument({data:new Uint8Array(buf)}).promise;
+      });
+    }).then(function(pdf){ rdDocCache[url]=pdf; return pdf; });
+  }
+
+  function buildReader(){
+    if(rdEl) return rdEl;
+    rdEl=document.createElement('div');
+    rdEl.className='pdfrd'; rdEl.id='pdfrd';
+    rdEl.innerHTML='<div class="pdfrd-top"><span class="pdfrd-title" id="pdfrd-title">PDF</span>'+
+      '<span class="pdfrd-tools">'+
+      '<button type="button" class="pdfrd-b" data-rd="prev" aria-label="Previous page">←</button>'+
+      '<span class="pdfrd-page" id="pdfrd-page">01 / 01</span>'+
+      '<button type="button" class="pdfrd-b" data-rd="next" aria-label="Next page">→</button>'+
+      '<button type="button" class="pdfrd-b" data-rd="zoom-out" aria-label="Zoom out">−</button>'+
+      '<span class="pdfrd-zoom" id="pdfrd-zoom">100%</span>'+
+      '<button type="button" class="pdfrd-b" data-rd="zoom-in" aria-label="Zoom in">＋</button>'+
+      '<button type="button" class="pdfrd-b" data-rd="fit-width">适宽</button>'+
+      '<button type="button" class="pdfrd-b" data-rd="fit-height">适高</button>'+
+      '<button type="button" class="pdfrd-b" data-rd="close">关闭</button>'+
+      '</span></div><div class="pdfrd-body" id="pdfrd-body"><div class="pdfrd-note">Loading…</div></div>';
+    document.body.appendChild(rdEl);
+    rdEl.addEventListener('click',function(e){
+      var b=e.target.closest('[data-rd]');
+      if(b){
+        var a=b.getAttribute('data-rd');
+        if(a==='prev') turnPage(-1);
+        else if(a==='next') turnPage(1);
+        else if(a==='zoom-in'){ rdZoom=Math.min(3,+(rdZoom+0.2).toFixed(2)); rdFit='manual'; drawPage(); }
+        else if(a==='zoom-out'){ rdZoom=Math.max(0.4,+(rdZoom-0.2).toFixed(2)); rdFit='manual'; drawPage(); }
+        else if(a==='fit-width'){ rdFit='width'; rdZoom=1; drawPage(); }
+        else if(a==='fit-height'){ rdFit='height'; rdZoom=1; drawPage(); }
+        else if(a==='close') closeReader();
+        return;
+      }
+      if(e.target===rdEl) closeReader();
+    });
+    var tx=0,ty=0;
+    rdEl.addEventListener('touchstart',function(e){
+      if(e.touches.length!==1) return;
+      tx=e.touches[0].clientX; ty=e.touches[0].clientY;
+    },{passive:true});
+    rdEl.addEventListener('touchend',function(e){
+      if(!e.changedTouches||!e.changedTouches.length) return;
+      var dx=e.changedTouches[0].clientX-tx, dy=e.changedTouches[0].clientY-ty;
+      if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5) turnPage(dx<0?1:-1);
+    },{passive:true});
+    return rdEl;
+  }
+
+  function rdText(id,txt){ var n=document.getElementById(id); if(n) n.textContent=txt; }
+  function turnPage(delta){
+    if(!rdPdf) return;
+    var total=rdPdf.numPages;
+    if(total<1) return;
+    var next=((rdPage-1+delta)%total+total)%total+1;
+    if(next===rdPage) return;
+    rdPage=next; drawPage();
+  }
+  function drawPage(){
+    if(!rdPdf) return;
+    var body=document.getElementById('pdfrd-body');
+    if(!body) return;
+    var cs=window.getComputedStyle(body);
+    var padX=(parseFloat(cs.paddingLeft)||0)+(parseFloat(cs.paddingRight)||0);
+    var padY=(parseFloat(cs.paddingTop)||0)+(parseFloat(cs.paddingBottom)||0);
+    var tw=Math.max(240,(body.clientWidth||600)-padX-4);
+    var th=Math.max(240,(body.clientHeight||600)-padY-4);
+    var want=rdPage;
+    rdPdf.getPage(want).then(function(page){
+      if(want!==rdPage) return;
+      var base=page.getViewport({scale:1});
+      var fitW=tw/base.width, fitH=th/base.height;
+      var scale;
+      /* 默认「适合长边」：宽、高两种适配取更小的缩放，整页一屏放下 */
+      if(rdFit==='width') scale=fitW;
+      else if(rdFit==='height') scale=fitH;
+      else if(rdFit==='manual') scale=fitW*rdZoom;
+      else scale=Math.min(fitW,fitH);
+      var vp=page.getViewport({scale:scale});
+      var dpr=Math.min(window.devicePixelRatio||1,2);
+      var cv=document.createElement('canvas');
+      cv.width=Math.round(vp.width*dpr); cv.height=Math.round(vp.height*dpr);
+      cv.style.width=Math.round(vp.width)+"px"; cv.style.height=Math.round(vp.height)+"px";
+      var ctx=cv.getContext('2d');
+      var task=page.render({canvasContext:ctx,viewport:vp,transform:dpr!==1?[dpr,0,0,dpr,0,0]:null});
+      task.promise.then(function(){
+        if(want!==rdPage) return;
+        body.innerHTML=''; body.appendChild(cv);
+        rdText('pdfrd-page',pad(rdPage)+" / "+pad(rdPdf.numPages));
+        rdText('pdfrd-zoom',Math.round(scale*100)+"%");
+        var pb=rdEl.querySelector('[data-rd="prev"]'), nb=rdEl.querySelector('[data-rd="next"]');
+        if(pb) pb.disabled=rdPdf.numPages<=1;
+        if(nb) nb.disabled=rdPdf.numPages<=1;
+        body.scrollTop=0;
+      }).catch(function(){});
+    });
+  }
+  function openReader(src,title,localKey){
+    buildReader();
+    rdEl.classList.add('open');
+    document.body.style.overflow='hidden';
+    rdText('pdfrd-title',title||'PDF');
+    if(!src&&localKey){
+      var body0=document.getElementById('pdfrd-body');
+      body0.innerHTML='<div class="pdfrd-note"><span class="en">Loading PDF…</span><span class="zh">正在载入 PDF…</span></div>';
+      idbGet(localKey).then(function(blob){
+        if(!blob) throw new Error('missing');
+        if(!blobUrls['pdf:'+localKey]) blobUrls['pdf:'+localKey]=URL.createObjectURL(blob);
+        openReader(blobUrls['pdf:'+localKey],title);
+      }).catch(function(){
+        body0.innerHTML='<div class="pdfrd-note"><span class="en">This local PDF is not available in this browser.</span><span class="zh">本机未找到该 PDF，请重新上传。</span></div>';
+      });
+      return;
+    }
+    if(rdSrc===src&&rdPdf){ drawPage(); return; }
+    rdSrc=src; rdPage=1; rdZoom=1; rdFit='auto'; rdPdf=null;
+    var body=document.getElementById('pdfrd-body');
+    body.innerHTML='<div class="pdfrd-note"><span class="en">Loading PDF…</span><span class="zh">正在载入 PDF…</span></div>';
+    loadPdfDoc(src).then(function(pdf){
+      if(rdSrc!==src) return;
+      rdPdf=pdf; rdPage=1; drawPage();
+    }).catch(function(){
+      body.innerHTML='<div class="pdfrd-note"><span class="en">This PDF could not be loaded.</span><span class="zh">PDF 载入失败，请稍后再试。</span></div>';
+    });
+  }
+  function closeReader(){
+    if(!rdEl) return;
+    rdEl.classList.remove('open');
+    document.body.style.overflow='';
+  }
+
+  /* ================= 视频：本地文件（IndexedDB 持久保存）+ 页内播放 ================= */
+  var IDB_NAME="portfolio-videos", IDB_STORE="files", idbPromise=null, blobUrls={};
+  function idbOpen(){
+    if(idbPromise) return idbPromise;
+    idbPromise=new Promise(function(res,rej){
+      if(!window.indexedDB){ rej(new Error("no-idb")); return; }
+      var req=indexedDB.open(IDB_NAME,1);
+      req.onupgradeneeded=function(){ try{ req.result.createObjectStore(IDB_STORE); }catch(e){} };
+      req.onsuccess=function(){ res(req.result); };
+      req.onerror=function(){ rej(req.error||new Error("idb")); };
+    });
+    return idbPromise;
+  }
+  function idbPut(key,blob){
+    return idbOpen().then(function(db){ return new Promise(function(res,rej){
+      var tx=db.transaction(IDB_STORE,"readwrite");
+      tx.objectStore(IDB_STORE).put(blob,key);
+      tx.oncomplete=function(){ res(key); };
+      tx.onerror=function(){ rej(tx.error); };
+    }); });
+  }
+  function idbGet(key){
+    return idbOpen().then(function(db){ return new Promise(function(res,rej){
+      var tx=db.transaction(IDB_STORE,"readonly");
+      var rq=tx.objectStore(IDB_STORE).get(key);
+      rq.onsuccess=function(){ res(rq.result||null); };
+      rq.onerror=function(){ rej(rq.error); };
+    }); });
+  }
+  /* 从本地视频截一帧当封面 */
+  function grabPoster(key,ptr){
+    idbGet(key).then(function(blob){
+      if(!blob) return;
+      var u=URL.createObjectURL(blob);
+      var v=document.createElement("video");
+      v.muted=true; v.preload="auto"; v.src=u;
+      v.addEventListener("loadeddata",function(){
+        try{ v.currentTime=Math.min(1,(v.duration||2)/4); }catch(err){}
+      });
+      v.addEventListener("seeked",function(){
+        try{
+          var w=640, h=Math.round(w*(v.videoHeight||9)/(v.videoWidth||16));
+          var cv=document.createElement("canvas"); cv.width=w; cv.height=h;
+          cv.getContext("2d").drawImage(v,0,0,w,h);
+          var data=cv.toDataURL("image/jpeg",0.72);
+          if(data&&data.length<400000){ setPtr(ptr+".thumb",data); saveProjects(); renderAll(); }
+        }catch(err){}
+        setTimeout(function(){ URL.revokeObjectURL(u); },200);
+      });
+      v.load();
+    }).catch(function(){});
+  }
+  /* 用 PDF 首页生成封面缩略图 */
+  function makePdfPoster(ptr,src){
+    loadPdfDoc(src).then(function(pdf){ return pdf.getPage(1); }).then(function(page){
+      var vp0=page.getViewport({scale:1});
+      var w=Math.min(1100,Math.max(560,Math.round(vp0.width*1.2)));
+      var vp=page.getViewport({scale:w/vp0.width});
+      var cv=document.createElement("canvas");
+      cv.width=Math.round(vp.width); cv.height=Math.round(vp.height);
+      return page.render({canvasContext:cv.getContext("2d"),viewport:vp}).promise.then(function(){
+        var data=cv.toDataURL("image/jpeg",0.78);
+        if(data&&data.length<600000){ setPtr(ptr+".poster",data); saveProjects(); renderAll(); }
+      });
+    }).catch(function(){});
+  }
+  /* 渲染后把 IndexedDB 里的视频接到 <video src> 上 */
+  function hydrateVideos(){
+    var list=document.querySelectorAll("video[data-local]");
+    for(var i=0;i<list.length;i++){
+      (function(v){
+        var key=v.getAttribute("data-local");
+        if(!key) return;
+        if(blobUrls[key]){ v.src=blobUrls[key]; return; }
+        idbGet(key).then(function(blob){
+          if(!blob) throw new Error("missing");
+          var u=URL.createObjectURL(blob);
+          blobUrls[key]=u;
+          if(document.body.contains(v)){ v.src=u; v.load(); }
+        }).catch(function(){
+          var host=v.parentNode;
+          if(!host||!host.classList) return;
+          var fb=document.createElement("div");
+          fb.className="vid-fallback";
+          fb.innerHTML='<span><span class="en">Local video not found in this browser.<br>Upload it again, or use a hosted video link.</span><span class="zh">本机未找到该视频文件。<br>请重新上传，或改用视频直链。</span></span>';
+          v.style.display="none"; host.appendChild(fb);
+        });
+      })(list[i]);
+    }
+  }
+  /* 直链 / 本地视频：点封面即播放，播放后隐藏播放按钮 */
+  document.addEventListener("click",function(e){
+    var box=e.target.closest?e.target.closest(".vid-file"):null;
+    if(!box||document.body.classList.contains("editing")) return;
+    var v=box.querySelector("video");
+    if(!v) return;
+    box.classList.add("playing");
+    if(v.paused){ var pr=v.play(); if(pr&&pr.catch) pr.catch(function(){}); }
+  });
+  document.addEventListener("play",function(e){
+    var v=e.target;
+    if(v&&v.className&&String(v.className).indexOf("vid-el")>=0){
+      var box=v.closest(".vid-file"); if(box) box.classList.add("playing");
+    }
+  },true);
+  document.addEventListener("pause",function(e){
+    var v=e.target;
+    if(v&&v.className&&String(v.className).indexOf("vid-el")>=0&&!v.ended){
+      var box=v.closest(".vid-file"); if(box) box.classList.remove("playing");
+    }
+  },true);
+
+  /* 外部托管视频（YouTube）：点击封面在页内播放 */
+  document.addEventListener("click",function(e){
+    var box=e.target.closest?e.target.closest(".vid-a[data-embed]"):null;
+    if(!box||document.body.classList.contains("editing")) return;
+    var id=box.getAttribute("data-embed");
+    if(!id||box.getAttribute("data-playing")==="1") return;
+    box.setAttribute("data-playing","1");
+    var f=document.createElement("iframe");
+    f.className="vid-iframe";
+    f.src="https://www.youtube.com/embed/"+id+"?autoplay=1&rel=0&playsinline=1";
+    f.setAttribute("allow","accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen");
+    f.setAttribute("allowfullscreen","");
+    f.setAttribute("frameborder","0");
+    box.innerHTML=""; box.appendChild(f);
+  });
+
+  function bindActions(){
+    var root=document.getElementById('work');
+    root.onclick=function(e){
+      var btn=e.target.closest('[data-act]');
+      if(!btn) return;
+      var act=btn.getAttribute('data-act');
+      if(act==='open-reader'){
+        var rdKey=btn.getAttribute('data-pdf-key');
+        var rdSrc=btn.getAttribute('data-src');
+        if(rdKey&&window.WTM_PDFS&&window.WTM_PDFS[rdKey]) rdSrc=window.WTM_PDFS[rdKey];
+        openReader(rdSrc, btn.getAttribute('data-title'), btn.getAttribute('data-local'));
+        return;
+      }
+      if(!editing) return;
+      var pi=Number(btn.getAttribute('data-pi')), si=btn.getAttribute('data-si');
+      si=si==null?null:Number(si);
+      if(act==='del-project'){
+        if(!confirm('确定删除这个项目吗？此操作可在导出前用「还原默认」放弃。')) return;
+        var goneId=state.projects[pi]&&state.projects[pi].id;
+        state.projects.splice(pi,1);
+        if(goneId) rememberRemoved(goneId);
+        saveProjects(); renderAll();
+      } else if(act==='add-stage'){
+        state.projects[pi].stages.push(blankStage()); saveProjects(); renderAll();
+      } else if(act==='auto-fit'){
+        applyAutoFit(state.projects[pi].stages[si]); saveProjects(); renderAll();
+      } else if(act==='add-item'){
+        state.projects[pi].stages[si].items.push(blankItem(state.projects[pi].stages[si].layout)); saveProjects(); renderAll();
+      } else if(act==='add-view'){
+        var stg=state.projects[pi].stages[si];
+        if(!stg.views) stg.views=[];
+        stg.views.push({src:PLACEHOLDER,alt:"",frame:"cover",ratio:"r-1x1",zoom:1,tx:0,ty:0,capEn:"",capZh:""});
+        saveProjects(); renderAll();
+      } else if(act==='add-pdf'){
+        state.projects[pi].stages[si].items.push({type:"pdf",src:"",poster:"",alt:"",pdfTitle:"",frame:"contain",ratio:"r-16x9",zoom:1,tx:0,ty:0,capEn:"PDF document",capZh:"PDF 文档"});
+        saveProjects(); renderAll();
+      } else if(act==='upload-pdf'){
+        pdfPtr=btn.getAttribute('data-ptr');
+        if(pPicker) pPicker.click();
+      } else if(act==='set-pdf'){
+        var pp=btn.getAttribute('data-ptr');
+        var pu=prompt('粘贴 PDF 直链地址（托管在服务器上的 .pdf 文件），留空可清空',''); if(pu===null) return;
+        var clean=pu.trim();
+        setPtr(pp+'.src',clean); setPtr(pp+'.localPdf',''); saveProjects(); renderAll();
+        if(clean) makePdfPoster(pp,clean);
+      } else if(act==='upload-video'){
+        videoPtr=btn.getAttribute('data-ptr');
+        if(vPicker) vPicker.click();
+      } else if(act==='add-video'){
+        state.projects[pi].stages[si].items.push({type:"video",url:"",thumb:"",alt:"",frame:"cover",ratio:"r-1x1",zoom:1,tx:0,ty:0,capEn:"Video",capZh:"视频"});
+        saveProjects(); renderAll();
+      } else if(act==='zoom-in'||act==='zoom-out'){
+        var zb=btn.getAttribute('data-ptr');
+        var zr=resolvePtr(zb); if(zr){
+          var cur=Number.isFinite(+zr.parent[zr.key].zoom)&&+zr.parent[zr.key].zoom>0?+zr.parent[zr.key].zoom:1;
+          cur=act==='zoom-in'?cur+0.1:cur-0.1;
+          cur=Math.max(0.5,Math.min(3,+cur.toFixed(2)));
+          commitImgEdit(zb,{zoom:cur});
+        }
+      } else if(act==='reset-img'){
+        var ib=btn.getAttribute('data-ptr');
+        commitImgEdit(ib,{zoom:1,tx:0,ty:0});
+      } else if(act==='set-video'){
+        var vptr=btn.getAttribute('data-ptr');
+        var v=prompt('粘贴视频链接（YouTube / Vimeo 等），留空可清空',''); if(v===null) return;
+        setPtr(vptr+'.url', v.trim()); setPtr(vptr+'.thumb', ''); saveProjects(); renderAll();
+      } else if(act==='move-item'){
+        var mo=parentItem(btn.getAttribute('data-ptr'));
+        if(mo.arr){
+          var to=mo.idx+(btn.getAttribute('data-dir')==='up'?-1:1);
+          if(to>=0&&to<mo.arr.length){
+            var mv=mo.arr.splice(mo.idx,1)[0];
+            mo.arr.splice(to,0,mv); saveProjects(); renderAll();
+          }
+        }
+      } else if(act==='repl-img'){
+        pickedPtr=btn.getAttribute('data-ptr'); picker.click();
+      } else if(act==='del-item'){
+        var p=parentItem(btn.getAttribute('data-ptr'));
+        if(p.arr){ p.arr.splice(p.idx,1); saveProjects(); renderAll(); }
+      } else if(act==='reset-size'){
+        var zp=btn.getAttribute('data-ptr');
+        setPtr(zp+'.cw',""); setPtr(zp+'.ch',""); saveProjects(); renderAll();
+      }
+    };
+    root.onchange=function(e){
+      var sel=e.target.closest('select[data-act]');
+      if(!sel||!editing) return;
+      var act=sel.getAttribute('data-act');
+      var pi=Number(sel.getAttribute('data-pi')), si=sel.getAttribute('data-si');
+      si=si==null?null:Number(si);
+      if(act==='set-layout'){
+        var changed=state.projects[pi].stages[si];
+        changed.layout=sel.value; applyAutoFit(changed);
+        saveProjects(); renderAll();
+      }
+      else if(act==='set-frame'){ setPtr(sel.getAttribute('data-ptr')+'.frame', sel.value); saveProjects(); renderAll(); }
+      else if(act==='set-ratio'){
+        var rp=sel.getAttribute('data-ptr');
+        setPtr(rp+'.ratio', sel.value);
+        setPtr(rp+'.frameFree', sel.value==="");
+        saveProjects(); renderAll();
+      }
+    };
+    /* 缩放滑杆：实时预览，不触发整页重渲染；松手（change）时提交保存 */
+    root.oninput=function(e){
+      var rng=e.target.closest('input[type=range][data-act="set-zoom"]');
+      if(!rng||!editing) return;
+      var b=rng.getAttribute('data-ptr'), r=resolvePtr(b); if(!r) return;
+      var it=r.parent[r.key], z=+rng.value;
+      var x=Number.isFinite(+it.tx)?+it.tx:0, y=Number.isFinite(+it.ty)?+it.ty:0;
+      var img=document.querySelector('img.img-edit[data-item="'+b+'"]');
+      var css='translate('+x+'%,'+y+'%) scale('+z+')';
+      if(img) img.style.transform=css;
+      rng.parentElement.querySelectorAll('.zoom-val').forEach(function(n){n.textContent=Math.round(z*100)+'%';});
+    };
+    root.addEventListener('change',function(e){
+      var rng=e.target.closest('input[type=range][data-act="set-zoom"]');
+      if(!rng||!editing) return;
+      var b=rng.getAttribute('data-ptr');
+      setPtr(b+'.zoom',+rng.value); saveProjects();
+      rng.parentElement.querySelectorAll('[data-act="reset-img"]').forEach(function(n){n.classList.remove('is-hidden');});
+    },true);
+    var addBtn=document.getElementById('add-project-btn');
+    if(addBtn) addBtn.onclick=function(){
+      if(!editing) return;
+      state.projects.push(blankProject()); saveProjects(); renderAll();
+      var last=document.querySelector('.entry:last-of-type'); if(last) last.scrollIntoView({behavior:'smooth'});
+    };
+  }
+
+  /* ---- 编辑态：自由拖放改图尺寸 ---- */
+  function bindResize(){
+    document.querySelectorAll('[data-rs]').forEach(function(hd){
+      if(hd.__bound) return; hd.__bound=true;
+      hd.addEventListener('pointerdown',function(e){
+        if(!editing) return;
+        e.preventDefault(); e.stopPropagation();
+        var frame=hd.closest('.frame'); if(!frame) return;
+        var ptr=hd.getAttribute('data-rs');
+        var parentW=frame.parentElement.getBoundingClientRect().width;
+        var rect=frame.getBoundingClientRect();
+        var sx=e.clientX, sy=e.clientY, sw=rect.width, sh=rect.height;
+        function move(ev){
+          var nw=Math.max(120, sw+ev.clientX-sx);
+          var nh=Math.max(90, sh+ev.clientY-sy);
+          frame.style.width=(nw/parentW*100).toFixed(1)+'%';
+          frame.style.height=nh.toFixed(0)+'px';
+        }
+        function up(){
+          document.removeEventListener('pointermove',move);
+          document.removeEventListener('pointerup',up);
+          var f2=frame.getBoundingClientRect();
+          setPtr(ptr+'.cw',(f2.width/parentW*100).toFixed(1));
+          setPtr(ptr+'.ch',f2.height.toFixed(0));
+          saveProjects();
+        }
+        document.addEventListener('pointermove',move);
+        document.addEventListener('pointerup',up);
+      });
+    });
+  }
+
+  /* ---- 编辑态：框内图片拖拽平移（transform，不改变容器） ---- */
+  var panSuppressClick=false;
+  function bindImagePan(){
+    document.querySelectorAll('img.img-edit').forEach(function(img){
+      img.addEventListener('pointerdown',function(e){
+        if(!editing) return;
+        e.preventDefault(); e.stopPropagation();
+        var base=img.getAttribute('data-item'); if(!base) return;
+        var r=resolvePtr(base); if(!r) return; var it=r.parent[r.key];
+        var frame=img.closest('.frame')||img.closest('.pv'); if(!frame) return;
+        var rect=frame.getBoundingClientRect();
+        var sx=e.clientX, sy=e.clientY;
+        var x0=Number.isFinite(+it.tx)?+it.tx:0, y0=Number.isFinite(+it.ty)?+it.ty:0;
+        var moved=false;
+        img.classList.add('panning');
+        try{ img.setPointerCapture(e.pointerId); }catch(err){}
+        function move(ev){
+          var dx=(ev.clientX-sx)/rect.width*100, dy=(ev.clientY-sy)/rect.height*100;
+          if(Math.abs(ev.clientX-sx)>5||Math.abs(ev.clientY-sy)>5) moved=true;
+          var nx=Math.max(-60,Math.min(60,x0+dx)), ny=Math.max(-60,Math.min(60,y0+dy));
+          var z=Number.isFinite(+it.zoom)&&+it.zoom>0?+it.zoom:1;
+          img.style.transform='translate('+nx+'%,'+ny+'%) scale('+z+')';
+          img.__nx=nx; img.__ny=ny;
+        }
+        function up(){
+          img.classList.remove('panning');
+          img.removeEventListener('pointermove',move);
+          img.removeEventListener('pointerup',up);
+          img.removeEventListener('pointercancel',up);
+          if(moved){
+            setPtr(base+'.tx',+img.__nx.toFixed(2));
+            setPtr(base+'.ty',+img.__ny.toFixed(2));
+            saveProjects();
+            panSuppressClick=true;
+            setTimeout(function(){panSuppressClick=false;},120);
+          }
+        }
+        img.addEventListener('pointermove',move);
+        img.addEventListener('pointerup',up);
+        img.addEventListener('pointercancel',up);
+      });
+    });
+  }
+
+  /* 灯箱：点击放大 poster / zine，纯原生实现，离线可用；编辑态不触发 */
+  var lbEl=document.createElement('div');
+  lbEl.className='lightbox';
+  Array.prototype.forEach.call(document.querySelectorAll('.lightbox'),function(old){ old.parentNode.removeChild(old); });
+  lbEl.innerHTML='<button type="button" class="lb-close" aria-label="Close">×</button>'+
+    '<div class="lb-scroll"><img alt=""></div><div class="lb-hint" style="display:none"></div><div class="lb-cap"></div>';
+  document.body.appendChild(lbEl);
+  var lbImg=lbEl.querySelector('img'), lbCap=lbEl.querySelector('.lb-cap'), lbScroll=lbEl.querySelector('.lb-scroll'),
+      lbHint=lbEl.querySelector('.lb-hint');
+  function isWide(){ return lbImg.complete && lbImg.naturalWidth>0 && lbImg.naturalWidth/lbImg.naturalHeight>2.5; }
+  function updateLbState(){
+    var wide=isWide();
+    lbImg.className=wide?'lb-wide':'';
+    var over=wide || lbScroll.scrollWidth>lbScroll.clientWidth+4 || lbScroll.scrollHeight>lbScroll.clientHeight+4;
+    lbScroll.className=over?'lb-scroll lb-draggable':'lb-scroll';
+    lbHint.style.display=over?'block':'none';
+    lbHint.textContent=wide?'按住拖动查看全貌 · 点击空白处关闭':'拖动查看 · 点击空白处关闭';
+  }
+  function openLightbox(src,alt){
+    lbImg.className=''; lbImg.src=src; lbImg.alt=alt||'';
+    lbCap.textContent=alt||'';
+    lbScroll.classList.remove('lb-dragging');
+    if(lbImg.complete) updateLbState();
+    lbImg.onload=function(){
+      updateLbState();
+      lbScroll.scrollTop=0; lbScroll.scrollLeft=0;
+    };
+    lbEl.classList.add('open');
+    document.body.style.overflow='hidden';
+  }
+  function closeLightbox(){
+    lbEl.classList.remove('open');
+    lbImg.src='';
+    document.body.style.overflow='';
+  }
+  /* 拖动平移：鼠标按住拖拽滚动；触摸走原生滚动（touch-action 已放行） */
+  var lbDrag=null;
+  lbScroll.addEventListener('pointerdown',function(e){
+    if(e.pointerType!=='mouse' || !lbScroll.classList.contains('lb-draggable')) return;
+    lbDrag={x:e.clientX,y:e.clientY,sl:lbScroll.scrollLeft,st:lbScroll.scrollTop,moved:false};
+    lbScroll.setPointerCapture(e.pointerId);
+  });
+  lbScroll.addEventListener('pointermove',function(e){
+    if(!lbDrag) return;
+    var dx=e.clientX-lbDrag.x, dy=e.clientY-lbDrag.y;
+    if(Math.abs(dx)>3||Math.abs(dy)>3) lbDrag.moved=true;
+    if(lbDrag.moved){
+      lbScroll.classList.add('lb-dragging');
+      lbScroll.scrollLeft=lbDrag.sl-dx;
+      lbScroll.scrollTop=lbDrag.st-dy;
+    }
+  });
+  function endLbDrag(e){
+    if(!lbDrag) return;
+    if(lbDrag.moved){
+      panSuppressClick=true;
+      setTimeout(function(){panSuppressClick=false;},150);
+    }
+    lbScroll.classList.remove('lb-dragging');
+    lbDrag=null;
+  }
+  lbScroll.addEventListener('pointerup',endLbDrag);
+  lbScroll.addEventListener('pointercancel',endLbDrag);
+  function bindLightbox(){
+    document.addEventListener('click',function(e){
+      if(editing||panSuppressClick) return;
+      var img=e.target.closest('img.zoom-img');
+      if(img){ e.preventDefault(); e.stopPropagation(); openLightbox(img.src,img.alt); return; }
+      if(lbEl.classList.contains('open') && e.target!==lbImg){ closeLightbox(); }
+    });
+    lbEl.querySelector('.lb-close').addEventListener('click',function(e){ e.stopPropagation(); closeLightbox(); });
+  }
+
+  /* 页内锚点统一用 JS 平滑滚动：兼容 Safari 离线 file:// 下原生锚点偶发不跳转的问题 */
+  function bindAnchors(){
+    document.addEventListener('click',function(e){
+      var a=e.target.closest('a[href^="#"]');
+      if(!a) return;
+      if(editing && e.target.closest('img[data-ptr]')) return;
+      var id=a.getAttribute('href').slice(1);
+      if(!id) return;
+      var target=document.getElementById(id);
+      if(!target) return;
+      e.preventDefault();
+      try{
+        target.scrollIntoView({behavior:'smooth',block:'start'});
+        if(history&&history.replaceState) history.replaceState(null,'',location.pathname+location.search+'#'+id);
+      }catch(err){
+        target.scrollIntoView();
+        location.hash=id;
+      }
+    });
+  }
+
+  /* 顶部导航当前区块小黑点：滚动到 Work / About 时点亮对应项（项目详情仍属于 Work） */
+  function bindNavSpy(){
+    var links=Array.prototype.slice.call(document.querySelectorAll('.top-nav a'));
+    function update(){
+      var y=window.scrollY||document.documentElement.scrollTop||0;
+      var vh=window.innerHeight||document.documentElement.clientHeight||0;
+      var docH=document.documentElement.scrollHeight||0;
+      var work=document.getElementById('work'), about=document.getElementById('about');
+      var wTop=work?work.getBoundingClientRect().top+y:Infinity;
+      var aTop=about?about.getBoundingClientRect().top+y:Infinity;
+      var cur='';
+      if(y+vh>=docH-48){ cur='about'; }
+      else if(y+150>=aTop){ cur='about'; }
+      else if(y+150>=wTop){ cur='work'; }
+      links.forEach(function(a){
+        var h=(a.getAttribute('href')||'').replace('#','');
+        a.classList.toggle('active', h===cur);
+      });
+    }
+    if(!window.__navSpyBound){
+      window.__navSpyBound=true;
+      var ticking=false;
+      window.addEventListener('scroll',function(){
+        if(ticking) return;
+        ticking=true;
+        requestAnimationFrame(function(){ update(); ticking=false; });
+      },{passive:true});
+      window.addEventListener('resize',update);
+      window.addEventListener('hashchange',update);
+      window.addEventListener('load',update);
+    }
+    update();
+    setTimeout(update,350);
+    setTimeout(update,1000);
+  }
+
+  function renderAll(){
+    state.projects.sort(function(a,b){
+      if(b.yr!==a.yr) return b.yr-a.yr;
+      return state.projects.indexOf(a)-state.projects.indexOf(b);
+    });
+    renderStatic(); renderIndex(); renderEntries();
+    initLang(); initFilter(); initSliders(); initInlinePdfs(); bindActions(); bindResize(); bindImagePan(); hydrateVideos(); bindNavSpy(); syncProdHeightsAfterImages();
+    if(editing) bindEditing();
+  }
+
+  /* BOLL 产品页：左侧三张方形视图保持原始比例叠放（无白边），
+     右侧主渲染与使用场景图都缩放到「三张视图加起来的总高」，并按原比例定宽、居中；
+     两列媒体同高，所以下方的轮播横线与按钮也会对齐。 */
+  function applyFrameSize(frame,H){
+    if(!frame) return;
+    frame.style.height=''; frame.style.width=''; frame.style.marginLeft=''; frame.style.marginRight='';
+    if(!H) return;
+    var im=frame.querySelector('img');
+    var rw=im&&im.naturalWidth, rh=im&&im.naturalHeight;
+    var ratio=(rw&&rh)?(rw/rh):0;
+    frame.style.height=H+'px';
+    if(ratio){
+      frame.style.width=Math.round(H*ratio)+'px';
+      frame.style.marginLeft='auto'; frame.style.marginRight='auto';
+    }
+  }
+  /* BOLL 产品页：左侧三张视图保持原始比例叠放，右列主渲染 / 使用场景图与左侧视图条三者等高。
+     关键：所有要缩放的图取同一个高度 —— 先按视图条自然高度为目标，
+     再把「该图所在列宽能容纳的最大高度」也纳入最小值，保证左右两侧既不溢出又始终等高。 */
+  function syncProdHeights(){
+    var grids=document.querySelectorAll('.m-grid.product');
+    for(var g=0;g<grids.length;g++){
+      var grid=grids[g];
+      var left=grid.querySelector('.prod-col--media'), right=grid.querySelectorAll('.prod-col')[1];
+      if(!left||!right) continue;
+      var strip=left.querySelector('.prod-views');
+      var targets=[].slice.call(left.querySelectorAll('.prod-main .frame')).concat([].slice.call(right.querySelectorAll('.frame')));
+      if(!strip||!targets.length) continue;
+      /* 清空上一轮写入的尺寸再量（轮播容器也复位，避免上次收窄的宽度影响判断） */
+      for(var c=0;c<targets.length;c++) applyFrameSize(targets[c],'');
+      var slReset=grid.querySelectorAll('.m-slider');
+      for(var r=0;r<slReset.length;r++){ slReset[r].style.width=''; slReset[r].style.marginLeft=''; slReset[r].style.marginRight=''; }
+      if(window.matchMedia && window.matchMedia('(max-width:600px)').matches) continue;
+      var H=Math.round(strip.getBoundingClientRect().height);
+      if(!H) continue;
+      /* 每个 frame 按其所在滑块可用宽度反算最大高度，全部取最小值 */
+      for(var i=0;i<targets.length;i++){
+        var f=targets[i], im=f.querySelector('img');
+        var rw=im&&im.naturalWidth, rh=im&&im.naturalHeight;
+        if(!rw||!rh) continue;
+        var host=f.closest('.m-slide')||f.parentElement;
+        var avail=host?host.getBoundingClientRect().width:0;
+        if(!avail) continue;
+        var maxH=Math.floor(avail*rh/rw);
+        if(maxH>0&&maxH<H) H=maxH;
+      }
+      for(var j=0;j<targets.length;j++) applyFrameSize(targets[j],H);
+      /* 轮播容器（箭头 + 页码）收窄到本列最宽图片的宽度并居中，不超出图片框体 */
+      var sliders=grid.querySelectorAll('.m-slider');
+      for(var k=0;k<sliders.length;k++){
+        var sl=sliders[k], fmax=0;
+        var inner=sl.querySelectorAll('.frame');
+        for(var m=0;m<inner.length;m++){
+          var w=inner[m].getBoundingClientRect().width;
+          if(w>fmax) fmax=w;
+        }
+        sl.style.width=''; sl.style.marginLeft=''; sl.style.marginRight='';
+        if(fmax){
+          sl.style.width=Math.ceil(fmax)+'px';
+          sl.style.marginLeft='auto'; sl.style.marginRight='auto';
+        }
+      }
+    }
+  }
+  function syncProdHeightsAfterImages(){
+    syncProdHeights();
+    var imgs=document.querySelectorAll('.m-grid.product img');
+    for(var i=0;i<imgs.length;i++){
+      (function(im){ if(im.complete) return; im.addEventListener('load',syncProdHeights); })(imgs[i]);
+    }
+  }
+  window.addEventListener('resize',function(){ syncProdHeights(); });
+  window.addEventListener('load',function(){ syncProdHeights(); });
+
+  /* ---- 快捷键：Esc / W 回到 Work ---- */
+  document.addEventListener('keydown',function(e){
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.isContentEditable)) return;
+    if(rdEl&&rdEl.classList.contains('open')){
+      if(e.key==='Escape'){ e.preventDefault(); closeReader(); return; }
+      if(e.key==='ArrowLeft'){ e.preventDefault(); turnPage(-1); return; }
+      if(e.key==='ArrowRight'){ e.preventDefault(); turnPage(1); return; }
+    }
+    if(e.key==='Escape'||e.key==='w'||e.key==='W'){
+      if(lbEl.classList.contains('open')){ e.preventDefault(); closeLightbox(); return; }
+      var w=document.getElementById('work');
+      if(w){ e.preventDefault(); w.scrollIntoView({behavior:'smooth'}); }
+    }
+  });
+
+  /* ================= 顶部工具条（导出的离线文件中已被移除，需空值保护） ================= */
+  var toggle=document.getElementById('eb-toggle'),
+      hint=document.getElementById('eb-hint');
+
+  function enterEditMode(){
+    editing=true;
+    document.body.classList.add('editing','edit-mode');
+    if(toggle){ toggle.textContent='完成'; toggle.classList.add('on'); }
+    if(hint) hint.hidden=false;
+    bindEditing();
+  }
+  function exitEditMode(){
+    editing=false;
+    document.body.classList.remove('editing','edit-mode');
+    if(toggle){ toggle.textContent='编辑'; toggle.classList.remove('on'); }
+    if(hint) hint.hidden=true;
+    document.querySelectorAll('[contenteditable]').forEach(function(n){ n.removeAttribute('contenteditable'); n.classList.remove('editable'); });
+    /* 退出时清掉网址里的 ?edit=1，保留锚点；刷新后回到访客模式，已保存内容不丢 */
+    try{
+      var u=new URL(location.href);
+      u.searchParams.delete('edit');
+      history.replaceState(null,'',u.pathname+u.search+u.hash);
+    }catch(e){}
+  }
+  if(toggle){
+    toggle.addEventListener('click',function(){ if(editing){ exitEditMode(); } else { enterEditMode(); } });
+  }
+  /* 访客模式功能层兜底：即便用开发者工具强行显示编辑控件，也拦截所有编辑类点击（不影响阅读/轮播/筛选/灯箱/PDF） */
+  document.addEventListener('click',function(e){
+    if(editing) return;
+    var t=e.target.closest && e.target.closest('.edit-bar,.pm-bar,.pm-fig,.rs-handle,.pv-del,.pv-add,.pv-tools,.add-project,.vid-empty,.editable,.zoom-range,.pm-btn');
+    if(t){ e.preventDefault(); e.stopPropagation(); }
+  },true);
+
+  if(picker){
+    // 点图片换本地图
+    document.addEventListener('click',function(e){
+      if(!editing||panSuppressClick) return;
+      var img=e.target.closest('img');
+      if(!img) return;
+      e.preventDefault();
+      var ptr=img.getAttribute('data-ptr'), eid=img.getAttribute('data-eid');
+      pickedPtr=ptr?ptr:('eid:'+(eid||""));
+      picker.click();
+    });
+    picker.addEventListener('change',function(){
+      if(!pickedPtr||!picker.files||!picker.files[0]) return;
+      var reader=new FileReader();
+      reader.onload=function(ev){
+        var data=ev.target.result;
+        if(pickedPtr.indexOf('eid:')===0){
+          edits.img[pickedPtr.slice(4)]=data; saveEdits(); renderStatic();
+        } else { setPtr(pickedPtr,data); saveProjects(); renderAll(); }
+      };
+      reader.readAsDataURL(picker.files[0]);
+      picker.value="";
+    });
+  }
+
+  // 上传本地视频：写入 IndexedDB，随刷新保留
+  if(vPicker) vPicker.addEventListener('change',function(){
+    if(!videoPtr||!vPicker.files||!vPicker.files[0]) return;
+    var file=vPicker.files[0], key='v'+Date.now();
+    var ptr=videoPtr;
+    idbPut(key,file).then(function(){
+      setPtr(ptr+'.local',key);
+      setPtr(ptr+'.url','');
+      setPtr(ptr+'.localName',file.name);
+      setPtr(ptr+'.thumb','');
+      if(!state.projects) return;
+      saveProjects(); renderAll();
+      setTimeout(function(){ grabPoster(key,ptr); },400);
+    }).catch(function(){
+      alert('这个视频没能保存到浏览器本地存储（可能超出配额）。请改用「视频直链」。');
+    });
+    vPicker.value='';
+  });
+
+  // 上传本地 PDF：存 IndexedDB，并自动生成封面
+  if(pPicker) pPicker.addEventListener('change',function(){
+    if(!pdfPtr||!pPicker.files||!pPicker.files[0]) return;
+    var file=pPicker.files[0], key='pdf'+Date.now(), ptr=pdfPtr;
+    idbPut(key,file).then(function(){
+      setPtr(ptr+'.localPdf',key);
+      setPtr(ptr+'.src','');
+      setPtr(ptr+'.pdfTitle',file.name);
+      setPtr(ptr+'.poster','');
+      saveProjects(); renderAll();
+      if(!blobUrls['pdf:'+key]) blobUrls['pdf:'+key]=URL.createObjectURL(file);
+      makePdfPoster(ptr,blobUrls['pdf:'+key]);
+    }).catch(function(){
+      alert('这个 PDF 没能保存到浏览器本地存储（可能超出配额）。请改用「PDF 直链」。');
+    });
+    pPicker.value='';
+  });
+
+  // 导出当前页面为 HTML：把当前编辑状态固化进文件自带 seed，打开即显示最终内容，不依赖本机 localStorage
+  var ebExport=document.getElementById('eb-export');
+  if(ebExport) ebExport.addEventListener('click',function(){
+    if(!editing) return;
+    var btn=this, oldText=btn.textContent;
+    btn.disabled=true; btn.textContent='正在打包…';
+
+    var removedNow=[];
+    try{ removedNow=JSON.parse(localStorage.getItem(STORE_REMOVED))||[]; }catch(e){}
+    var seed={
+      seedId:'exp-'+Date.now().toString(36),
+      kind:'portfolio-export',
+      locked:true,
+      exportedAt:new Date().toISOString(),
+      projects:JSON.parse(JSON.stringify(state.projects)),
+      edits:JSON.parse(JSON.stringify(edits)),
+      removed:removedNow,
+      portrait:DATA.portrait,
+      cvPdf:DATA.cv.pdf,
+      links:JSON.parse(JSON.stringify(DATA.links))
+    };
+
+    /* 尽力把本地相对素材内联成 dataURL，使单个 HTML 换电脑/换浏览器也能显示；失败则保留原路径 */
+    var urlCache={};
+    function isLocalRef(u){ return typeof u==='string' && /^(assets\/|\.\/?assets\/)/.test(u) && !/^data:|^https?:|^blob:/.test(u); }
+    function toDataURL(u){
+      if(urlCache[u]) return Promise.resolve(urlCache[u]);
+      return fetch(u,{cache:'force-cache'}).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.blob(); })
+        .then(function(b){ return new Promise(function(res,rej){ var fr=new FileReader(); fr.onload=function(){ urlCache[u]=fr.result; res(fr.result); }; fr.onerror=rej; fr.readAsDataURL(b); }); })
+        .catch(function(){ return u; });
+    }
+    function walk(o,cb){
+      if(Array.isArray(o)){ o.forEach(function(x){ walk(x,cb); }); }
+      else if(o&&typeof o==='object'){ Object.keys(o).forEach(function(k){ var v=o[k]; if(typeof v==='string'){ cb(o,k,v); } else { walk(v,cb); } }); }
+    }
+    var jobs=[];
+    walk(seed.projects,function(obj,key,val){
+      if(isLocalRef(val) && /\.(png|jpe?g|gif|webp|svg|mp4|webm|mov|m4v|pdf|woff2?|ttf|otf)(\?|#|$)/i.test(val)) jobs.push(toDataURL(val).then(function(d){ obj[key]=d; }));
+    });
+    walk(seed.links,function(obj,key,val){ if(isLocalRef(val)) jobs.push(toDataURL(val).then(function(d){ obj[key]=d; })); });
+    if(isLocalRef(seed.portrait)) jobs.push(toDataURL(seed.portrait).then(function(d){ seed.portrait=d; }));
+    if(isLocalRef(seed.cvPdf)) jobs.push(toDataURL(seed.cvPdf).then(function(d){ seed.cvPdf=d; }));
+    walk(seed.edits,function(obj,key,val){ if(isLocalRef(val)) jobs.push(toDataURL(val).then(function(d){ obj[key]=d; })); });
+    /* 字体在 CSS 里，单独收集 */
+    var fontUrls=[];
+    document.querySelectorAll('style').forEach(function(st){
+      (st.textContent||'').replace(/assets\/[^)'"]+\.(?:woff2?|ttf|otf)/gi,function(u){ if(fontUrls.indexOf(u)<0) fontUrls.push(u); return u; });
+    });
+    fontUrls.forEach(function(u){ jobs.push(toDataURL(u)); });
+
+    Promise.all(jobs).then(function(){
+      var clone=document.documentElement.cloneNode(true);
+      clone.classList.remove('editing','edit-mode');
+      var cbody=clone.querySelector('body'); if(cbody) cbody.classList.remove('editing','edit-mode');
+      /* 清理所有编辑控件与编辑态残留（含手柄/删除钮/新增钮/空视频占位等） */
+      clone.querySelectorAll('.edit-bar,#img-picker,#video-picker,#pdf-picker,.pm-bar,.pm-fig,.pm-project,.add-project,.lightbox,.pdfrd,.vid-fallback,.rs-handle,.pv-del,.pv-add,.pv-tools,.vid-empty').forEach(function(n){ n.remove(); });
+      clone.querySelectorAll('[contenteditable]').forEach(function(n){ n.removeAttribute('contenteditable'); });
+      clone.querySelectorAll('.editable').forEach(function(n){ n.classList.remove('editable'); });
+      clone.querySelectorAll('body').forEach(function(n){ n.style.overflow=''; });
+      /* 内联字体到克隆的 <style> */
+      try{
+        clone.querySelectorAll('style').forEach(function(st){
+          var txt=st.textContent||'';
+          txt=txt.replace(/url\((['"]?)(assets\/[^)'"]+\.(?:woff2?|ttf|otf))\1\)/gi,function(m,q,u){ return urlCache[u]?('url('+q+urlCache[u]+q+')'):m; });
+          st.textContent=txt;
+        });
+      }catch(e){}
+      /* 注入固化 seed（先移除旧的） */
+      clone.querySelectorAll('#portfolio-seed').forEach(function(n){ n.remove(); });
+      var seedScript=document.createElement('script');
+      seedScript.id='portfolio-seed'; seedScript.type='application/json';
+      seedScript.textContent=JSON.stringify(seed).replace(/</g,'\\u003c').replace(/\u2028/g,'\\u2028').replace(/\u2029/g,'\\u2029');
+      var head=clone.querySelector('head');
+      head.insertBefore(seedScript, head.firstChild);
+      /* 下载 */
+      var html='<!DOCTYPE html>\n'+clone.outerHTML;
+      var blob=new Blob([html],{type:'text/html;charset=utf-8'});
+      var a=document.createElement('a');
+      a.href=URL.createObjectURL(blob);
+      var d=new Date(), pad2=function(n){return (n<10?'0':'')+n;};
+      a.download='Yixuan-Zhou-Ann-Portfolio-edited-'+d.getFullYear()+pad2(d.getMonth()+1)+pad2(d.getDate())+'-'+pad2(d.getHours())+pad2(d.getMinutes())+'.html';
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      setTimeout(function(){ URL.revokeObjectURL(a.href); },3000);
+      btn.disabled=false; btn.textContent=oldText;
+    }).catch(function(err){
+      console.error('export failed',err);
+      btn.disabled=false; btn.textContent=oldText;
+      alert('导出时部分素材打包失败，已尽量导出；若图片/视频缺失，请把整个项目文件夹一起保留，或联系协助。');
+    });
+  });
+
+  // 还原默认
+  var ebReset=document.getElementById('eb-reset');
+  if(ebReset) ebReset.addEventListener('click',function(){
+    if(!confirm('确定清除本机保存的所有临时改动，恢复默认内容吗？')) return;
+    localStorage.removeItem(STORE_PROJECTS); localStorage.removeItem(STORE_EDITS); location.reload();
+  });
+
+  if(EDIT_MODE){
+    document.body.classList.add('editing','edit-mode');
+    if(toggle){ toggle.textContent='完成'; toggle.classList.add('on'); }
+    if(hint) hint.hidden=false;
+  }
+  bindAnchors();
+  bindLightbox();
+  renderAll();
+})();
+
+</script>
+
+</body></html>

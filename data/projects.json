@@ -1,0 +1,1445 @@
+[
+  {
+    "id": "p1",
+    "cat": "product",
+    "year": "2026",
+    "yr": 2026,
+    "team": "individual",
+    "cover": "assets/phone-centred-design/cover.jpg",
+    "catEn": "Product Design · Critical Objects",
+    "catZh": "产品设计 · 批判性物件",
+    "title": "Phone-Centred Design",
+    "titleZh": "以手机为中心的设计",
+    "cardEn": "Three overly convenient objects, built to question how much convenience we are willing to design for.",
+    "cardZh": "三个“过度便利”的物件，用来追问我们愿意为便利设计到什么程度。",
+    "quote": {
+      "en": "“What if phone use became the primary design driver for everyday objects?”",
+      "zh": "“如果让使用手机成为日常物件的首要设计驱动，会发生什么？”"
+    },
+    "body": {
+      "en": "The project began with a confusion about design: some good designs lead to dependency — smartphones, cars — and the products built around them, which appear to answer user needs, actually reinforce addictive behaviour. I call these <strong>overly convenient designs</strong>.<br><br>The three objects are not product proposals. They are physical arguments: each one makes an invisible habit visible, and each one is comfortable enough to be tempting.",
+      "zh": "“以手机为中心的设计”是我格拉斯哥艺术学院毕业学年期间自主发起的一个设计项目。<br><br>该项目源于我对设计本身的困惑：一些优秀的设计有时会导致人们对它们的依赖（例如智能手机、汽车等），而围绕这些设计出现的一些产品，看似满足了用户需求，实际上却加剧了成瘾行为（例如个性化推荐算法、床头手机支架等）。我将这些过度便捷的设计统称为<strong>“过度便捷型设计”</strong>。在本项目中，我将以手机为例进行探讨。<br><br>智能手机从根本上改变了人们的生活方式、沟通方式以及体验世界的方式。它们也重塑了日常行为，催生了以持续连接为核心的习惯。如今，许多产品都在支持并优化以智能手机为中心的日常流程，往往在不知不觉中加深了用户的依赖。<br><br>“以手机为中心的设计”是一个批判性设计项目，它提出了这样一个问题：如果手机使用成为产品设计的主要驱动力，情况会怎样？受苹果设计语言的启发，该项目围绕智能手机的使用行为重新设计了日常用品，并创作了三款“过度便捷型”产品。<br><br>通过将“过度便捷型设计”作为一种批判性视角，该项目为讨论与反思创造了空间——质疑过度便捷如何加剧依赖，以及我们如今应如何使用和设计产品。"
+    },
+    "meta": [
+      {
+        "kEn": "Role",
+        "kZh": "角色",
+        "vEn": "Designer, maker, writer",
+        "vZh": "设计、制作、写作"
+      },
+      {
+        "kEn": "Context",
+        "kZh": "背景",
+        "vEn": "Final-year project, Glasgow School of Art",
+        "vZh": "本科毕业设计，格拉斯哥艺术学院"
+      },
+      {
+        "kEn": "Type",
+        "kZh": "类型",
+        "vEn": "Critical design, product design",
+        "vZh": "批判性设计、产品设计"
+      },
+      {
+        "kEn": "Objects",
+        "kZh": "物件",
+        "vEn": "Scrolling Chair<br>Swiping Bowl<br>Filtering Lens",
+        "vZh": "滑动座椅<br>滑动碗<br>过滤镜片"
+      }
+    ],
+    "stages": [
+      {
+        "no": "01",
+        "name": {
+          "en": "Research",
+          "zh": "调研"
+        },
+        "layout": "slider",
+        "slideSize": 1,
+        "fit": true,
+        "items": [
+          {
+            "type": "pdf",
+            "src": "assets/phone-centred-design/research-sketch-1.pdf",
+            "poster": "assets/phone-centred-design/research-sketch-1.jpg",
+            "alt": "What if… — design directions and scenario cards",
+            "frame": "contain",
+            "ratio": "r-a4l",
+            "capEn": "What if… — design directions and scenario cards",
+            "capZh": "如果……——设计方向与情景卡片"
+          },
+          {
+            "type": "pdf",
+            "src": "assets/phone-centred-design/research-sketch-2.pdf",
+            "poster": "assets/phone-centred-design/research-sketch-2.jpg",
+            "alt": "Sketch models — phone-using moments turned into objects",
+            "frame": "contain",
+            "ratio": "r-a4l",
+            "capEn": "Sketch models — phone-using moments turned into objects",
+            "capZh": "草模——把使用手机的场景变成物件"
+          },
+          {
+            "type": "pdf",
+            "src": "assets/phone-centred-design/research-sketch-3.pdf",
+            "poster": "assets/phone-centred-design/research-sketch-3.jpg",
+            "alt": "Selected sketch models with feedback",
+            "frame": "contain",
+            "ratio": "r-a4l",
+            "capEn": "Selected sketch models and feedback",
+            "capZh": "选定的草模与反馈"
+          },
+          {
+            "src": "assets/phone-centred-design/research-04-icons.png",
+            "alt": "The three objects as line icons",
+            "frame": "contain",
+            "ratio": "r-16x9",
+            "capEn": "The three objects — Scrolling Chair, Swiping Bowl, Filtering Lens",
+            "capZh": "三个物件——滑动座椅、滑动碗、过滤镜片"
+          }
+        ]
+      },
+      {
+        "no": "02",
+        "name": {
+          "en": "Develop",
+          "zh": "发展"
+        },
+        "layout": "slider",
+        "slideSize": 1,
+        "fit": true,
+        "frameless": true,
+        "items": [
+          {
+            "src": "assets/phone-centred-design/develop-moodboard.png",
+            "alt": "Moodboard — tech, sarcastic, modern, bold, weirdo, metal and white plastic",
+            "frame": "contain",
+            "ratio": "r-16x9",
+            "capEn": "Moodboard — tech, bold, slightly weirdo",
+            "capZh": "情绪板——科技、大胆、带一点怪"
+          },
+          {
+            "src": "assets/phone-centred-design/develop-chair.png",
+            "alt": "Scrolling Chair development — sketches, cardboard and plywood prototypes",
+            "frame": "contain",
+            "ratio": "r-16x9",
+            "capEn": "Scrolling Chair — sketches and prototypes to metal frame with plywood",
+            "capZh": "滑动座椅——从草图、纸板到金属框架与胶合板"
+          },
+          {
+            "src": "assets/phone-centred-design/develop-chair-steps.jpg",
+            "alt": "Scrolling Chair — three-step sitting sequence",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "Scrolling Chair — the sitting sequence",
+            "capZh": "滑动座椅——就座的三步动作"
+          },
+          {
+            "src": "assets/phone-centred-design/develop-bowl.png",
+            "alt": "Swiping Bowl development — material tests and phone holder studies",
+            "frame": "contain",
+            "ratio": "r-16x9",
+            "capEn": "Swiping Bowl — material tests and the ceramic phone-holder bowl",
+            "capZh": "滑动碗——材料测试与陶瓷手机支架碗"
+          },
+          {
+            "src": "assets/phone-centred-design/develop-bowl-steps.jpg",
+            "alt": "Swiping Bowl — four-step eating sequence",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "Swiping Bowl — the eating sequence",
+            "capZh": "滑动碗——用餐的四步动作"
+          },
+          {
+            "src": "assets/phone-centred-design/develop-lens.png",
+            "alt": "Filtering Lens development — observation and wire frame tests",
+            "frame": "contain",
+            "ratio": "r-16x9",
+            "capEn": "Filtering Lens — observation and wireframe tests",
+            "capZh": "过滤镜片——观察与金属丝框架测试"
+          },
+          {
+            "src": "assets/phone-centred-design/develop-lens-steps.jpg",
+            "alt": "Filtering Lens — four-step use sequence",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "Filtering Lens — the use sequence",
+            "capZh": "过滤镜片——使用的四步动作"
+          }
+        ]
+      },
+      {
+        "no": "03",
+        "name": {
+          "en": "Final outcome",
+          "zh": "最终成果"
+        },
+        "layout": "grid-3",
+        "items": [
+          {
+            "src": "assets/phone-centred-design/chair-studio.png",
+            "alt": "Scrolling Chair, plywood and aluminium",
+            "frame": "contain",
+            "ratio": "r-1x1",
+            "zoom": 1,
+            "tx": 0,
+            "ty": 0,
+            "capEn": "Scrolling Chair",
+            "capZh": "滑动座椅"
+          },
+          {
+            "src": "assets/phone-centred-design/swiping-bowl-white.png",
+            "alt": "Swiping Bowl, ceramic and metal",
+            "frame": "contain",
+            "ratio": "r-1x1",
+            "zoom": 1.8,
+            "tx": -0.62,
+            "ty": 1.1,
+            "capEn": "Swiping Bowl",
+            "capZh": "滑动碗"
+          },
+          {
+            "src": "assets/phone-centred-design/filtering-lens-stand.png",
+            "alt": "Filtering Lens, framed glasses and tube",
+            "frame": "contain",
+            "ratio": "r-1x1",
+            "zoom": 1,
+            "tx": 0,
+            "ty": 0,
+            "capEn": "Filtering Lens",
+            "capZh": "过滤镜片"
+          },
+          {
+            "src": "assets/phone-centred-design/cover.jpg",
+            "alt": "Scrolling Chair in use",
+            "frame": "cover",
+            "ratio": "r-4x5",
+            "capEn": "Chair in use",
+            "capZh": "座椅使用中"
+          },
+          {
+            "src": "assets/phone-centred-design/s3i2-src.jpg",
+            "alt": "Swiping Bowl in use",
+            "frame": "cover",
+            "ratio": "r-4x5",
+            "capEn": "Bowl in use",
+            "capZh": "碗使用中"
+          },
+          {
+            "src": "assets/phone-centred-design/s3i3-src.jpg",
+            "alt": "Filtering Lens in use",
+            "frame": "cover",
+            "ratio": "r-4x5",
+            "capEn": "Lens in use",
+            "capZh": "镜片使用中"
+          },
+          {
+            "type": "video",
+            "url": "assets/phone-centred-design/final-outcome.mp4",
+            "thumb": "assets/phone-centred-design/final-outcome-poster.jpg",
+            "alt": "Phone-Centred Design — final outcome video",
+            "frame": "cover",
+            "ratio": "r-16x9",
+            "span": 3,
+            "zoom": 1,
+            "tx": 0,
+            "ty": 0,
+            "capEn": "",
+            "capZh": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "cat": "service",
+    "year": "2026",
+    "yr": 2026,
+    "team": "individual",
+    "cover": "assets/whats-the-matter/cover.jpg",
+    "catEn": "Service Design · Learning System",
+    "catZh": "服务设计 · 学习系统",
+    "title": "‘What’s the Matter?’",
+    "titleZh": "‘What’s the Matter?’ 材料学习包",
+    "cardEn": "Set in a 2036 future world: a learning kit and a school policy that help pupils read the materials they wear every day.",
+    "cardZh": "设定在 2036 年的未来情境：一套学习工具与一份学校政策，帮助小学生读懂每天穿在身上的材料。",
+    "body": {
+      "en": "By 2036, microplastic pollution had become a major health concern, with synthetic clothing identified as a key source of indoor airborne particles. As a model school in Scotland, Brinton Primary adopted an indoor no-synthetic-fibre policy and, with MatterLabs™, created this kit: clothing cards, a biodegradability detector, a “micro monster” detective game and a policy pack for families.<br><br>The kit turns a lifecycle reading of synthetic fabric — manufacture, dye and finish, clean, daily wear — into numbers a nine-year-old can hold, so the lesson starts from evidence rather than instruction.",
+      "zh": "到 2036 年，微塑料污染已成为重要的健康议题，合成面料衣物被认定为室内空气颗粒物的主要来源之一。作为苏格兰的示范学校，Brinton 小学推行“室内无合成纤维”政策，并与 MatterLabs™ 一同做出这套工具：衣物卡片、可降解检测仪、“微塑料小怪物”侦探游戏，以及面向家庭的政策手册。<br><br>这套工具把合成面料的生命周期——生产、染整、清洁、日常穿着——转化成九岁孩子也能握住的具体数字，让课程从证据出发，而不是从说教出发。"
+    },
+    "meta": [
+      {
+        "kEn": "Role",
+        "kZh": "角色",
+        "vEn": "Concept, game design, graphic & product",
+        "vZh": "概念、游戏设计、平面与产品"
+      },
+      {
+        "kEn": "Context",
+        "kZh": "背景",
+        "vEn": "Personal project, built on the CFE future world",
+        "vZh": "个人项目，建立在 CFE 未来世界之上"
+      },
+      {
+        "kEn": "Setting",
+        "kZh": "设定",
+        "vEn": "Brinton Primary, Scotland (fictional)",
+        "vZh": "苏格兰 Brinton 小学（虚构）"
+      },
+      {
+        "kEn": "Format",
+        "kZh": "形式",
+        "vEn": "Learning kit · School policy",
+        "vZh": "学习工具 · 学校政策"
+      }
+    ],
+    "stages": [
+      {
+        "no": "01",
+        "name": {
+          "en": "Research",
+          "zh": "调研"
+        },
+        "layout": "slider",
+        "slideSize": 1,
+        "fit": true,
+        "items": [
+          {
+            "src": "assets/whats-the-matter/cfe-research-1.jpg",
+            "alt": "CFE research — why focus on synthetic fibre",
+            "frame": "contain",
+            "ratio": "r-16x9",
+            "lightbox": true,
+            "capEn": "Research — why focus on synthetic fibre",
+            "capZh": "调研——为何聚焦合成纤维"
+          },
+          {
+            "src": "assets/whats-the-matter/cfe-research-2.jpg",
+            "alt": "Synthetic-fibre lifecycle: manufacture, dye and finish, clean, daily wear",
+            "frame": "contain",
+            "ratio": "r-16x9",
+            "lightbox": true,
+            "capEn": "Lifecycle — manufacture, dye and finish, clean, daily wear",
+            "capZh": "生命周期——生产、染整、清洁、日常穿着"
+          },
+          {
+            "src": "assets/whats-the-matter/cfe-research-3.jpg",
+            "alt": "Estimated human exposure to indoor and outdoor microplastic particles",
+            "frame": "contain",
+            "ratio": "r-16x9",
+            "lightbox": true,
+            "capEn": "Estimated human exposure — indoor vs outdoor",
+            "capZh": "人体暴露估算——室内与室外"
+          },
+          {
+            "src": "assets/whats-the-matter/does-1.jpg",
+            "alt": "Design opportunities brainstorm map",
+            "frame": "contain",
+            "ratio": "r-16x9",
+            "lightbox": true,
+            "capEn": "Design opportunities — brainstorm map",
+            "capZh": "设计机会——头脑风暴图"
+          }
+        ]
+      },
+      {
+        "no": "02",
+        "name": {
+          "en": "School Policy",
+          "zh": "学校政策"
+        },
+        "layout": "slider",
+        "slideSize": 1,
+        "fit": true,
+        "items": [
+          {
+            "src": "assets/whats-the-matter/school-policy-1.jpg",
+            "alt": "Indoor Health & Clothing Policy 2035 — parent letter, commitments and policy cover",
+            "frame": "contain",
+            "ratio": "r-a4l",
+            "lightbox": true,
+            "capEn": "School policy — parent letter, commitments and the 2035 policy",
+            "capZh": "学校政策——家长信、承诺与 2035 政策"
+          },
+          {
+            "src": "assets/whats-the-matter/school-policy-2.jpg",
+            "alt": "Responsibilities, approved and forbidden fibres, indoor and outdoor dress requirements",
+            "frame": "contain",
+            "ratio": "r-a4l",
+            "lightbox": true,
+            "capEn": "School policy — fibres, dress and locker requirements",
+            "capZh": "学校政策——纤维、着装与储物柜要求"
+          }
+        ]
+      },
+      {
+        "no": "03",
+        "name": {
+          "en": "User journey",
+          "zh": "使用流程"
+        },
+        "layout": "grid-2",
+        "items": [
+          {
+            "src": "assets/whats-the-matter/s2i1-src.jpg",
+            "alt": "Nine-step classroom user journey",
+            "frame": "contain",
+            "ratio": "r-4x5",
+            "capEn": "Classroom journey — nine steps from first contact to family decision",
+            "capZh": "课堂流程——从初次接触到家庭决定的九个步骤"
+          },
+          {
+            "src": "assets/whats-the-matter/s2i2-src.jpg",
+            "alt": "Touch, detect and mark: three actions of the kit",
+            "frame": "contain",
+            "ratio": "r-4x5",
+            "capEn": "Using moment — touch, detect, mark",
+            "capZh": "使用场景——触摸、检测、标记"
+          }
+        ]
+      },
+      {
+        "no": "04",
+        "name": {
+          "en": "Final outcome",
+          "zh": "最终成果"
+        },
+        "layout": "pdf-row",
+        "gridCols": 2,
+        "pdfs": [
+          {
+            "key": "cfe-booklet",
+            "src": "assets/whats-the-matter/cfe-booklet.pdf",
+            "titleEn": "CFE booklet",
+            "titleZh": "CFE 小册子"
+          },
+          {
+            "img": "assets/whats-the-matter/da-he-zi.png",
+            "src": "assets/whats-the-matter/da-he-zi.pdf",
+            "titleEn": "Big box — what's inside",
+            "titleZh": "工具包包装盒"
+          }
+        ],
+        "items": [
+          {
+            "src": "assets/whats-the-matter/s3i1-src.jpg",
+            "alt": "The What's the Matter learning kit on an exhibition desk",
+            "frame": "cover",
+            "ratio": "r-3x2",
+            "capEn": "Kit at the degree show — cards, detector, stickers, policy pack",
+            "capZh": "毕业展上的套装——卡片、检测仪、贴纸、政策手册"
+          },
+          {
+            "src": "assets/whats-the-matter/cover.jpg",
+            "alt": "Visitors handling the clothing cards",
+            "frame": "cover",
+            "ratio": "r-3x2",
+            "capEn": "Exhibition visit — handling the clothing cards",
+            "capZh": "展出现场——观众翻阅衣物卡片"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p3",
+    "cat": "brand",
+    "year": "2026",
+    "yr": 2026,
+    "team": "group",
+    "members": {
+      "en": "Gregory Anderson · Yixuan Zhou (Ann) · Maryam Rashid · Mark Gillespie · Conor Quinn",
+      "zh": "Gregory Anderson · 周怡萱（Ann）· Maryam Rashid · Mark Gillespie · Conor Quinn"
+    },
+    "cover": "assets/matterlabs/cfe-cover.jpg",
+    "coverPos": "50% 50%",
+    "catEn": "Brand Design · Future Scenario",
+    "catZh": "品牌设计 · 未来情境",
+    "title": "MatterLabs™",
+    "titleZh": "MatterLabs™ 纤维处理实验室",
+    "cardEn": "A remediation brand for a world that has to live with what it has already made.",
+    "cardZh": "一个面向“必须与既有之物共存”的世界的材料修复品牌。",
+    "body": {
+      "en": "From our collaborative project Creating Future Experience, exhibited at the Advanced Research Centre in Glasgow, our group employed an iterative, research-led approach to develop this design proposal in response to the theme of Planetary Health: Civic. To contextualise the project, we developed a future narrative grounded in current trajectories and plausible environmental and socio-political shifts.<br><br>In 2035, the climate crisis reached a critical tipping point, triggering widespread global restructuring and the strict enforcement of the Polluter Pays Principle. This shift led to a dramatic reduction in material extraction, petrochemical manufacturing, and exploitative labour practices, compelling industries to account for the environmental and social costs embedded within global production systems.<br><br>As these systemic changes unfolded, society began to confront the toxic material cultures that had long underpinned consumerism and industrial growth. Efforts toward ecological repair became inseparable from broader attempts to restore relationships with land, reconfigure material circulation, and reshape collective attitudes toward consumption and responsibility.<br><br>However, despite these transformations, harmful substances remain embedded in everyday life, from synthetic fibres shedding microplastics to toxic dyes and chemical residues persisting within products and environments. This raises a central question: how can society address the long-term legacy of contamination already woven into modern material culture?<br><br>In response, the team behind MatterLabs™ emerged to confront the consequences of historic manufacturing practices through a series of remediation technologies and treatment processes. Their work enables society to continue using existing materials and products while actively reducing their environmental and biological harm.",
+      "zh": "在我们的合作项目 Creating Future Experience 中，我们采用了一种以研究为导向的迭代方法，围绕“行星健康：公民”（Planetary Health: Civic）这一主题，为格拉斯哥高级研究中心（Advanced Research Centre）的展览开发了这个设计方案。为了给项目提供背景，我们基于当前的发展趋势以及合理的环境和社会政治变迁，构建了一个未来叙事。<br><br>2035年，气候危机达到了一个关键的临界点，引发了全球范围内的广泛重组，并严格实施了“污染者付费原则”（Polluter Pays Principle）。这一转变导致原材料开采、石化产品生产以及剥削性劳工实践大幅减少，迫使各行业正视全球生产体系中潜藏的环境与社会成本。<br><br>随着这些系统性变革的推进，社会开始直面长期以来支撑消费主义和工业增长的有毒物质文化。生态修复的努力与更广泛的行动密不可分——这些行动旨在重建人与土地的关系、重构物质的循环方式，并重塑公众对消费和责任的集体态度。<br><br>然而，尽管发生了这些转变，有害物质依然深植于日常生活之中：从释放微纤维的合成纤维，到残留在产品和环境中的有毒染料及化学残留物。这引出了一个核心问题：社会应如何应对已然融入现代物质文化的长期污染遗留问题？<br><br>为应对这一挑战，MatterLabs™ 团队应运而生，他们通过一系列修复技术和处理工艺，致力于解决历史制造实践所带来的后果。他们的工作使社会在继续使用现有材料和产品的同时，能够积极降低其对环境及生物健康的危害。"
+    },
+    "meta": [
+      {
+        "kEn": "Team",
+        "kZh": "团队",
+        "vEn": "Gregory Anderson, Yixuan Zhou (Ann), Kexin Zou, Maryam Rashid, Mark Gillespie, Conor Quinn",
+        "vZh": "Gregory Anderson、Yixuan Zhou（Ann）、Kexin Zou、Maryam Rashid、Mark Gillespie、Conor Quinn"
+      },
+      {
+        "kEn": "Context",
+        "kZh": "背景",
+        "vEn": "Creating Future Experience · Planetary Health: Civic",
+        "vZh": "创造未来体验 · 行星健康：公民"
+      },
+      {
+        "kEn": "Output",
+        "kZh": "产出",
+        "vEn": "Identity, packaging, exhibit, facility mock-up",
+        "vZh": "品牌识别、包装、展览、装置模型"
+      },
+      {
+        "kEn": "Venue",
+        "kZh": "场地",
+        "vEn": "Advanced Research Centre, Glasgow",
+        "vZh": "格拉斯哥高级研究中心"
+      }
+    ],
+    "stages": [
+      {
+        "no": "05",
+        "name": {
+          "en": "Final outcome",
+          "zh": "最终成果"
+        },
+        "layout": "solo",
+        "items": [
+          {
+            "src": "assets/matterlabs/s1i1-src.jpg",
+            "alt": "MatterLabs exhibit at the Advanced Research Centre",
+            "frame": "cover",
+            "ratio": "r-3x2",
+            "capEn": "Installation view — treated products, sample trays and the project’s data wall",
+            "capZh": "展出现场——处理后的产品、样品托盘与数据墙"
+          }
+        ]
+      },
+      {
+        "layout": "grid-2",
+        "items": [
+          {
+            "src": "assets/matterlabs/cover.jpg",
+            "alt": "MatterLabs treatment facility and material samples",
+            "frame": "cover",
+            "ratio": "r-4x3",
+            "capEn": "Treatment facility and material samples",
+            "capZh": "修复装置与材料样本"
+          },
+          {
+            "src": "assets/matterlabs/exhibition-detail.jpg",
+            "alt": "A polyester T-shirt undergoing neutralisation",
+            "frame": "cover",
+            "ratio": "r-4x3",
+            "zoom": 1,
+            "tx": 0,
+            "ty": 0,
+            "capEn": "Neutralisation — polyester T-shirt inside the facility",
+            "capZh": "中和处理——装置内的聚酯 T 恤"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p4",
+    "cat": "product",
+    "year": "2025",
+    "yr": 2025,
+    "team": "individual",
+    "cover": "assets/boll/boll-card-crop.jpg",
+    "catEn": "Product Design · Tableware",
+    "catZh": "产品设计 · 餐具",
+    "title": "BOLL",
+    "cardEn": "Tableware for eating alone — pieces that will not sit still, and a fork that slows the meal down.",
+    "cardZh": "为独居用餐设计的餐具——不肯安分的器物，与一把让一顿饭慢下来的叉子。",
+    "body": {
+      "en": "",
+      "zh": ""
+    },
+    "meta": [
+      {
+        "kEn": "Role",
+        "kZh": "角色",
+        "vEn": "Concept, form development, prototyping",
+        "vZh": "概念、形态开发、原型制作"
+      },
+      {
+        "kEn": "Context",
+        "kZh": "背景",
+        "vEn": "Self-directed project, 2025",
+        "vZh": "自主项目，2025"
+      },
+      {
+        "kEn": "Setting",
+        "kZh": "设定",
+        "vEn": "Solo dining at home",
+        "vZh": "独居在家用餐"
+      },
+      {
+        "kEn": "Output",
+        "kZh": "产出",
+        "vEn": "Six-piece tableware family · prototypes",
+        "vZh": "六件餐具系列 · 原型"
+      }
+    ],
+    "stages": [
+      {
+        "no": "01",
+        "name": {
+          "en": "Project brief",
+          "zh": "项目简报"
+        },
+        "layout": "solo",
+        "items": [
+          {
+            "src": "assets/boll/boll-brief.jpg",
+            "alt": "Project brief for BOLL: dinner at home, alone",
+            "frame": "contain",
+            "frameFree": true,
+            "capEn": "",
+            "capZh": ""
+          }
+        ]
+      },
+      {
+        "no": "02",
+        "name": {
+          "en": "Research",
+          "zh": "调研"
+        },
+        "layout": "fit-row",
+        "soloGap": true,
+        "items": [
+          {
+            "src": "assets/boll/boll-moodboard.jpg",
+            "alt": "Moodboard: cozy chair, metal plate, ceramic mug and material samples",
+            "frame": "contain",
+            "capEn": "Moodboard — cozy, relaxed, funny, interactive",
+            "capZh": "情绪板——舒适、放松、有趣、可互动"
+          },
+          {
+            "src": "assets/boll/boll-texture.jpg",
+            "alt": "Material and texture exploration for BOLL",
+            "frame": "contain",
+            "capEn": "",
+            "capZh": ""
+          }
+        ]
+      },
+      {
+        "no": "03",
+        "name": {
+          "en": "Design development",
+          "zh": "设计开发"
+        },
+        "layout": "solo",
+        "items": [
+          {
+            "src": "assets/boll/boll-measurement.jpg",
+            "alt": "Measurement drawings of the bowl and the dish",
+            "frame": "contain",
+            "frameFree": true,
+            "capEn": "",
+            "capZh": ""
+          }
+        ]
+      },
+      {
+        "no": "04",
+        "name": {
+          "en": "Final outcome — Unbalanced Bowl",
+          "zh": "最终成果——不平衡碗"
+        },
+        "layout": "product",
+        "views": [
+          {
+            "src": "assets/boll/bowl-1.jpg",
+            "alt": "Unbalanced Bowl, top view",
+            "frame": "cover",
+            "ratio": "r-1x1",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/boll/bowl-2.jpg",
+            "alt": "Unbalanced Bowl, foot view",
+            "frame": "cover",
+            "ratio": "r-1x1",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/boll/bowl-4.jpg",
+            "alt": "Unbalanced Bowl, side view",
+            "frame": "cover",
+            "ratio": "r-1x1",
+            "capEn": "",
+            "capZh": ""
+          }
+        ],
+        "renders": [
+          {
+            "src": "assets/boll/boll-bowl-r1.jpg",
+            "alt": "Unbalanced Bowl render, three-quarter view",
+            "frame": "contain",
+            "ratio": "r-1x1",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/boll/boll-bowl-r2.jpg",
+            "alt": "Unbalanced Bowl render, side view",
+            "frame": "contain",
+            "ratio": "r-1x1",
+            "capEn": "",
+            "capZh": ""
+          }
+        ],
+        "items": [
+          {
+            "src": "assets/boll/boll-use-1.jpg",
+            "alt": "Tomato picked up with the comb fork while holding the bowl",
+            "frame": "cover",
+            "ratio": "r-4x3",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/boll/boll-use-2.jpg",
+            "alt": "Bread held in the bowl with one hand",
+            "frame": "cover",
+            "ratio": "r-4x3",
+            "capEn": "",
+            "capZh": ""
+          }
+        ]
+      },
+      {
+        "no": "05",
+        "name": {
+          "en": "Final outcome — Unbalanced Plate",
+          "zh": "最终成果——不平衡碟"
+        },
+        "layout": "product",
+        "views": [
+          {
+            "src": "assets/boll/plate-1.jpg",
+            "alt": "Unbalanced Plate, top view",
+            "frame": "cover",
+            "ratio": "r-1x1",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/boll/plate-2.jpg",
+            "alt": "Unbalanced Plate, underside view",
+            "frame": "cover",
+            "ratio": "r-1x1",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/boll/plate-3.jpg",
+            "alt": "Unbalanced Plate, side view",
+            "frame": "cover",
+            "ratio": "r-1x1",
+            "capEn": "",
+            "capZh": ""
+          }
+        ],
+        "renders": [
+          {
+            "src": "assets/boll/boll-plate-r1.jpg",
+            "alt": "Unbalanced Plate render, three-quarter view",
+            "frame": "contain",
+            "ratio": "r-1x1",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/boll/boll-plate-r2.jpg",
+            "alt": "Unbalanced Plate render, top view",
+            "frame": "contain",
+            "ratio": "r-1x1",
+            "capEn": "",
+            "capZh": ""
+          }
+        ],
+        "items": [
+          {
+            "src": "assets/boll/boll-use-3.jpg",
+            "alt": "Plate held in the hand while eating",
+            "frame": "cover",
+            "ratio": "r-4x3",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/boll/boll-use-4.jpg",
+            "alt": "Food gathered inside the plate, hands and fork fully visible",
+            "frame": "cover",
+            "ratio": "r-4x3",
+            "capEn": "",
+            "capZh": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p5",
+    "cat": "service",
+    "year": "2023",
+    "yr": 2023,
+    "team": "group",
+    "members": {
+      "en": "Ann (YiXuan) Zhou · Gregory Anderson · Georgiana Carrington · LiMa Zhao",
+      "zh": "周怡萱（Ann）· Gregory Anderson · Georgiana Carrington · LiMa Zhao"
+    },
+    "cover": "assets/care-aware/cover.png",
+    "catEn": "Service Design · Young Carers",
+    "catZh": "服务设计 · 青年照料者",
+    "title": "Care Aware",
+    "cardEn": "A school programme, activity journal and exhibition supporting young carers through life-skills classes and a peer navigator role.",
+    "cardZh": "一套面向青年照料者的学校项目、活动手册与展览，通过生活技能课程和同伴导航员角色提供支持。",
+    "quote": {
+      "en": "“How do we support the supporters before caring becomes a burden?”",
+      "zh": "“在照料成为负担之前，我们如何支持这些支持者？”"
+    },
+    "body": {
+      "en": "Care Aware responds to a brief set by product design lecturers in partnership with North Ayrshire Health and Social Care Partnership — designing a connected service around a moment of transition for people with learning disabilities and other marginalised groups, their families and communities. Working under the theme ‘Supporting the Supporters’, the group focused on young carers.<br><br>The Care Aware Curriculum is a proposed programme for schools to identify young carers and students who need extra support without isolating them. Life-skills classes — cooking, finance, wellbeing — help destigmatise the word ‘carer’, while a new role, the care skills navigator, acts as an ambassador who organises the classes, educates peers, identifies those who need help and signposts community resources. The outputs are a prototype website, the Caring Chef activity journal, and a degree-show exhibition.",
+      "zh": "Care Aware 项目是与NHS下属的 North Ayrshire HSCP 合作完成的服务设计项目——围绕学习障碍人士及其家人和社区在某个过渡时刻的需求进行设计。该项目以“Supporting the Supporters”为主题，重点关注年轻照护者。<br><br>Care Aware 课程计划是一项为学校量身打造的方案，旨在识别出需要额外支持的年轻照护者及学生，同时避免将他们孤立起来。通过烹饪、理财、身心健康等生活技能课程，帮助消除“照护者”一词的负面标签。此外，项目还设立了一个新角色——照护技能大使，其作为推广者负责组织课程、向同龄人普及相关知识、识别需要帮助的学生，并为他们指引社区资源。项目成果包括一个网站、活动手册以及在 Mitchell Library 举行的展览。"
+    },
+    "meta": [
+      {
+        "kEn": "Team",
+        "kZh": "团队",
+        "vEn": "Ann (YiXuan) Zhou, Gregory Anderson, Georgiana Carrington, LiMa Zhao",
+        "vZh": "周奕璇（Ann）、Gregory Anderson、Georgiana Carrington、LiMa Zhao"
+      },
+      {
+        "kEn": "Context",
+        "kZh": "背景",
+        "vEn": "Group project, with North Ayrshire Health and Social Care Partnership",
+        "vZh": "小组作业，合作方：北艾尔郡健康与社会照料伙伴关系"
+      },
+      {
+        "kEn": "Setting",
+        "kZh": "设定",
+        "vEn": "School transition · Young carers",
+        "vZh": "学校过渡阶段 · 青年照料者"
+      },
+      {
+        "kEn": "Output",
+        "kZh": "产出",
+        "vEn": "Prototype website · Activity journal · Exhibition",
+        "vZh": "原型网站 · 活动手册 · 展览"
+      }
+    ],
+    "stages": [
+      {
+        "no": "01",
+        "name": {
+          "en": "Research",
+          "zh": "前期调研"
+        },
+        "layout": "slider",
+        "slideSize": 2,
+        "items": [
+          {
+            "type": "pdf",
+            "src": "assets/care-aware/s1i1-src.pdf",
+            "poster": "assets/care-aware/s1i1-poster.jpg",
+            "alt": "Research insight 01",
+            "frame": "contain",
+            "ratio": "r-4x5",
+            "capEn": "Insight 01 — Professional carers and unpaid care",
+            "capZh": "调研 01 — 专业照料者与无偿照料"
+          },
+          {
+            "type": "pdf",
+            "src": "assets/care-aware/s1i2-src.pdf",
+            "poster": "assets/care-aware/s1i2-poster.jpg",
+            "alt": "Research insight 02",
+            "frame": "contain",
+            "ratio": "r-4x5",
+            "capEn": "Insight 02 — Learning disability awareness",
+            "capZh": "调研 02 — 学习障碍认知"
+          },
+          {
+            "type": "pdf",
+            "src": "assets/care-aware/s1i3-src.pdf",
+            "poster": "assets/care-aware/s1i3-poster.jpg",
+            "alt": "Research insight 03",
+            "frame": "contain",
+            "ratio": "r-4x5",
+            "capEn": "Insight 03 — Rights and discrimination",
+            "capZh": "调研 03 — 权利与歧视"
+          },
+          {
+            "type": "pdf",
+            "src": "assets/care-aware/s1i4-src.pdf",
+            "poster": "assets/care-aware/s1i4-poster.jpg",
+            "alt": "Research insight 04",
+            "frame": "contain",
+            "ratio": "r-4x5",
+            "capEn": "Insight 04 — LD nurse crisis",
+            "capZh": "调研 04 — 学习障碍护理人员短缺"
+          }
+        ]
+      },
+      {
+        "no": "02",
+        "name": {
+          "en": "Curriculum",
+          "zh": "课程方案"
+        },
+        "layout": "solo",
+        "items": [
+          {
+            "type": "pdf",
+            "src": "assets/care-aware/s3i1-src.pdf",
+            "poster": "assets/care-aware/s3i1-poster.jpg",
+            "alt": "Care Aware Curriculum",
+            "frame": "contain",
+            "ratio": "r-16x9",
+            "capEn": "Care Aware Curriculum",
+            "capZh": "Care Aware 课程方案"
+          }
+        ]
+      },
+      {
+        "no": "03",
+        "name": {
+          "en": "Website & videos",
+          "zh": "原型网站与影像"
+        },
+        "layout": "solo",
+        "items": [
+          {
+            "type": "pdf",
+            "src": "assets/care-aware/care-aware-website.pdf",
+            "poster": "assets/care-aware/care-website-poster.jpg",
+            "alt": "Care Aware prototype website — QR code, features and partner sign-up",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "Prototype website — scan the QR code, features and school sign-up",
+            "capZh": "原型网站——扫码进入、网站功能与学校报名"
+          }
+        ]
+      },
+      {
+        "no": "04",
+        "name": {
+          "en": "Final outcome",
+          "zh": "最终成果"
+        },
+        "layout": "outcome-duo",
+        "items": [
+          {
+            "type": "pdf",
+            "inline": true,
+            "src": "assets/care-aware/s5i1-src.pdf",
+            "poster": "assets/care-aware/s5i1-poster.jpg",
+            "alt": "Caring Chef activity journal",
+            "frame": "contain",
+            "ratio": "r-4x5",
+            "capEn": "Caring Chef — activity journal (brochure)",
+            "capZh": "《Caring Chef》活动手册（画册）"
+          },
+          {
+            "src": "assets/care-aware/s5i2-src.jpg",
+            "alt": "Degree-show exhibition",
+            "frame": "cover",
+            "ratio": "r-3x2",
+            "capEn": "Degree-show exhibition",
+            "capZh": "毕业展现场"
+          },
+          {
+            "type": "video",
+            "url": "assets/care-aware/file.mp4",
+            "thumb": "assets/care-aware/file-poster.jpg",
+            "alt": "Degree-show exhibition video",
+            "frame": "contain",
+            "ratio": "r-16x9",
+            "capEn": "",
+            "capZh": ""
+          }
+        ]
+      },
+      {
+        "no": "05",
+        "name": {
+          "en": "Partners",
+          "zh": "合作伙伴"
+        },
+        "layout": "partners",
+        "items": [
+          {
+            "src": "assets/care-aware/ercc.png",
+            "alt": "ERCC partner logo",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/care-aware/halff.jpg",
+            "alt": "HALFF partner logo",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/care-aware/neighbourhood-networks.png",
+            "alt": "Neighbourhood Networks partner logo",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/care-aware/sdsfer.png",
+            "alt": "SDS Forum (SDSFER) partner logo",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/care-aware/stay-safe.jpg",
+            "alt": "Stay Safe partner logo",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p6",
+    "cat": "brand",
+    "year": "2026",
+    "yr": 2026,
+    "team": "group",
+    "members": {
+      "en": "Yixuan Zhou (Ann) · Paola · Bruce Jian · Clarisse · Loris · Robin",
+      "zh": "周怡萱（Ann）· Paola · Bruce Jian · Clarisse · Loris · Robin"
+    },
+    "cover": "assets/st-laurence-church/bulletin-cover.jpg",
+    "catEn": "Brand Design · Community Space",
+    "catZh": "品牌设计 · 社区空间",
+    "title": "Rebirth: St. Laurence Church",
+    "titleZh": "圣劳伦斯教堂改造",
+    "cardEn": "Rebranding a historic church in a ski town as a year-round community hub.",
+    "cardZh": "将滑雪小镇上的历史教堂打造为四季运营的社区活动中心品牌。",
+    "body": {
+      "en": "Due to declining attendance, St. Laurence Church, after being acquired, is planned to be transformed into a community activity center. The city where it is located is a ski resort, but the church's owners hope it can attract people to events year-round, with the revenue used for the church's maintenance.<br><br>We treated St. Laurence Church as a brand: we redesigned its logo, planned festivals for all four seasons, and redefined the colors for each season. Drawing inspiration from the church's stained glass and floral elements, we designed an event bulletin board “The Luminous Cycle”, a rotatable floor and window installation that incorporates the characteristics of stained glass “Reflective Floor Mural”, and an foldable infinity zine. Through a special folding method and color blending, the zine visually represents the cycle of the four seasons.",
+      "zh": "由于教众减少，被收购后的圣劳伦斯教堂计划改造为社区活动中心。它所在的城市是一座滑雪胜地，但教堂的拥有者希望它一年四季都能吸引人们前来参加活动，所得收入用于教堂的维护。<br><br>我们把圣劳伦斯教堂作为一个品牌来打造：重新设计了 logo，规划了四季可以举行的节日，并重新定义了四季的颜色。结合教堂彩色花窗与鲜花元素，我们设计了活动公告栏、一个结合彩窗特点的可旋转地面装置，以及一本 infinity zine——以特殊的折叠方式和颜色融合，表现四季轮转的意象。"
+    },
+    "stages": [
+      {
+        "no": "01",
+        "name": {
+          "en": "Research",
+          "zh": "实地调研"
+        },
+        "layout": "slider",
+        "auto": true,
+        "slideSize": 1,
+        "fit": true,
+        "items": [
+          {
+            "src": "assets/st-laurence-church/church.jpg",
+            "alt": "St. Laurence Church exterior",
+            "frame": "cover",
+            "ratio": "r-3x2",
+            "capEn": "Field photo — church exterior",
+            "capZh": "实地拍摄——教堂外观"
+          },
+          {
+            "src": "assets/st-laurence-church/photo-1.jpg",
+            "alt": "Carved pew end detail",
+            "frame": "cover",
+            "ratio": "r-3x2",
+            "capEn": "Field photo — carved pew end",
+            "capZh": "实地拍摄——长椅末端雕花"
+          },
+          {
+            "src": "assets/st-laurence-church/field-2-replace.jpg",
+            "alt": "Stained glass windows",
+            "frame": "cover",
+            "ratio": "r-3x2",
+            "capEn": "Field photo — stained glass windows",
+            "capZh": "实地拍摄——彩色花窗"
+          },
+          {
+            "src": "assets/st-laurence-church/field-3.jpg",
+            "alt": "Narrow window in darkness",
+            "frame": "cover",
+            "ratio": "r-3x2",
+            "capEn": "Field photo — light through the narrow window",
+            "capZh": "实地拍摄——暗光中的窄窗"
+          },
+          {
+            "src": "assets/st-laurence-church/field-4.jpg",
+            "alt": "Rose window and stained glass",
+            "frame": "cover",
+            "ratio": "r-3x2",
+            "capEn": "Field photo — rose window above the stained glass",
+            "capZh": "实地拍摄——花窗上方的玫瑰窗"
+          },
+          {
+            "src": "assets/st-laurence-church/field-5-replace.jpg",
+            "alt": "Nave from the balcony",
+            "frame": "cover",
+            "ratio": "r-3x2",
+            "capEn": "Field photo — nave from the balcony",
+            "capZh": "实地拍摄——二层俯瞰中殿"
+          },
+          {
+            "src": "assets/st-laurence-church/photo-6.jpg",
+            "alt": "Framed historical photograph",
+            "frame": "cover",
+            "ratio": "r-3x2",
+            "capEn": "Field photo — framed historical view",
+            "capZh": "实地拍摄——装裱的历史照片"
+          },
+          {
+            "src": "assets/st-laurence-church/photo-7.jpg",
+            "alt": "Pew number plaque 37",
+            "frame": "cover",
+            "ratio": "r-3x2",
+            "capEn": "Field photo — pew number plaque",
+            "capZh": "实地拍摄——长椅编号牌"
+          }
+        ]
+      },
+      {
+        "no": "02",
+        "name": {
+          "en": "Research – Develop",
+          "zh": "调研——构思与开发"
+        },
+        "layout": "board",
+        "rows": [
+          {
+            "cls": "cb-row--r1",
+            "colsStyle": "1.12fr 1.13fr 0.70fr 1fr",
+            "cols": [
+              {
+                "t": "img",
+                "src": "assets/st-laurence-church/mindmap.jpg",
+                "alt": "Gathering mind map on whiteboard",
+                "ar": "163/228",
+                "fit": "cover",
+                "pos": "center",
+                "lightbox": true,
+                "capEn": "Mindmap, how to make the church rebirth",
+                "capZh": "思维导图——如何让教堂重获新生"
+              },
+              {
+                "t": "img",
+                "src": "assets/st-laurence-church/brainstorm.jpg",
+                "alt": "Seasonal calendar brainstorm with sticky notes",
+                "ar": "165/228",
+                "fit": "cover",
+                "pos": "center",
+                "lightbox": true,
+                "capEn": "Brainstorm, activities for 4 seasons",
+                "capZh": "头脑风暴——四季活动规划"
+              },
+              {
+                "t": "img",
+                "src": "assets/st-laurence-church/palette-board.jpg",
+                "alt": "Four-season colour palette",
+                "ar": "102/228",
+                "fit": "cover",
+                "pos": "center",
+                "lightbox": true,
+                "capEn": "Colour Palette",
+                "capZh": "四季配色"
+              },
+              {
+                "t": "stack",
+                "items": [
+                  {
+                    "src": "assets/st-laurence-church/logo.jpg",
+                    "alt": "St Laurence Church redesigned logo",
+                    "ar": "107/100",
+                    "fit": "contain",
+                    "lightbox": true,
+                    "capEn": "LOGO redesign",
+                    "capZh": "Logo 重设计"
+                  },
+                  {
+                    "src": "assets/st-laurence-church/qr-website.jpg",
+                    "alt": "Website QR code",
+                    "ar": "107/92",
+                    "fit": "contain",
+                    "lightbox": true,
+                    "capEn": "Website QRcode redesign",
+                    "capZh": "网站二维码重设计"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "cls": "cb-row--r2",
+            "colsStyle": "1.60fr 1fr",
+            "cols": [
+              {
+                "t": "img",
+                "src": "assets/st-laurence-church/activity-exhibit.jpg",
+                "alt": "Acrylic activity cards and material samples",
+                "ar": "1782/1323",
+                "fit": "contain",
+                "pos": "center",
+                "lightbox": true,
+                "capEn": "The Acrylic Activity Cards, which can be inserted into the Luminous Cycle, and the material choices",
+                "capZh": "可插入发光循环装置的亚克力活动卡，以及材料选择"
+              },
+              {
+                "t": "img",
+                "src": "assets/st-laurence-church/bulletin-size.jpg",
+                "alt": "Dimension diagram of the Luminous Cycle",
+                "ar": "196/233",
+                "fit": "contain",
+                "pos": "center",
+                "lightbox": true,
+                "capEn": "Actual size of the Cycle",
+                "capZh": "循环装置实际尺寸"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "no": "03",
+        "name": {
+          "en": "Final Outcomes",
+          "zh": "最终成果"
+        },
+        "layout": "board",
+        "rows": [
+          {
+            "cls": "cb-row--r4",
+            "colsStyle": "2.06fr 1fr",
+            "cols": [
+              {
+                "t": "img",
+                "src": "assets/st-laurence-church/bulletin.jpg",
+                "alt": "The Luminous Cycle rotating bulletin installation",
+                "ar": "403/255",
+                "fit": "cover",
+                "pos": "center",
+                "lightbox": true,
+                "capEn": "The Luminous Cycle displays all the activities held by the church in the four quarters in a rotating manner",
+                "capZh": "发光循环装置以旋转方式展示教堂一年四季举办的所有活动"
+              }
+            ]
+          },
+          {
+            "cls": "cb-row--r5",
+            "colsStyle": "1fr 1fr",
+            "cols": [
+              {
+                "t": "img",
+                "src": "assets/st-laurence-church/floor.jpg",
+                "alt": "Reflective floor mural capturing window light",
+                "ar": "293/195",
+                "fit": "cover",
+                "pos": "center",
+                "lightbox": true,
+                "capEn": "Reflective Floor Mural, captures light from windows and reinterprets it",
+                "capZh": "反光地面壁画——捕捉窗光并加以重新诠释"
+              },
+              {
+                "t": "img",
+                "src": "assets/st-laurence-church/booklet-synthesis.jpg",
+                "alt": "Foldable infinity zine",
+                "ar": "293/195",
+                "fit": "cover",
+                "pos": "center",
+                "lightbox": true,
+                "capEn": "Foldable infinity zine, introduces the space's new possibilities",
+                "capZh": "可折叠的无限 zine，展现空间的新可能"
+              }
+            ]
+          },
+          {
+            "cls": "cb-row--r6 cb-row--posters",
+            "colsStyle": "1fr 1fr",
+            "cols": [
+              {
+                "t": "img",
+                "src": "assets/st-laurence-church/poster1.jpg",
+                "alt": "Development board — historic value",
+                "ar": "1402/1985",
+                "fit": "contain",
+                "pos": "center",
+                "lightbox": true,
+                "capEn": "Development board — historic value",
+                "capZh": "设计展板——历史价值"
+              },
+              {
+                "t": "img",
+                "src": "assets/st-laurence-church/poster-visibility.jpg",
+                "alt": "Development board — visibility and local identity",
+                "ar": "1402/1985",
+                "fit": "contain",
+                "pos": "center",
+                "lightbox": true,
+                "capEn": "Development board — visibility and local identity",
+                "capZh": "设计展板——可见性与本地认同"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p7",
+    "cat": "other",
+    "year": "2026",
+    "yr": 2026,
+    "team": "individual",
+    "cover": "assets/people-make-glasgow/cover.jpg",
+    "catEn": "Other · City Brand Study",
+    "catZh": "其他 · 城市品牌研究",
+    "title": "People Make Glasgow",
+    "titleZh": "People Make Glasgow 设计提案",
+    "cardEn": "A GSA Winter School brief: reading Glasgow’s city brand through the traces people leave on Sauchiehall Street.",
+    "cardZh": "GSA 冬令营项目提案：从人们在 Sauchiehall 街留下的痕迹，重新阅读格拉斯哥的城市品牌。",
+    "body": {
+      "en": "A project proposal for the GSA Winter School 2026, built on one question: how can city branding and product design reinterpret the slogan “People Make Glasgow” by revealing the physical traces of human–land interaction on Sauchiehall Street?<br><br>The brief opens with a brand analysis — the fully bespoke logo, the magenta #CF0058 and grey #928B8D palette, Proxima Nova for body text, photography made of real personal stories, and a manifesto written to be direct, ambitious and unapologetic. Then the difficult part: what local people and international students actually say about it. Pride and warmth, but also “people make Glasgow clatty”, and a slogan pasted onto a bin that ends up reading as irony.<br><br>Walking my daily route from Haldane to Sauchiehall Street, I photographed every logo I met and every mark people had left on the street — stickers, graffiti, tape holding a railing together, a scarf dropped outside a shop window. These, rather than the banners, are how people make Glasgow. The proposal folds those man-made traces back into the city’s own logo and asks how public facilities, not posters, could carry the brand.",
+      "zh": "这是 GSA Winter School 2026 的项目提案，围绕一个问题展开：城市品牌与产品设计，能否通过揭示 Sauchiehall 街上人与土地互动的物理痕迹，重新诠释“People Make Glasgow”这句标语？<br><br>提案从品牌分析开始——完全定制的字体标志、洋红 #CF0058 与灰 #928B8D 的配色、正文使用的 Proxima Nova、由真实个人故事构成的摄影，以及一个直接、雄心勃勃、不加修饰的品牌宣言。接下来是更困难的部分：本地人与国际学生究竟怎么看。既有骄傲与温暖，也有“people make Glasgow clatty”，以及把标语贴到垃圾桶上之后产生的反讽。<br><br>沿着我每天上学从 Haldane 到 Sauchiehall 街的路线，我拍下了路上遇到的每一个标志，以及人们留在街道上的每一处痕迹——贴纸、涂鸦、缠住栏杆的胶带、落在橱窗外的围巾。相比挂起的横幅，这些才是人们“做”出格拉斯哥的方式。提案把这些人为痕迹折回城市自身的标志里，并追问：承载品牌的能不能是公共设施，而不只是海报。"
+    },
+    "stages": [
+      {
+        "no": "01",
+        "name": {
+          "en": "Photo wall — traces on the street",
+          "zh": "照片墙——街道上的痕迹"
+        },
+        "layout": "wall",
+        "items": [
+          {
+            "src": "assets/people-make-glasgow/photo-12.jpg",
+            "alt": "PEOPLE MAKE GLASGOW banners hanging above Sauchiehall Street",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/people-make-glasgow/photo-09.jpg",
+            "alt": "Pink bin reading PEOPLE MAKE SAUCHIEHALL STREET in the rain",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/people-make-glasgow/photo-06.jpg",
+            "alt": "Street bin with a PEOPLE MAKE GLASGOW CLEANER sticker",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/people-make-glasgow/photo-10.jpg",
+            "alt": "Primark window with the Rita Ora campaign poster",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/people-make-glasgow/photo-11.jpg",
+            "alt": "Primark window lettering EVERY MOVE COUNTS",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/people-make-glasgow/photo-07.jpg",
+            "alt": "Corner wall covered in posters, graffiti and peeling paint",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/people-make-glasgow/photo-04.jpg",
+            "alt": "Graffiti tags under a brick underpass",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/people-make-glasgow/photo-03.jpg",
+            "alt": "Rusted railing repaired with tape and cable ties",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/people-make-glasgow/photo-08.jpg",
+            "alt": "Sticker and red spray paint on a shopfront glass",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/people-make-glasgow/photo-05.jpg",
+            "alt": "Scarf left on the pavement outside a shop window",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/people-make-glasgow/photo-02.jpg",
+            "alt": "Grass verge at the kerb with windblown litter",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          },
+          {
+            "src": "assets/people-make-glasgow/photo-01.jpg",
+            "alt": "Sauchiehall Street at dusk with a tower crane overhead",
+            "frame": "contain",
+            "ratio": "r-3x2",
+            "capEn": "",
+            "capZh": ""
+          }
+        ]
+      },
+      {
+        "no": "02",
+        "name": {
+          "en": "Project brief",
+          "zh": "项目 brief"
+        },
+        "layout": "solo",
+        "items": [
+          {
+            "type": "pdf",
+            "src": "assets/people-make-glasgow/brief-lite.pdf",
+            "poster": "assets/people-make-glasgow/pdf-cover-01.jpg",
+            "alt": "People Make Glasgow — GSA Winter School project brief",
+            "frame": "contain",
+            "ratio": "r-16x9",
+            "capEn": "Project brief — People Make Glasgow (PDF, 13 pages)",
+            "capZh": "项目 brief —— People Make Glasgow（PDF，共 13 页）"
+          }
+        ]
+      }
+    ]
+  }
+]

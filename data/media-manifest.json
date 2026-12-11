@@ -1,0 +1,646 @@
+[
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P5IvbxwUPodTcYxRIQscqHIunhe",
+  "file": "assets/phone-centred-design/cover.jpg",
+  "bytes": 111313,
+  "source_path": "p1.cover",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OhYfbefzaoVT8AxyEYXcDns8n7e",
+  "file": "assets/phone-centred-design/s1i1-src.jpg",
+  "bytes": 122805,
+  "source_path": "p1.stages:0:items:0:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SiUqbOPJvonVOAxW9QBcRG76n9b",
+  "file": "assets/phone-centred-design/s1i2-src.jpg",
+  "bytes": 146889,
+  "source_path": "p1.stages:0:items:1:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YvKGbCy5eomPGvxytZCczvHmnMr",
+  "file": "assets/phone-centred-design/s1i3-src.jpg",
+  "bytes": 165708,
+  "source_path": "p1.stages:0:items:2:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DR1Ib9exNolazAxXrJHczmB9n4c",
+  "file": "assets/phone-centred-design/s2i1-src.png",
+  "bytes": 115186,
+  "source_path": "p1.stages:1:items:0:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WBtLbiWRcoLOxPxb64Mcl3yxnNe",
+  "file": "assets/phone-centred-design/s3i2-src.jpg",
+  "bytes": 81506,
+  "source_path": "p1.stages:2:items:1:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DaSQbxyCHozNckxH52acXzaPnjg",
+  "file": "assets/phone-centred-design/s3i3-src.jpg",
+  "bytes": 39494,
+  "source_path": "p1.stages:2:items:2:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MgqpbrZAdoTXkJxz99fcGqQanMe",
+  "file": "assets/phone-centred-design/s4i1-src.jpg",
+  "bytes": 68390,
+  "source_path": "p1.stages:3:items:0:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KGPsbFEPbodHbaxVpwIcbIxmngg",
+  "file": "assets/phone-centred-design/s4i2-src.jpg",
+  "bytes": 41871,
+  "source_path": "p1.stages:3:items:1:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SMljb2Jh3o6JkWxaSo5cv4L3nsd",
+  "file": "assets/phone-centred-design/s4i3-src.jpg",
+  "bytes": 63077,
+  "source_path": "p1.stages:3:items:2:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/F7kqbbrFTopFLoxLCVfczmAknEh",
+  "file": "assets/whats-the-matter/cover.jpg",
+  "bytes": 195869,
+  "source_path": "p2.cover",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SMfobeqAqotJZuxhmHpcMvOgnch",
+  "file": "assets/whats-the-matter/s1i1-src.jpg",
+  "bytes": 164345,
+  "source_path": "p2.stages:0:items:0:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WmGnbTjdZoNWKJxVR50cEueNnNf",
+  "file": "assets/whats-the-matter/s2i1-src.jpg",
+  "bytes": 218509,
+  "source_path": "p2.stages:1:items:0:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WqACbHyg9owR8zxYTlTcAYQmnF0",
+  "file": "assets/whats-the-matter/s2i2-src.jpg",
+  "bytes": 279335,
+  "source_path": "p2.stages:1:items:1:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XZ1xbVYOloKJ6LxCkMUcRdh3nOe",
+  "file": "assets/whats-the-matter/s3i1-src.jpg",
+  "bytes": 364467,
+  "source_path": "p2.stages:2:items:0:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BhC9b0CsVogLhGxeQzzckg5cnXA",
+  "file": "assets/matterlabs/cover.jpg",
+  "bytes": 177695,
+  "source_path": "p3.cover",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OqNZb5wF0oXzD5xIdNRcgcuCnje",
+  "file": "assets/matterlabs/s1i1-src.jpg",
+  "bytes": 221077,
+  "source_path": "p3.stages:0:items:0:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LwBIbH6QVowXDmxUxt4cHuLGnNe",
+  "file": "assets/matterlabs/s2i2-src.jpg",
+  "bytes": 133719,
+  "source_path": "p3.stages:1:items:1:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/V92nbB0mzoAYyHxctYxclfE2n0c",
+  "file": "assets/st-laurence-church/logo.jpg",
+  "bytes": 91861,
+  "source_path": "p6.cover",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/logo.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IP02bZ2uIodZo7xLRoLcNBQSnah",
+  "file": "assets/st-laurence-church/church.jpg",
+  "bytes": 368602,
+  "source_path": "p6.stages:0:items:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/church.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SHUsbHhLWodtuux37IzcgJ0WnRh",
+  "file": "assets/st-laurence-church/photo-1.jpg",
+  "bytes": 393918,
+  "source_path": "p6.stages:0:items:1:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/photo-1.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LjJQbOteCoF33Zxmfzwcmekvntd",
+  "file": "assets/st-laurence-church/field-2.jpg",
+  "bytes": 657454,
+  "source_path": "p6.stages:0:items:2:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/field-2.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AZfebndYdoN0xKxR43mc4YgYnBh",
+  "file": "assets/st-laurence-church/field-3.jpg",
+  "bytes": 167997,
+  "source_path": "p6.stages:0:items:3:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/field-3.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ds31bThEuodvjCxMoVJcuMtAn9e",
+  "file": "assets/st-laurence-church/field-4.jpg",
+  "bytes": 491918,
+  "source_path": "p6.stages:0:items:4:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/field-4.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JRuwbMHA8o62krxubcpcUAC3nmg",
+  "file": "assets/st-laurence-church/field-5.jpg",
+  "bytes": 580858,
+  "source_path": "p6.stages:0:items:5:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/field-5.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Uj9xbEisBojcIuxucK0cJ2pWnIb",
+  "file": "assets/st-laurence-church/photo-6.jpg",
+  "bytes": 480492,
+  "source_path": "p6.stages:0:items:6:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/photo-6.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Dd2Gb9IkkobcFhxfbvGc77nWn2c",
+  "file": "assets/st-laurence-church/photo-7.jpg",
+  "bytes": 300353,
+  "source_path": "p6.stages:0:items:7:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/photo-7.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WARRbE7GMowVolxHOoqcpNsHnPe",
+  "file": "assets/st-laurence-church/brainstorm.jpg",
+  "bytes": 353959,
+  "source_path": "p6.stages:1:items:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/brainstorm.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SXqcbLEI2ovzmuxtZdMcKivUnpd",
+  "file": "assets/st-laurence-church/mindmap.jpg",
+  "bytes": 261615,
+  "source_path": "p6.stages:1:items:1:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/mindmap.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YrH7b4rGAoaVBFxiZOucFTfZnwd",
+  "file": "assets/st-laurence-church/poster1.jpg",
+  "bytes": 656012,
+  "source_path": "p6.stages:2:items:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/poster1.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WGjxb3YU1opm7VxKHIacNROTneh",
+  "file": "assets/st-laurence-church/poster2.jpg",
+  "bytes": 696917,
+  "source_path": "p6.stages:2:items:1:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/poster2.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LdXib41oZo73e7xTnMxcqeh7nWg",
+  "file": "assets/st-laurence-church/zine.jpg",
+  "bytes": 113668,
+  "source_path": "p6.stages:3:items:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/zine.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Q0Ddb82Teomagqxd5yCcGKT1nvc",
+  "file": "assets/st-laurence-church/booklet.jpg",
+  "bytes": 162387,
+  "source_path": "p6.stages:3:items:1:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/booklet.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/D3exbgl7FoXds1xSpTFcFmEinif",
+  "file": "assets/st-laurence-church/activity-card.jpg",
+  "bytes": 214636,
+  "source_path": "p6.stages:4:items:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/activity-card.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FKzQbe161oM6DJxR74ncIs50neb",
+  "file": "assets/st-laurence-church/activity-exhibit.jpg",
+  "bytes": 338365,
+  "source_path": "p6.stages:4:items:1:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/activity-exhibit.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HLUqbCa8foJwBWx0kiYcqBxKnvb",
+  "file": "assets/st-laurence-church/bulletin-size.jpg",
+  "bytes": 143870,
+  "source_path": "p6.stages:4:items:2:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/bulletin-size.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YiLib7oZmo8uOLxHHMrcU6eQnTe",
+  "file": "assets/st-laurence-church/bulletin.jpg",
+  "bytes": 292011,
+  "source_path": "p6.stages:4:items:3:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/bulletin.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/K9b5btGYHoX2Dkxp76Rc3BWRnac",
+  "file": "assets/st-laurence-church/floor-pattern.jpg",
+  "bytes": 100645,
+  "source_path": "p6.stages:5:items:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/floor-pattern.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/N4VdbAqnyo508ZxByUKcwPlTnle",
+  "file": "assets/st-laurence-church/floor.jpg",
+  "bytes": 233758,
+  "source_path": "p6.stages:5:items:1:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/st-laurence/floor.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LiPGbhr6NoeyIVx6QgEcQq0in7g",
+  "file": "assets/people-make-glasgow/photo-09.jpg",
+  "bytes": 313837,
+  "source_path": "p7.cover",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/pmg/photo-09.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Bh6BbsDdSoRqXQxQd5bcP6ltn5f",
+  "file": "assets/people-make-glasgow/photo-12.jpg",
+  "bytes": 196924,
+  "source_path": "p7.stages:0:items:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/pmg/photo-12.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WzbIbGFudoA9ErxX0qIcROBfn6c",
+  "file": "assets/people-make-glasgow/photo-06.jpg",
+  "bytes": 259608,
+  "source_path": "p7.stages:0:items:2:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/pmg/photo-06.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZZyQbRmf6oUi1JxBPcycgjjhnqg",
+  "file": "assets/people-make-glasgow/photo-10.jpg",
+  "bytes": 150351,
+  "source_path": "p7.stages:0:items:3:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/pmg/photo-10.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ijp4bsR0poLnFSxPVAqculddneh",
+  "file": "assets/people-make-glasgow/photo-11.jpg",
+  "bytes": 116564,
+  "source_path": "p7.stages:0:items:4:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/pmg/photo-11.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GSMWbxe5XoPSgkxm8Vic7czDn2z",
+  "file": "assets/people-make-glasgow/photo-07.jpg",
+  "bytes": 186856,
+  "source_path": "p7.stages:0:items:5:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/pmg/photo-07.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RFRJbo8QKoQ6elxYYP7cS1Oynyd",
+  "file": "assets/people-make-glasgow/photo-04.jpg",
+  "bytes": 195360,
+  "source_path": "p7.stages:0:items:6:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/pmg/photo-04.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/UTEEbsqqwoIk19xjg8lcHIINnrg",
+  "file": "assets/people-make-glasgow/photo-03.jpg",
+  "bytes": 150605,
+  "source_path": "p7.stages:0:items:7:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/pmg/photo-03.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FrkobiP02ozBRsxsycLcxA8En4f",
+  "file": "assets/people-make-glasgow/photo-08.jpg",
+  "bytes": 97474,
+  "source_path": "p7.stages:0:items:8:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/pmg/photo-08.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CiX4buY91oQoCwxsTVCcmcw9n9H",
+  "file": "assets/people-make-glasgow/photo-05.jpg",
+  "bytes": 190057,
+  "source_path": "p7.stages:0:items:9:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/pmg/photo-05.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/G35tbut3DoqzJzxyZPDc2BqlnEb",
+  "file": "assets/people-make-glasgow/photo-02.jpg",
+  "bytes": 454939,
+  "source_path": "p7.stages:0:items:10:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/pmg/photo-02.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WoI0brlxtoNNDixKb25cKIbdncf",
+  "file": "assets/people-make-glasgow/photo-01.jpg",
+  "bytes": 77426,
+  "source_path": "p7.stages:0:items:11:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/pmg/photo-01.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SvcPbQ3DDoJjhjxG2bZcFHtYn3f",
+  "file": "assets/people-make-glasgow/brief-lite.pdf",
+  "bytes": 1639671,
+  "source_path": "p7.stages:1:items:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/pmg/brief-lite.pdf"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LerjbxzafoNLvDxMHVeccyCinmd",
+  "file": "assets/people-make-glasgow/pdf-cover-01.jpg",
+  "bytes": 75469,
+  "source_path": "p7.stages:1:items:0:poster",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/pmg/pdf-cover-01.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/T8EAbWYdNoTbK2xgbQhck4bjnji",
+  "file": "assets/boll/boll-card-crop.jpg",
+  "bytes": 54757,
+  "source_path": "p4.cover",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/boll-card-crop.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BmywbM4UjobHDdxdDiTcTLBSnD2",
+  "file": "assets/boll/boll-brief.jpg",
+  "bytes": 320393,
+  "source_path": "p4.stages:0:items:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/boll-brief.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VWZGb0X5PoFEYux1yN8cYej6nNc",
+  "file": "assets/boll/boll-sensory.jpg",
+  "bytes": 311627,
+  "source_path": "p4.stages:1:items:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/boll-sensory.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IPcObMTkjo1OWYx1Cb3c033UnvT",
+  "file": "assets/boll/boll-moodboard.jpg",
+  "bytes": 260436,
+  "source_path": "p4.stages:1:items:1:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/boll-moodboard.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TEvLb3rpmonzTFx5KTwcSyhxnre",
+  "file": "assets/boll/boll-measurement.jpg",
+  "bytes": 49668,
+  "source_path": "p4.stages:2:items:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/boll-measurement.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OcnPbY82NotuPExZ2MOcPJxPnac",
+  "file": "assets/boll/bowl-1.jpg",
+  "bytes": 19687,
+  "source_path": "p4.stages:3:views:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/models/bowl-1.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/R4P0bYiD6oyeJUxzQ5Icd8Donjb",
+  "file": "assets/boll/bowl-2.jpg",
+  "bytes": 16407,
+  "source_path": "p4.stages:3:views:1:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/models/bowl-2.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/N16mblqtZoJ3hZxyWkjcThIqncc",
+  "file": "assets/boll/bowl-4.jpg",
+  "bytes": 16556,
+  "source_path": "p4.stages:3:views:2:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/models/bowl-4.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YSbib5W2UoO5A2xoPAacdFcTnZd",
+  "file": "assets/boll/boll-bowl-r1.jpg",
+  "bytes": 21935,
+  "source_path": "p4.stages:3:renders:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/v2/boll-bowl-r1.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Sas5br9hOods6Sx054wc8mO7n7g",
+  "file": "assets/boll/boll-bowl-r2.jpg",
+  "bytes": 10888,
+  "source_path": "p4.stages:3:renders:1:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/v2/boll-bowl-r2.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NQPgbxVleo9P16xhUtSccOw9nme",
+  "file": "assets/boll/boll-use-1.jpg",
+  "bytes": 237327,
+  "source_path": "p4.stages:3:items:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/v2/boll-use-1.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CWNRb5BSLoyGjjxS3KucDkHxnBd",
+  "file": "assets/boll/boll-use-2.jpg",
+  "bytes": 230215,
+  "source_path": "p4.stages:3:items:1:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/v2/boll-use-2.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KDVDbtlSco7DcVx2h6KcY1kXnTb",
+  "file": "assets/boll/plate-1.jpg",
+  "bytes": 17664,
+  "source_path": "p4.stages:4:views:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/models/plate-1.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HHsJbdwWEow4KcxQh7dcS9lRnkc",
+  "file": "assets/boll/plate-2.jpg",
+  "bytes": 20124,
+  "source_path": "p4.stages:4:views:1:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/models/plate-2.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/S93TbjKmqoTxkExBLBWcbtOBnRg",
+  "file": "assets/boll/plate-3.jpg",
+  "bytes": 14567,
+  "source_path": "p4.stages:4:views:2:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/models/plate-3.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/KjzrbjjUNojpKdx2uHrc4P5xnPh",
+  "file": "assets/boll/boll-plate-r1.jpg",
+  "bytes": 26531,
+  "source_path": "p4.stages:4:renders:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/v2/boll-plate-r1.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P5mhbfDLcoZjjpx13eMcdaranBf",
+  "file": "assets/boll/boll-plate-r2.jpg",
+  "bytes": 24818,
+  "source_path": "p4.stages:4:renders:1:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/v2/boll-plate-r2.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/GbF7bEfrlogyVyxgMtScQyjnnvd",
+  "file": "assets/boll/boll-use-3.jpg",
+  "bytes": 307414,
+  "source_path": "p4.stages:4:items:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/v2/boll-use-3.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PzchbvI09oR6SPxVm78cj6KbnTd",
+  "file": "assets/boll/boll-use-4.jpg",
+  "bytes": 215004,
+  "source_path": "p4.stages:4:items:1:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/v2/boll-use-4.jpg"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DUg0beedCoCG3ZxBufFcW2iHn7c",
+  "file": "assets/care-aware/cover.png",
+  "bytes": 3756913,
+  "source_path": "p5.cover",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Zg8ybg8NMoYp7qxO96Ec8JGdnmg",
+  "file": "assets/care-aware/s1i1-src.pdf",
+  "bytes": 191272,
+  "source_path": "p5.stages:0:items:0:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/E7eabAw5BoZnT2xrc95c2Pe2npl",
+  "file": "assets/care-aware/s1i1-poster.jpg",
+  "bytes": 163394,
+  "source_path": "p5.stages:0:items:0:poster",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Ud9wbKPhSoQaCnx2RV2cibJJnge",
+  "file": "assets/care-aware/s1i2-src.pdf",
+  "bytes": 384594,
+  "source_path": "p5.stages:0:items:1:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XQ2kb1U8foZ5N8xTnVtc8kh2nah",
+  "file": "assets/care-aware/s1i2-poster.jpg",
+  "bytes": 149864,
+  "source_path": "p5.stages:0:items:1:poster",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Q5uubLh8Wog865x40GscUt0snQI",
+  "file": "assets/care-aware/s1i3-src.pdf",
+  "bytes": 572274,
+  "source_path": "p5.stages:0:items:2:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/S88sb2npEoyezexXkFucEI3enre",
+  "file": "assets/care-aware/s1i3-poster.jpg",
+  "bytes": 148892,
+  "source_path": "p5.stages:0:items:2:poster",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L8Pzblh23o8hQqx2Qa5cb9EHnWZ",
+  "file": "assets/care-aware/s1i4-src.pdf",
+  "bytes": 443839,
+  "source_path": "p5.stages:0:items:3:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DsCibyMzQoWWFrxMLlVchBeLnHg",
+  "file": "assets/care-aware/s1i4-poster.jpg",
+  "bytes": 188175,
+  "source_path": "p5.stages:0:items:3:poster",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Nx0pb5PPyo97URxiSrzcE2IynRy",
+  "file": "assets/care-aware/s2i1-src.pdf",
+  "bytes": 392820,
+  "source_path": "p5.stages:1:items:0:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/LoSKbPLGjostifxXiapcPSxcnIb",
+  "file": "assets/care-aware/s2i1-poster.jpg",
+  "bytes": 66973,
+  "source_path": "p5.stages:1:items:0:poster",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DS1ObnkzxoopfpxvIJUc4rj5n6c",
+  "file": "assets/care-aware/s3i1-src.pdf",
+  "bytes": 9360013,
+  "source_path": "p5.stages:2:items:0:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WQTibxUSzoXOBbxSN7DcvJILnfh",
+  "file": "assets/care-aware/s3i1-poster.jpg",
+  "bytes": 101621,
+  "source_path": "p5.stages:2:items:0:poster",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PN6lb9hnLob6GTxMgG0ckdiynOZ",
+  "file": "assets/care-aware/care-website-qr.png",
+  "bytes": 392395,
+  "source_path": "p5.stages:3:items:0:src",
+  "from_local": "/home/user/Doubao/chats/38458363245898242/assets/care-website-qr.png"
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/MTuGb0yJboPBkWxwZQicPeG0nEe",
+  "file": "assets/care-aware/s5i1-src.pdf",
+  "bytes": 6618078,
+  "source_path": "p5.stages:4:items:0:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/T7gSbhs7EoKAjsx6xxickaPlnqb",
+  "file": "assets/care-aware/s5i1-poster.jpg",
+  "bytes": 82746,
+  "source_path": "p5.stages:4:items:0:poster",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CX1cbInVRoQHYTx0EKPcBs0rnQc",
+  "file": "assets/care-aware/s5i2-src.jpg",
+  "bytes": 6689980,
+  "source_path": "p5.stages:4:items:1:src",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RhzGbUtuAoL0dfxwrgOcsZs2nzh",
+  "file": "assets/cv/Ann-Zhou-CV.pdf",
+  "bytes": 186014,
+  "source_path": "cv.pdf",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RhzGbUtuAoL0dfxwrgOcsZs2nzh",
+  "file": "assets/cv/Ann-Zhou-CV.pdf",
+  "bytes": 186014,
+  "source_path": "cv.pdf",
+  "from_local": ""
+ },
+ {
+  "url": "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/RdxrbNwdHoUIF2xKRHIcOZO2nnd",
+  "file": "assets/profile/portrait.png",
+  "bytes": 335854,
+  "source_path": "portrait",
+  "from_local": ""
+ }
+]
