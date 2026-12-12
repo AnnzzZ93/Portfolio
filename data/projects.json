@@ -10,12 +10,9 @@
     "catZh": "产品设计 · 批判性物件",
     "title": "Phone-Centred Design",
     "titleZh": "以手机为中心的设计",
-    "cardEn": "Three overly convenient objects, built to question how much convenience we are willing to design for.",
-    "cardZh": "三个“过度便利”的物件，用来追问我们愿意为便利设计到什么程度。",
-    "quote": {
-      "en": "“What if phone use became the primary design driver for everyday objects?”",
-      "zh": "“如果让使用手机成为日常物件的首要设计驱动，会发生什么？”"
-    },
+    "cardEn": "What if phone use became the primary design driver for everyday objects?",
+    "cardZh": "如果一切日常用品都以手机为中心进行设计，会发生什么？",
+    "quote": null,
     "body": {
       "en": "The project began with a confusion about design: some good designs lead to dependency — smartphones, cars — and the products built around them, which appear to answer user needs, actually reinforce addictive behaviour. I call these <strong>overly convenient designs</strong>.<br><br>The three objects are not product proposals. They are physical arguments: each one makes an invisible habit visible, and each one is comfortable enough to be tempting.",
       "zh": "“以手机为中心的设计”是我格拉斯哥艺术学院毕业学年期间自主发起的一个设计项目。<br><br>该项目源于我对设计本身的困惑：一些优秀的设计有时会导致人们对它们的依赖（例如智能手机、汽车等），而围绕这些设计出现的一些产品，看似满足了用户需求，实际上却加剧了成瘾行为（例如个性化推荐算法、床头手机支架等）。我将这些过度便捷的设计统称为<strong>“过度便捷型设计”</strong>。在本项目中，我将以手机为例进行探讨。<br><br>智能手机从根本上改变了人们的生活方式、沟通方式以及体验世界的方式。它们也重塑了日常行为，催生了以持续连接为核心的习惯。如今，许多产品都在支持并优化以智能手机为中心的日常流程，往往在不知不觉中加深了用户的依赖。<br><br>“以手机为中心的设计”是一个批判性设计项目，它提出了这样一个问题：如果手机使用成为产品设计的主要驱动力，情况会怎样？受苹果设计语言的启发，该项目围绕智能手机的使用行为重新设计了日常用品，并创作了三款“过度便捷型”产品。<br><br>通过将“过度便捷型设计”作为一种批判性视角，该项目为讨论与反思创造了空间——质疑过度便捷如何加剧依赖，以及我们如今应如何使用和设计产品。"
@@ -57,6 +54,14 @@
         "slideSize": 1,
         "fit": true,
         "items": [
+          {
+            "src": "更多图片/DP-what if封面.png",
+            "alt": "What if phone use became the primary design driver for everyday objects?",
+            "frame": "contain",
+            "ratio": "r-16x9",
+            "capEn": "",
+            "capZh": ""
+          },
           {
             "type": "pdf",
             "src": "assets/phone-centred-design/research-sketch-1.pdf",
@@ -175,7 +180,7 @@
         "layout": "grid-3",
         "items": [
           {
-            "src": "assets/phone-centred-design/chair-studio.png",
+            "src": "更多图片/椅子_白底.png",
             "alt": "Scrolling Chair, plywood and aluminium",
             "frame": "contain",
             "ratio": "r-1x1",
@@ -234,7 +239,7 @@
           {
             "type": "video",
             "url": "assets/phone-centred-design/final-outcome.mp4",
-            "thumb": "assets/phone-centred-design/final-outcome-poster.jpg",
+            "thumb": "更多图片/DP-视频封面.png",
             "alt": "Phone-Centred Design — final outcome video",
             "frame": "cover",
             "ratio": "r-16x9",
@@ -358,7 +363,8 @@
             "ratio": "r-a4l",
             "lightbox": true,
             "capEn": "School policy — parent letter, commitments and the 2035 policy",
-            "capZh": "学校政策——家长信、承诺与 2035 政策"
+            "capZh": "学校政策——家长信、承诺与 2035 政策",
+            "frameOpen": true
           },
           {
             "src": "assets/whats-the-matter/school-policy-2.jpg",
@@ -367,7 +373,8 @@
             "ratio": "r-a4l",
             "lightbox": true,
             "capEn": "School policy — fibres, dress and locker requirements",
-            "capZh": "学校政策——纤维、着装与储物柜要求"
+            "capZh": "学校政策——纤维、着装与储物柜要求",
+            "frameOpen": true
           }
         ]
       },
@@ -963,7 +970,7 @@
       {
         "no": "05",
         "name": {
-          "en": "Partners",
+          "en": "Our partners",
           "zh": "合作伙伴"
         },
         "layout": "partners",
@@ -1310,8 +1317,8 @@
     "cardEn": "A GSA Winter School brief: reading Glasgow’s city brand through the traces people leave on Sauchiehall Street.",
     "cardZh": "GSA 冬令营项目提案：从人们在 Sauchiehall 街留下的痕迹，重新阅读格拉斯哥的城市品牌。",
     "body": {
-      "en": "A project proposal for the GSA Winter School 2026, built on one question: how can city branding and product design reinterpret the slogan “People Make Glasgow” by revealing the physical traces of human–land interaction on Sauchiehall Street?<br><br>The brief opens with a brand analysis — the fully bespoke logo, the magenta #CF0058 and grey #928B8D palette, Proxima Nova for body text, photography made of real personal stories, and a manifesto written to be direct, ambitious and unapologetic. Then the difficult part: what local people and international students actually say about it. Pride and warmth, but also “people make Glasgow clatty”, and a slogan pasted onto a bin that ends up reading as irony.<br><br>Walking my daily route from Haldane to Sauchiehall Street, I photographed every logo I met and every mark people had left on the street — stickers, graffiti, tape holding a railing together, a scarf dropped outside a shop window. These, rather than the banners, are how people make Glasgow. The proposal folds those man-made traces back into the city’s own logo and asks how public facilities, not posters, could carry the brand.",
-      "zh": "这是 GSA Winter School 2026 的项目提案，围绕一个问题展开：城市品牌与产品设计，能否通过揭示 Sauchiehall 街上人与土地互动的物理痕迹，重新诠释“People Make Glasgow”这句标语？<br><br>提案从品牌分析开始——完全定制的字体标志、洋红 #CF0058 与灰 #928B8D 的配色、正文使用的 Proxima Nova、由真实个人故事构成的摄影，以及一个直接、雄心勃勃、不加修饰的品牌宣言。接下来是更困难的部分：本地人与国际学生究竟怎么看。既有骄傲与温暖，也有“people make Glasgow clatty”，以及把标语贴到垃圾桶上之后产生的反讽。<br><br>沿着我每天上学从 Haldane 到 Sauchiehall 街的路线，我拍下了路上遇到的每一个标志，以及人们留在街道上的每一处痕迹——贴纸、涂鸦、缠住栏杆的胶带、落在橱窗外的围巾。相比挂起的横幅，这些才是人们“做”出格拉斯哥的方式。提案把这些人为痕迹折回城市自身的标志里，并追问：承载品牌的能不能是公共设施，而不只是海报。"
+      "en": "This is a project proposal for GSA winter school 2026 application:<br><br>As an international student who has lived in Glasgow for 4 years, my strongest impression of Glasgow is the striking pink colour with the slogan ‘People make Glasgow’. I researched and analysed Glasgow’s city brand, trying to understand the value and identity of Glasgow. In my interviews, I discovered that due to prejudice, stereotypes, and the gap between reality and the city’s slogan-crafted image, many people use this slogan as a way to mock Glasgow. Most of the people(from my interview) thought this city’s brand and slogan is just a campaign, not related to their lives. I think this idea contradicts the slogan “people make Glasgow,” because people are the core of the slogan.<br><br>I chose Sauchiehall Street as the concrete site to research and observe because it’s the party street, and it’s my daily route to school. I photographed the traces left by people on Sauchiehall Street, and I realised that these traces were the true proof of “people make Glasgow,” rather than the “people make Glasgow” slogan printed on nice and fine banners and posters. The traces on the land are the marks of people’s past activities, memories and stories. These traces combined people’s feelings, memories and lives with the land of Glasgow, have shaped Glasgow. So I want to discuss how city branding and product design reinterpret the slogan “People Make Glasgow” by revealing the physical traces of human–land interaction on Sauchiehall Street.",
+      "zh": "这是 GSA Winter School 2026 的项目提案，围绕一个问题展开：“城市品牌与产品设计是如何通过Sauchiehall 街上人与土地互动的痕迹，重新诠释’People Make Glasgow‘这句标语的？”<br><br>提案通过对格拉斯哥这座城市的品牌故事、视觉系统、品牌宣言的分析，以及本地人与国际学生对这座城市的看法，从品牌塑造的视角重新解读“People Make Glasgow”这句标语。同时，以我每天上学从 Haldane大楼走到 Sauchiehall 街的路线为例子，我拍下了人们留在街道上的每一处痕迹——贴纸、涂鸦、缠住栏杆的胶带、落在橱窗外的围巾。相比挂起的横幅标语，这些才是人们“塑造”格拉斯哥的方式。提案把这些人为痕迹加入到城市自身的标志里，并思考：比起海报与标语，这些真实的痕迹是否更加能展示人与城市之间的联系。"
     },
     "stages": [
       {
@@ -1424,7 +1431,7 @@
         "no": "02",
         "name": {
           "en": "Project brief",
-          "zh": "项目 brief"
+          "zh": "项目提案"
         },
         "layout": "solo",
         "items": [
@@ -1436,7 +1443,7 @@
             "frame": "contain",
             "ratio": "r-16x9",
             "capEn": "Project brief — People Make Glasgow (PDF, 13 pages)",
-            "capZh": "项目 brief —— People Make Glasgow（PDF，共 13 页）"
+            "capZh": "项目提案 —— People Make Glasgow（PDF，共 13 页）"
           }
         ]
       }

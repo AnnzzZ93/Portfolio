@@ -186,15 +186,15 @@
   .m-grid{display:grid;gap:20px;margin-top:20px;}
   .m-grid--2{grid-template-columns:repeat(2,1fr);}
   .m-grid--3{grid-template-columns:repeat(3,1fr);}
-  /* partners：合作伙伴 logo 一行排开，等高、完整显示 */
-  .m-partners{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:20px;align-items:center;}
+  /* partners：合作伙伴 logo 一行排开，等高（固定图片高度）、完整显示 */
+  .m-partners{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:0;align-items:center;}
   .m-partners figure{margin:0;min-width:0;display:flex;flex-direction:column;align-items:center;}
-  .m-partners .frame{border:0;background:transparent;width:100%;display:flex;align-items:center;justify-content:center;}
-  .m-partners .frame img{width:100%;height:100%;object-fit:contain;}
+  .m-partners .frame{border:0;background:transparent;width:100%;height:auto;aspect-ratio:auto;display:flex;align-items:center;justify-content:center;}
+  .m-partners .frame img{width:auto;height:62px;max-width:100%;object-fit:contain;}
   .m-partners .cap{margin-top:10px;text-align:center;}
   .m-partners .cap:empty{display:none;}
-  @media (max-width:880px){ .m-partners{grid-template-columns:repeat(3,1fr);gap:16px;} }
-  @media (max-width:600px){ .m-partners{grid-template-columns:repeat(2,1fr);gap:12px;} }
+  @media (max-width:880px){ .m-partners{gap:14px;} .m-partners .frame img{height:48px;} }
+  @media (max-width:600px){ .m-partners{gap:8px;} .m-partners .frame img{height:30px;} }
   figcaption{margin-top:10px;}
 
   /* ---- Photo wall 照片墙：等尺寸多列网格，全部同屏平铺、不裁切、无轮播 ---- */
@@ -394,11 +394,11 @@
   .about-bio .about-lead{font-size:29px;line-height:1.34;letter-spacing:-.4px;max-width:680px;}
   .about-bio .about-copy{margin-top:20px;max-width:680px;}
   .about-bio .about-copy p{margin-bottom:16px;color:#3A3A38;}
-  .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:72px;margin-top:64px;}
+  .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;margin:64px auto 0;max-width:1080px;}
   #work,#about,#cv,#contact{scroll-margin-top:84px;}
   .about-lead{font-size:34px;line-height:1.32;letter-spacing:-.6px;max-width:620px;}
   .about-copy{margin-top:24px;max-width:620px;}
-  .about-facts{display:flex;gap:56px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line);}
+  .about-facts{display:flex;gap:56px;margin-top:26px;padding-top:20px;border-top:1px solid var(--line);}
   .cvcard{border:1px solid var(--line);padding:26px 26px 24px;align-self:start;}
   .cvcard .label{margin-bottom:16px;}
   .cvcard dl{display:grid;grid-template-columns:92px 1fr;gap:12px 14px;font-size:13px;line-height:1.6;}
@@ -739,12 +739,12 @@
       </h3>
       <div class="about-bio">
         <p class="about-lead en" data-eid="about-lead-en">Hello, I am Ann. I’m a designer and a ‘life observer’!</p>
-        <p class="about-lead zh" data-eid="about-lead-zh">你好，我是 Ann。我是一名设计师，也是一个“生活观察者”！</p>
+        <p class="about-lead zh" data-eid="about-lead-zh">你好，我是周怡萱。是设计师，更是“生活观察者”！</p>
         <div class="about-copy body">
           <p class="en" data-eid="about-p1-en">I love making, crafting, and experimenting with strange ideas. Always inspired by life experience, I want to create something that can strike a chord. For me, design is more than just creating products that meet needs or solve problems, it’s about how people and things coexist. And it is also a way of showing how you see the world and how you interact with it.</p>
-          <p class="zh" data-eid="about-p1-zh">我热爱制作与手工，也喜欢用各种奇怪的想法做实验。灵感总是来自生活体验，我想创造出能引起共鸣的作品。对我来说，设计不只是创造满足需求或解决问题的产品，它关乎人与物如何共存；它也是一种展现你如何看待世界、以及如何与世界互动的方式。</p>
+          <p class="zh" data-eid="about-p1-zh">我喜欢做东西，并通过手工的方式进行不同的设计尝试。生活中的不同体验是我的灵感来源，我希望能够创造出能引起共鸣的作品。对我来说，设计不只是创造出能满足需求或者解决问题的产品，它也是一种你看待世界、与世界互动的方式。</p>
           <p class="en" data-eid="about-p2-en">I would love to hear more ideas about design! And I hope my work can spark reflection on everyday life, society, and ‘what is good design.’ 😀</p>
-          <p class="zh" data-eid="about-p2-zh">我很乐意听到更多关于设计的想法！也希望我的作品能让人反思日常生活、社会，以及“什么是好设计”。😀</p>
+          <p class="zh" data-eid="about-p2-zh">有任何评价，请与我联系，我很乐意听到更多关于设计的想法！也希望我的作品能让人反思日常生活、社会，以及“什么是好设计”。😀</p>
         </div>
       </div>
     </div>
@@ -755,14 +755,9 @@
       <div class="facts" id="hero-facts"></div>
       <div class="about-facts">
         <div>
-          <div class="label" style="margin-bottom:8px;"><span class="en">Approach</span><span class="zh">方法</span></div>
-          <div style="font-size:13.5px;color:#3A3A38;line-height:1.7;" class="en" data-eid="about-approach-en">Research-led, hands-on,<br>slightly disobedient.</div>
-          <div style="font-size:13.5px;color:#3A3A38;line-height:1.7;" class="zh" data-eid="about-approach-zh">以研究为起点，动手，<br>带一点不听话。</div>
-        </div>
-        <div>
           <div class="label" style="margin-bottom:8px;"><span class="en">Languages</span><span class="zh">语言</span></div>
           <div style="font-size:13.5px;color:#3A3A38;line-height:1.7;" class="en" data-eid="about-lang-en">Chinese (native)<br>English (fluent)</div>
-          <div style="font-size:13.5px;color:#3A3A38;line-height:1.7;" class="zh" data-eid="about-lang-zh">中文（母语）<br>英文（流利）</div>
+          <div style="font-size:13.5px;color:#3A3A38;line-height:1.7;" class="zh" data-eid="about-lang-zh">中文（母语）<br>英文（可作为工作语言）</div>
         </div>
       </div>
 
@@ -770,8 +765,8 @@
         <div class="label" style="margin-bottom:14px;"><span class="en">Contact</span><span class="zh">联系</span></div>
         <div class="mails" id="contact-mails"></div>
         <div class="links" id="contact-links" style="margin-top:16px;"></div>
-        <p class="body en" data-eid="contact-note-en" style="margin-top:18px;color:#767674;font-size:14px;max-width:480px;">If you would like to talk about a project, a role, or simply an idea about objects — write to me.</p>
-        <p class="body zh" data-eid="contact-note-zh" style="margin-top:18px;color:#767674;font-size:14px;max-width:480px;">如果你愿意聊一个项目、一个岗位，或者只是一个关于“物”的想法——写信给我。</p>
+        <p class="body en" data-eid="contact-note-en" style="margin-top:18px;color:#767674;font-size:14px;max-width:480px;"></p>
+        <p class="body zh" data-eid="contact-note-zh" style="margin-top:18px;color:#767674;font-size:14px;max-width:480px;"></p>
       </div>
     </div>
 
@@ -789,8 +784,8 @@
 
   <div class="footer">
     <span data-eid="footer-copy">© 2026 Yixuan Zhou (Ann)</span>
-    <span class="en">Portfolio — Glasgow · Guangzhou</span>
-    <span class="zh">个人作品集 — 格拉斯哥 · 广州</span>
+    <span class="en">Portfolio — Guangzhou</span>
+    <span class="zh">个人作品集 — 广州</span>
   </div>
 </section>
 
@@ -820,9 +815,8 @@ const DATA = {
   portrait: "assets/profile/portrait.png",
 
   facts: [
-    { kEn:"Based in",   kZh:"所在地",   vEn:"Glasgow · Guangzhou", vZh:"格拉斯哥 · 广州" },
-    { kEn:"Focus",      kZh:"方向",     vEn:"Objects · Material culture · Service", vZh:"物件 · 材料文化 · 服务" },
-    { kEn:"Status",    kZh:"状态",     vEn:"Open to graduate roles", vZh:"开放应届岗位机会" }
+    { kEn:"Based in",   kZh:"所在地",   vEn:"Guangzhou", vZh:"广州" },
+    { kEn:"Focus",      kZh:"专业领域", vEn:"Product design, service design, brand design", vZh:"产品设计，服务设计，品牌设计" }
   ],
 
   /* 简历卡片 */
@@ -843,13 +837,11 @@ const DATA = {
 
   /* 联系方式 */
   mails: [
-    { label:"Email",    addr:"annzyx2021@163.com" },
-    { label:"Academic", addr:"y.zhou13@student.gsa.ac.uk" }
+    { label:"Email",    addr:"annzyx2021@163.com" }
   ],
   links: [
     { en:"LinkedIn",            zh:"领英",       href:"https://www.linkedin.com/",           arrow:"↗" },
-    { en:"GSA Showcase 2026",   zh:"GSA 毕业展 2026", href:"https://gsashowcase.net/yixuan-zhou-ann/", arrow:"↗" },
-    { en:"CV / PDF",            zh:"简历 / PDF", href:"assets/cv/Ann-Zhou-CV.pdf", arrow:"↓" }
+    { en:"GSA Showcase 2026",   zh:"GSA 毕业展 2026", href:"https://gsashowcase.net/yixuan-zhou-ann/", arrow:"↗" }
   ],
 
   /* 项目列表：新增项目时复制一整项即可
@@ -862,9 +854,9 @@ const DATA = {
       catEn:"Product Design · Critical Objects", catZh:"产品设计 · 批判性物件",
       title:"Phone-Centred Design",
       titleZh:"以手机为中心的设计",
-      cardEn:"Three overly convenient objects, built to question how much convenience we are willing to design for.",
-      cardZh:"三个“过度便利”的物件，用来追问我们愿意为便利设计到什么程度。",
-      quote: { en:"“What if phone use became the primary design driver for everyday objects?”", zh:"“如果让使用手机成为日常物件的首要设计驱动，会发生什么？”" },
+      cardEn:"What if phone use became the primary design driver for everyday objects?",
+      cardZh:"如果一切日常用品都以手机为中心进行设计，会发生什么？",
+      quote:null,
       body: {
         en:[
           "The project began with a confusion about design: some good designs lead to dependency — smartphones, cars — and the products built around them, which appear to answer user needs, actually reinforce addictive behaviour. I call these **overly convenient designs**.",
@@ -886,6 +878,7 @@ const DATA = {
       ],
       stages:[
         { no:"01", name:{en:"Research",zh:"调研"}, layout:"slider", slideSize:1, fit:true, items:[
+          { src:"更多图片/DP-what if封面.png", alt:"What if phone use became the primary design driver for everyday objects?", frame:"contain", ratio:"r-16x9", capEn:"", capZh:"" },
           { type:"pdf", src:"assets/phone-centred-design/research-sketch-1.pdf", poster:"assets/phone-centred-design/research-sketch-1.jpg", alt:"What if… — design directions and scenario cards", frame:"contain", ratio:"r-a4l", capEn:"What if… — design directions and scenario cards", capZh:"如果……——设计方向与情景卡片" },
           { type:"pdf", src:"assets/phone-centred-design/research-sketch-2.pdf", poster:"assets/phone-centred-design/research-sketch-2.jpg", alt:"Sketch models — phone-using moments turned into objects", frame:"contain", ratio:"r-a4l", capEn:"Sketch models — phone-using moments turned into objects", capZh:"草模——把使用手机的场景变成物件" },
           { type:"pdf", src:"assets/phone-centred-design/research-sketch-3.pdf", poster:"assets/phone-centred-design/research-sketch-3.jpg", alt:"Selected sketch models with feedback", frame:"contain", ratio:"r-a4l", capEn:"Selected sketch models and feedback", capZh:"选定的草模与反馈" },
@@ -901,13 +894,13 @@ const DATA = {
           { src:"assets/phone-centred-design/develop-lens-steps.jpg", alt:"Filtering Lens — four-step use sequence", frame:"contain", ratio:"r-3x2", capEn:"Filtering Lens — the use sequence", capZh:"过滤镜片——使用的四步动作" }
         ]},
         { no:"03", name:{en:"Final outcome",zh:"最终成果"}, layout:"grid-3", items:[
-          { src:"assets/phone-centred-design/chair-studio.png", alt:"Scrolling Chair, plywood and aluminium", frame:"contain", ratio:"r-1x1", zoom:1, tx:0, ty:0, capEn:"Scrolling Chair", capZh:"滑动座椅" },
+          { src:"更多图片/椅子_白底.png", alt:"Scrolling Chair, plywood and aluminium", frame:"contain", ratio:"r-1x1", zoom:1, tx:0, ty:0, capEn:"Scrolling Chair", capZh:"滑动座椅" },
           { src:"assets/phone-centred-design/swiping-bowl-white.png", alt:"Swiping Bowl, ceramic and metal", frame:"contain", ratio:"r-1x1", zoom:1.8, tx:-0.62, ty:1.1, capEn:"Swiping Bowl", capZh:"滑动碗" },
           { src:"assets/phone-centred-design/filtering-lens-stand.png", alt:"Filtering Lens, framed glasses and tube", frame:"contain", ratio:"r-1x1", zoom:1, tx:0, ty:0, capEn:"Filtering Lens", capZh:"过滤镜片" },
           { src:"assets/phone-centred-design/cover.jpg", alt:"Scrolling Chair in use", frame:"cover", ratio:"r-4x5", capEn:"Chair in use", capZh:"座椅使用中" },
           { src:"assets/phone-centred-design/s3i2-src.jpg", alt:"Swiping Bowl in use", frame:"cover", ratio:"r-4x5", capEn:"Bowl in use", capZh:"碗使用中" },
           { src:"assets/phone-centred-design/s3i3-src.jpg", alt:"Filtering Lens in use", frame:"cover", ratio:"r-4x5", capEn:"Lens in use", capZh:"镜片使用中" },
-          { type:"video", url:"assets/phone-centred-design/final-outcome.mp4", thumb:"assets/phone-centred-design/final-outcome-poster.jpg", alt:"Phone-Centred Design — final outcome video", frame:"cover", ratio:"r-16x9", span:3, zoom:1, tx:0, ty:0, capEn:"", capZh:"" }
+          { type:"video", url:"assets/phone-centred-design/final-outcome.mp4", thumb:"更多图片/DP-视频封面.png", alt:"Phone-Centred Design — final outcome video", frame:"cover", ratio:"r-16x9", span:3, zoom:1, tx:0, ty:0, capEn:"", capZh:"" }
         ]}
       ]
     },
@@ -943,8 +936,8 @@ const DATA = {
           { src:"assets/whats-the-matter/does-1.jpg", alt:"Design opportunities brainstorm map", frame:"contain", ratio:"r-16x9", lightbox:true, capEn:"Design opportunities — brainstorm map", capZh:"设计机会——头脑风暴图" }
         ]},
         { no:"02", name:{en:"School Policy",zh:"学校政策"}, layout:"slider", slideSize:1, fit:true, items:[
-          { src:"assets/whats-the-matter/school-policy-1.jpg", alt:"Indoor Health & Clothing Policy 2035 — parent letter, commitments and policy cover", frame:"contain", ratio:"r-a4l", lightbox:true, capEn:"School policy — parent letter, commitments and the 2035 policy", capZh:"学校政策——家长信、承诺与 2035 政策" },
-          { src:"assets/whats-the-matter/school-policy-2.jpg", alt:"Responsibilities, approved and forbidden fibres, indoor and outdoor dress requirements", frame:"contain", ratio:"r-a4l", lightbox:true, capEn:"School policy — fibres, dress and locker requirements", capZh:"学校政策——纤维、着装与储物柜要求" }
+          { src:"assets/whats-the-matter/school-policy-1.jpg", alt:"Indoor Health & Clothing Policy 2035 — parent letter, commitments and policy cover", frame:"contain", ratio:"r-a4l", frameOpen:true, lightbox:true, capEn:"School policy — parent letter, commitments and the 2035 policy", capZh:"学校政策——家长信、承诺与 2035 政策" },
+          { src:"assets/whats-the-matter/school-policy-2.jpg", alt:"Responsibilities, approved and forbidden fibres, indoor and outdoor dress requirements", frame:"contain", ratio:"r-a4l", frameOpen:true, lightbox:true, capEn:"School policy — fibres, dress and locker requirements", capZh:"学校政策——纤维、着装与储物柜要求" }
         ]},
         { no:"03", name:{en:"User journey",zh:"使用流程"}, layout:"grid-2", items:[
           { src:"assets/whats-the-matter/s2i1-src.jpg", alt:"Nine-step classroom user journey", frame:"contain", ratio:"r-4x5", capEn:"Classroom journey — nine steps from first contact to family decision", capZh:"课堂流程——从初次接触到家庭决定的九个步骤" },
@@ -1102,7 +1095,7 @@ const DATA = {
           { src:"assets/care-aware/s5i2-src.jpg", alt:"Degree-show exhibition", frame:"cover", ratio:"r-3x2", capEn:"Degree-show exhibition", capZh:"毕业展现场" },
           { type:"video", url:"assets/care-aware/file.mp4", thumb:"assets/care-aware/file-poster.jpg", alt:"Degree-show exhibition video", frame:"contain", ratio:"r-16x9", capEn:"", capZh:"" }
         ]},
-        { no:"05", name:{en:"Partners",zh:"合作伙伴"}, layout:"partners", items:[
+        { no:"05", name:{en:"Our partners",zh:"合作伙伴"}, layout:"partners", items:[
           { src:"assets/care-aware/ercc.png", alt:"ERCC partner logo", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
           { src:"assets/care-aware/halff.jpg", alt:"HALFF partner logo", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
           { src:"assets/care-aware/neighbourhood-networks.png", alt:"Neighbourhood Networks partner logo", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
@@ -1190,14 +1183,13 @@ const DATA = {
       cardZh:"GSA 冬令营项目提案：从人们在 Sauchiehall 街留下的痕迹，重新阅读格拉斯哥的城市品牌。",
       body: {
         en:[
-          "A project proposal for the GSA Winter School 2026, built on one question: how can city branding and product design reinterpret the slogan “People Make Glasgow” by revealing the physical traces of human–land interaction on Sauchiehall Street?",
-          "The brief opens with a brand analysis — the fully bespoke logo, the magenta #CF0058 and grey #928B8D palette, Proxima Nova for body text, photography made of real personal stories, and a manifesto written to be direct, ambitious and unapologetic. Then the difficult part: what local people and international students actually say about it. Pride and warmth, but also “people make Glasgow clatty”, and a slogan pasted onto a bin that ends up reading as irony.",
-          "Walking my daily route from Haldane to Sauchiehall Street, I photographed every logo I met and every mark people had left on the street — stickers, graffiti, tape holding a railing together, a scarf dropped outside a shop window. These, rather than the banners, are how people make Glasgow. The proposal folds those man-made traces back into the city’s own logo and asks how public facilities, not posters, could carry the brand."
+          "This is a project proposal for GSA winter school 2026 application:",
+          "As an international student who has lived in Glasgow for 4 years, my strongest impression of Glasgow is the striking pink colour with the slogan ‘People make Glasgow’. I researched and analysed Glasgow’s city brand, trying to understand the value and identity of Glasgow. In my interviews, I discovered that due to prejudice, stereotypes, and the gap between reality and the city’s slogan-crafted image, many people use this slogan as a way to mock Glasgow. Most of the people(from my interview) thought this city’s brand and slogan is just a campaign, not related to their lives. I think this idea contradicts the slogan “people make Glasgow,” because people are the core of the slogan.",
+          "I chose Sauchiehall Street as the concrete site to research and observe because it’s the party street, and it’s my daily route to school. I photographed the traces left by people on Sauchiehall Street, and I realised that these traces were the true proof of “people make Glasgow,” rather than the “people make Glasgow” slogan printed on nice and fine banners and posters. The traces on the land are the marks of people’s past activities, memories and stories. These traces combined people’s feelings, memories and lives with the land of Glasgow, have shaped Glasgow. So I want to discuss how city branding and product design reinterpret the slogan “People Make Glasgow” by revealing the physical traces of human–land interaction on Sauchiehall Street."
         ],
         zh:[
-          "这是 GSA Winter School 2026 的项目提案，围绕一个问题展开：城市品牌与产品设计，能否通过揭示 Sauchiehall 街上人与土地互动的物理痕迹，重新诠释“People Make Glasgow”这句标语？",
-          "提案从品牌分析开始——完全定制的字体标志、洋红 #CF0058 与灰 #928B8D 的配色、正文使用的 Proxima Nova、由真实个人故事构成的摄影，以及一个直接、雄心勃勃、不加修饰的品牌宣言。接下来是更困难的部分：本地人与国际学生究竟怎么看。既有骄傲与温暖，也有“people make Glasgow clatty”，以及把标语贴到垃圾桶上之后产生的反讽。",
-          "沿着我每天上学从 Haldane 到 Sauchiehall 街的路线，我拍下了路上遇到的每一个标志，以及人们留在街道上的每一处痕迹——贴纸、涂鸦、缠住栏杆的胶带、落在橱窗外的围巾。相比挂起的横幅，这些才是人们“做”出格拉斯哥的方式。提案把这些人为痕迹折回城市自身的标志里，并追问：承载品牌的能不能是公共设施，而不只是海报。"
+          "这是 GSA Winter School 2026 的项目提案，围绕一个问题展开：“城市品牌与产品设计是如何通过Sauchiehall 街上人与土地互动的痕迹，重新诠释’People Make Glasgow‘这句标语的？”",
+          "提案通过对格拉斯哥这座城市的品牌故事、视觉系统、品牌宣言的分析，以及本地人与国际学生对这座城市的看法，从品牌塑造的视角重新解读“People Make Glasgow”这句标语。同时，以我每天上学从 Haldane大楼走到 Sauchiehall 街的路线为例子，我拍下了人们留在街道上的每一处痕迹——贴纸、涂鸦、缠住栏杆的胶带、落在橱窗外的围巾。相比挂起的横幅标语，这些才是人们“塑造”格拉斯哥的方式。提案把这些人为痕迹加入到城市自身的标志里，并思考：比起海报与标语，这些真实的痕迹是否更加能展示人与城市之间的联系。"
         ]
       },
       stages:[
@@ -1215,8 +1207,8 @@ const DATA = {
           { src:"assets/people-make-glasgow/photo-02.jpg", alt:"Grass verge at the kerb with windblown litter", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" },
           { src:"assets/people-make-glasgow/photo-01.jpg", alt:"Sauchiehall Street at dusk with a tower crane overhead", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" }
         ]},
-        { no:"02", name:{en:"Project brief",zh:"项目 brief"}, layout:"solo", items:[
-          { type:"pdf", src:"assets/people-make-glasgow/brief-lite.pdf", poster:"assets/people-make-glasgow/pdf-cover-01.jpg", alt:"People Make Glasgow — GSA Winter School project brief", frame:"contain", ratio:"r-16x9", capEn:"Project brief — People Make Glasgow (PDF, 13 pages)", capZh:"项目 brief —— People Make Glasgow（PDF，共 13 页）" }
+        { no:"02", name:{en:"Project brief",zh:"项目提案"}, layout:"solo", items:[
+          { type:"pdf", src:"assets/people-make-glasgow/brief-lite.pdf", poster:"assets/people-make-glasgow/pdf-cover-01.jpg", alt:"People Make Glasgow — GSA Winter School project brief", frame:"contain", ratio:"r-16x9", capEn:"Project brief — People Make Glasgow (PDF, 13 pages)", capZh:"项目提案 —— People Make Glasgow（PDF，共 13 页）" }
         ]}
       ]
     }
@@ -1299,8 +1291,10 @@ const DATA = {
 
   function normBody(b){
     b=b||{en:"",zh:""};
-    b.en=Array.isArray(b.en)?b.en.map(fmt).join("<br><br>"):(b.en?fmt(b.en):"");
-    b.zh=Array.isArray(b.zh)?b.zh.map(fmt).join("<br><br>"):(b.zh?fmt(b.zh):"");
+    /* 数组是源码里的原始文本，需要 fmt 转义并转换 ** 粗体；字符串已是渲染后的 HTML，
+       直接沿用，避免本机草稿二次转义导致 <strong>/<br> 变成字面文字 */
+    b.en=Array.isArray(b.en)?b.en.map(fmt).join("<br><br>"):(b.en||"");
+    b.zh=Array.isArray(b.zh)?b.zh.map(fmt).join("<br><br>"):(b.zh||"");
     return b;
   }
   /* 单张图片归一化：容器参数（ratio/frame/cw/ch）与图片内部参数（zoom/tx/ty）相互独立 */
@@ -1776,7 +1770,7 @@ const DATA = {
     else { inner='<div class="stage-solo">'+items.map(figure).join("")+'</div>'; }
 
     var gapStyle=st.soloGap?' style="margin-top:24px;"':"";
-    var cls="stage"+(st.layout==="partners"?" stage--nolabel":"")+(st.frameless?" stage--frameless":"");
+    var cls="stage"+(st.frameless?" stage--frameless":"");
     return '<div class="'+cls+'"'+gapStyle+'>'+head+inner+'</div>';
   }
 
