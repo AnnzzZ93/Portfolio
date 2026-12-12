@@ -14,7 +14,7 @@
     "cardZh": "如果一切日常用品都以手机为中心进行设计，会发生什么？",
     "quote": null,
     "body": {
-      "en": "The project began with a confusion about design: some good designs lead to dependency — smartphones, cars — and the products built around them, which appear to answer user needs, actually reinforce addictive behaviour. I call these <strong>overly convenient designs</strong>.<br><br>The three objects are not product proposals. They are physical arguments: each one makes an invisible habit visible, and each one is comfortable enough to be tempting.",
+      "en": "‘Phone-Centred Design’ is a self-initiated design project as part of my final year at the Glasgow School of Art.<br><br>This project started from my confusion about design: some good designs can sometimes lead to dependency (like Smartphones, cars…), while some designs surrounding them, seemingly fulfilling user needs, actually reinforce addictive behaviours (like personal recommendation algorithms, bedside phone holders, etc.). I collectively call these overly convenient designs. In this project, I’ll use mobile phones as an example.<br><br>Smartphones have fundamentally changed how people live, communicate, and experience the world. They have also reshaped everyday behaviour, creating habits centred around constant connection. Many products now support and optimise smartphone-led routines, often deepening dependency without notice.<br><br>Phone-Centred Design is a critical design project that asks: What if phone use becomes the primary design driver for products? Inspired by Apple’s design language, the project redesigned everyday objects around smartphone behaviours. And create 3 overly convenient products.<br><br>By using overly convenient design as a critical lens, it creates a space for discussion and reflection—questioning how over-convenience can reinforce dependency and how we use and design products today.",
       "zh": "“以手机为中心的设计”是我格拉斯哥艺术学院毕业学年期间自主发起的一个设计项目。<br><br>该项目源于我对设计本身的困惑：一些优秀的设计有时会导致人们对它们的依赖（例如智能手机、汽车等），而围绕这些设计出现的一些产品，看似满足了用户需求，实际上却加剧了成瘾行为（例如个性化推荐算法、床头手机支架等）。我将这些过度便捷的设计统称为<strong>“过度便捷型设计”</strong>。在本项目中，我将以手机为例进行探讨。<br><br>智能手机从根本上改变了人们的生活方式、沟通方式以及体验世界的方式。它们也重塑了日常行为，催生了以持续连接为核心的习惯。如今，许多产品都在支持并优化以智能手机为中心的日常流程，往往在不知不觉中加深了用户的依赖。<br><br>“以手机为中心的设计”是一个批判性设计项目，它提出了这样一个问题：如果手机使用成为产品设计的主要驱动力，情况会怎样？受苹果设计语言的启发，该项目围绕智能手机的使用行为重新设计了日常用品，并创作了三款“过度便捷型”产品。<br><br>通过将“过度便捷型设计”作为一种批判性视角，该项目为讨论与反思创造了空间——质疑过度便捷如何加剧依赖，以及我们如今应如何使用和设计产品。"
     },
     "meta": [
@@ -265,8 +265,8 @@
     "catZh": "服务设计 · 学习系统",
     "title": "‘What’s the Matter?’",
     "titleZh": "‘What’s the Matter?’ 材料学习包",
-    "cardEn": "Set in a 2036 future world: a learning kit and a school policy that help pupils read the materials they wear every day.",
-    "cardZh": "设定在 2036 年的未来情境：一套学习工具与一份学校政策，帮助小学生读懂每天穿在身上的材料。",
+    "cardEn": "A tool kits designed specifically for children, helping them better understand fabric materials.",
+    "cardZh": "一套专为孩子们设计的材料工具包，帮助他们更好地认识织物材料。",
     "body": {
       "en": "By 2036, microplastic pollution had become a major health concern, with synthetic clothing identified as a key source of indoor airborne particles. As a model school in Scotland, Brinton Primary adopted an indoor no-synthetic-fibre policy and, with MatterLabs™, created this kit: clothing cards, a biodegradability detector, a “micro monster” detective game and a policy pack for families.<br><br>The kit turns a lifecycle reading of synthetic fabric — manufacture, dye and finish, clean, daily wear — into numbers a nine-year-old can hold, so the lesson starts from evidence rather than instruction.",
       "zh": "到 2036 年，微塑料污染已成为重要的健康议题，合成面料衣物被认定为室内空气颗粒物的主要来源之一。作为苏格兰的示范学校，Brinton 小学推行“室内无合成纤维”政策，并与 MatterLabs™ 一同做出这套工具：衣物卡片、可降解检测仪、“微塑料小怪物”侦探游戏，以及面向家庭的政策手册。<br><br>这套工具把合成面料的生命周期——生产、染整、清洁、日常穿着——转化成九岁孩子也能握住的具体数字，让课程从证据出发，而不是从说教出发。"
@@ -550,8 +550,8 @@
     "catEn": "Product Design · Tableware",
     "catZh": "产品设计 · 餐具",
     "title": "BOLL",
-    "cardEn": "Tableware for eating alone — pieces that will not sit still, and a fork that slows the meal down.",
-    "cardZh": "为独居用餐设计的餐具——不肯安分的器物，与一把让一顿饭慢下来的叉子。",
+    "cardEn": "Special tablewares for people who often eat alone",
+    "cardZh": "为长期独居者设计的特殊餐具",
     "body": {
       "en": "",
       "zh": ""
