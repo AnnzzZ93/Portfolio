@@ -892,7 +892,7 @@
         "no": "02",
         "name": {
           "en": "Curriculum",
-          "zh": "课程方案"
+          "zh": "项目调研与成果"
         },
         "layout": "solo",
         "items": [
@@ -904,7 +904,7 @@
             "frame": "contain",
             "ratio": "r-16x9",
             "capEn": "Care Aware Curriculum",
-            "capZh": "Care Aware 课程方案"
+            "capZh": "项目调研与成果"
           }
         ]
       },
@@ -912,7 +912,7 @@
         "no": "03",
         "name": {
           "en": "Website & videos",
-          "zh": "原型网站与影像"
+          "zh": "网站"
         },
         "layout": "solo",
         "items": [
@@ -923,8 +923,8 @@
             "alt": "Care Aware prototype website — QR code, features and partner sign-up",
             "frame": "contain",
             "ratio": "r-3x2",
-            "capEn": "Prototype website — scan the QR code, features and school sign-up",
-            "capZh": "原型网站——扫码进入、网站功能与学校报名"
+            "capEn": "",
+            "capZh": ""
           }
         ]
       },
@@ -945,15 +945,15 @@
             "frame": "contain",
             "ratio": "r-4x5",
             "capEn": "Caring Chef — activity journal (brochure)",
-            "capZh": "《Caring Chef》活动手册（画册）"
+            "capZh": "活动手册"
           },
           {
             "src": "assets/care-aware/s5i2-src.jpg",
             "alt": "Degree-show exhibition",
             "frame": "cover",
             "ratio": "r-3x2",
-            "capEn": "Degree-show exhibition",
-            "capZh": "毕业展现场"
+            "capEn": "exhibition",
+            "capZh": "成果展览"
           },
           {
             "type": "video",

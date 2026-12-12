@@ -394,7 +394,7 @@
   .about-bio .about-lead{font-size:29px;line-height:1.34;letter-spacing:-.4px;max-width:680px;}
   .about-bio .about-copy{margin-top:20px;max-width:680px;}
   .about-bio .about-copy p{margin-bottom:16px;color:#3A3A38;}
-  .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;margin:64px auto 0;max-width:1080px;}
+  .about-grid{display:grid;grid-template-columns:minmax(0,540px);gap:64px;margin:64px 0 0;}
   #work,#about,#cv,#contact{scroll-margin-top:84px;}
   .about-lead{font-size:34px;line-height:1.32;letter-spacing:-.6px;max-width:620px;}
   .about-copy{margin-top:24px;max-width:620px;}
@@ -416,6 +416,7 @@
   /* About 信息栏内的紧凑联系块（原独立 Contact 大区块已并入 About） */
   .about-contact-mini{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);}
   .about-contact-mini .mails{gap:34px;margin-top:2px;}
+  .about-contact-mini .mails .label{display:inline-block;margin-right:12px;}
   .about-contact-mini .mails a{font-size:15px;}
   .about-contact-mini .links{margin-top:14px;}
   .about-contact-mini .links a{padding:10px 0;font-size:11px;}
@@ -769,17 +770,6 @@
         <p class="body zh" data-eid="contact-note-zh" style="margin-top:18px;color:#767674;font-size:14px;max-width:480px;"></p>
       </div>
     </div>
-
-    <div class="cvcard" id="cv">
-      <div class="label"><span class="en">Curriculum Vitae</span><span class="zh">个人简历</span></div>
-      <dl id="cv-list"></dl>
-      <a class="btn" id="cv-link" href="assets/cv/简历-设计师.png" download="简历-设计师.png">
-        <span class="en">Download CV</span>
-        <span class="zh">下载简历</span>
-        <span class="ar">↓</span>
-      </a>
-      <div class="cap" style="margin-top:12px;"><span class="en">One page · A4 · English</span><span class="zh">单页 · A4 · 英文</span></div>
-    </div>
   </div>
 
   <div class="footer">
@@ -815,24 +805,14 @@ const DATA = {
   portrait: "assets/profile/portrait.png",
 
   facts: [
+    { kEn:"Graduate School", kZh:"毕业院校", vEn:"Glasgow School of Art", vZh:"格拉斯哥艺术学院" },
     { kEn:"Based in",   kZh:"所在地",   vEn:"Guangzhou", vZh:"广州" },
     { kEn:"Focus",      kZh:"专业领域", vEn:"Product design, service design, brand design", vZh:"产品设计，服务设计，品牌设计" }
   ],
 
-  /* 简历卡片 */
+  /* 简历文件（下载入口在「联系」里的 Download CV 一行） */
   cv: {
-    pdf: "assets/cv/简历-设计师.png",
-    rows: [
-      { kEn:"Education", kZh:"学历",
-        vEn:"Glasgow School of Art — BA (Hons) Product Design, School of Innovation & Technology, 2026",
-        vZh:"格拉斯哥艺术学院 — 产品设计 文学士（荣誉），创新与技术学院，2026" },
-      { kEn:"Practice", kZh:"实践",
-        vEn:"V&A Museum, London — volunteer<br>London Design Week — volunteer<br>GSA Winter School — studio programme<br>Canton Fair (140th) — volunteer supervisor<br>Healthcare service design — research project",
-        vZh:"伦敦 V&A 博物馆 — 志愿者<br>伦敦设计周 — 志愿者<br>GSA Winter School — 工作坊课程<br>第 140 届广交会 — 馆内志愿者督导<br>医疗服务设计 — 研究项目" },
-      { kEn:"Capabilities", kZh:"能力",
-        vEn:"Critical & speculative design · prototyping · user research · workshop facilitation · editorial layout",
-        vZh:"批判与推测设计 · 原型制作 · 用户研究 · 工作坊引导 · 版式设计" }
-    ]
+    pdf: "assets/cv/简历-设计师.png"
   },
 
   /* 联系方式 */
@@ -841,7 +821,8 @@ const DATA = {
   ],
   links: [
     { en:"LinkedIn",            zh:"领英",       href:"https://www.linkedin.com/",           arrow:"↗" },
-    { en:"GSA Showcase 2026",   zh:"GSA 毕业展 2026", href:"https://gsashowcase.net/yixuan-zhou-ann/", arrow:"↗" }
+    { en:"GSA Showcase 2026",   zh:"GSA 毕业展 2026", href:"https://gsashowcase.net/yixuan-zhou-ann/", arrow:"↗" },
+    { en:"Download CV",         zh:"下载简历",   href:"", arrow:"↓", cv:true, dl:true }
   ],
 
   /* 项目列表：新增项目时复制一整项即可
@@ -1084,15 +1065,15 @@ const DATA = {
           { type:"pdf", src:"assets/care-aware/s1i3-src.pdf", poster:"assets/care-aware/s1i3-poster.jpg", alt:"Research insight 03", frame:"contain", ratio:"r-4x5", capEn:"Insight 03 — Rights and discrimination", capZh:"调研 03 — 权利与歧视" },
           { type:"pdf", src:"assets/care-aware/s1i4-src.pdf", poster:"assets/care-aware/s1i4-poster.jpg", alt:"Research insight 04", frame:"contain", ratio:"r-4x5", capEn:"Insight 04 — LD nurse crisis", capZh:"调研 04 — 学习障碍护理人员短缺" }
         ]},
-        { no:"02", name:{en:"Curriculum",zh:"课程方案"}, layout:"solo", items:[
-          { type:"pdf", src:"assets/care-aware/s3i1-src.pdf", poster:"assets/care-aware/s3i1-poster.jpg", alt:"Care Aware Curriculum", frame:"contain", ratio:"r-16x9", capEn:"Care Aware Curriculum", capZh:"Care Aware 课程方案" }
+        { no:"02", name:{en:"Curriculum",zh:"项目调研与成果"}, layout:"solo", items:[
+          { type:"pdf", src:"assets/care-aware/s3i1-src.pdf", poster:"assets/care-aware/s3i1-poster.jpg", alt:"Care Aware Curriculum", frame:"contain", ratio:"r-16x9", capEn:"Care Aware Curriculum", capZh:"项目调研与成果" }
         ]},
-        { no:"03", name:{en:"Website & videos",zh:"原型网站与影像"}, layout:"solo", items:[
-          { type:"pdf", src:"assets/care-aware/care-aware-website.pdf", poster:"assets/care-aware/care-website-poster.jpg", alt:"Care Aware prototype website — QR code, features and partner sign-up", frame:"contain", ratio:"r-3x2", capEn:"Prototype website — scan the QR code, features and school sign-up", capZh:"原型网站——扫码进入、网站功能与学校报名" }
+        { no:"03", name:{en:"Website & videos",zh:"网站"}, layout:"solo", items:[
+          { type:"pdf", src:"assets/care-aware/care-aware-website.pdf", poster:"assets/care-aware/care-website-poster.jpg", alt:"Care Aware prototype website — QR code, features and partner sign-up", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" }
         ]},
         { no:"04", name:{en:"Final outcome",zh:"最终成果"}, layout:"outcome-duo", items:[
-          { type:"pdf", inline:true, src:"assets/care-aware/s5i1-src.pdf", poster:"assets/care-aware/s5i1-poster.jpg", alt:"Caring Chef activity journal", frame:"contain", ratio:"r-4x5", capEn:"Caring Chef — activity journal (brochure)", capZh:"《Caring Chef》活动手册（画册）" },
-          { src:"assets/care-aware/s5i2-src.jpg", alt:"Degree-show exhibition", frame:"cover", ratio:"r-3x2", capEn:"Degree-show exhibition", capZh:"毕业展现场" },
+          { type:"pdf", inline:true, src:"assets/care-aware/s5i1-src.pdf", poster:"assets/care-aware/s5i1-poster.jpg", alt:"Caring Chef activity journal", frame:"contain", ratio:"r-4x5", capEn:"Caring Chef — activity journal (brochure)", capZh:"活动手册" },
+          { src:"assets/care-aware/s5i2-src.jpg", alt:"Degree-show exhibition", frame:"cover", ratio:"r-3x2", capEn:"exhibition", capZh:"成果展览" },
           { type:"video", url:"assets/care-aware/file.mp4", thumb:"assets/care-aware/file-poster.jpg", alt:"Degree-show exhibition video", frame:"contain", ratio:"r-16x9", capEn:"", capZh:"" }
         ]},
         { no:"05", name:{en:"Our partners",zh:"合作伙伴"}, layout:"partners", items:[
@@ -1432,16 +1413,13 @@ const DATA = {
       return '<div class="fact"><span class="k en">'+esc(f.kEn)+'</span><span class="k zh">'+esc(f.kZh)+'</span><span class="v en">'+v+'</span><span class="v zh">'+vZh+'</span></div>';
     }).join("");
     document.getElementById("img-portrait").src=(SEED&&SEED.portrait)?SEED.portrait:DATA.portrait;
-    document.getElementById("cv-link").href=(SEED&&SEED.cvPdf)?SEED.cvPdf:DATA.cv.pdf;
-    document.getElementById("cv-list").innerHTML=DATA.cv.rows.map(function(r){
-      return '<dt><span class="en">'+esc(r.kEn)+'</span><span class="zh">'+esc(r.kZh)+'</span></dt><dd class="en">'+r.vEn+'</dd><dd class="zh">'+r.vZh+'</dd>';
-    }).join("");
     document.getElementById("contact-mails").innerHTML=DATA.mails.map(function(m){
       return '<div><span class="label">'+esc(m.label)+'</span><a href="mailto:'+esc(m.addr)+'">'+esc(m.addr)+'</a></div>';
     }).join("");
     var linkData=(SEED&&Array.isArray(SEED.links))?SEED.links:DATA.links;
     document.getElementById("contact-links").innerHTML=linkData.map(function(l){
-      return '<a href="'+esc(l.href)+'" target="_blank" rel="noopener"><span class="en">'+esc(l.en)+'</span><span class="zh">'+esc(l.zh)+'</span><span>'+esc(l.arrow)+'</span></a>';
+      var lh=l.cv?((SEED&&SEED.cvPdf)?SEED.cvPdf:DATA.cv.pdf):(l.href||"");
+      return '<a href="'+esc(lh)+'"'+(l.dl?' download':'')+' target="_blank" rel="noopener"><span class="en">'+esc(l.en)+'</span><span class="zh">'+esc(l.zh)+'</span><span>'+esc(l.arrow)+'</span></a>';
     }).join("");
     document.querySelectorAll('[data-eid]').forEach(function(el){
       var id=el.getAttribute('data-eid');
