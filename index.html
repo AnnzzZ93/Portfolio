@@ -96,8 +96,8 @@
   .statement .lead{max-width:560px;}
   .statement .body{margin-top:18px;max-width:540px;color:#3A3A38;}
   .facts{border-top:1px solid var(--line);}
-  .fact{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px solid var(--line);font-size:12.5px;}
-  .fact .k{color:var(--grey-2);font-size:10px;letter-spacing:.3px;padding-top:3px;white-space:nowrap;}
+  .fact{display:flex;justify-content:space-between;align-items:center;gap:20px;height:48px;padding:0;border-bottom:1px solid var(--line);font-size:12.5px;}
+  .fact .k{color:var(--grey-2);font-size:10px;letter-spacing:.3px;padding-top:0;white-space:nowrap;}
   .fact .v{text-align:right;font-weight:500;}
 
   /* section head */
@@ -398,11 +398,11 @@
   /* About 右列：Email 一行与左列“毕业院校”同一水平线，下面接链接列表 */
   .about-side{border-top:1px solid var(--line);}
   .about-side .mails{display:block;margin-top:0;}
-  .about-side .mails>div{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:11px 0;border-bottom:1px solid var(--line);}
+  .about-side .mails>div{display:flex;justify-content:space-between;align-items:center;gap:24px;height:48px;padding:0;border-bottom:1px solid var(--line);}
   .about-side .mails .label{margin-right:0;}
   .about-side .mails a{font-size:12.5px;padding-bottom:2px;}
   .about-side .links{margin-top:0;}
-  .about-side .links a{padding:12px 0;font-size:11.5px;}
+  .about-side .links a{height:48px;padding:0;font-size:11.5px;}
   .about-side .links a:first-child{border-top:0;}
   .about-side .links a.is-primary{background:var(--ink);color:#fff;border-bottom:0;margin-top:10px;padding:15px 16px;font-weight:600;}
   #work,#about,#cv,#contact{scroll-margin-top:84px;}
@@ -806,9 +806,9 @@ const DATA = {
 
   facts: [
     { kEn:"Graduate School", kZh:"毕业院校", vEn:"Glasgow School of Art", vZh:"格拉斯哥艺术学院" },
-    { kEn:"Based in",   kZh:"所在地",   vEn:"Guangzhou", vZh:"广州" },
+    { kEn:"Based in",   kZh:"所在地",   vEn:"Guangzhou, China", vZh:"广州，中国" },
     { kEn:"Focus",      kZh:"专业领域", vEn:"Product design, service design, brand design", vZh:"产品设计，服务设计，品牌设计" },
-    { kEn:"Languages",  kZh:"语言",     vEn:"Chinese (native), English (working proficiency)", vZh:"中文（母语），英文（可作为工作语言）" }
+    { kEn:"Languages",  kZh:"语言",     vEn:"Chinese (native), English (fluent)", vZh:"中文 （母语），英文 （可作为工作语言）" }
   ],
 
   /* 简历文件（下载入口在「联系」里的 Download CV 一行） */
@@ -849,7 +849,7 @@ const DATA = {
         ],
         zh:[
           "“以手机为中心的设计”是我格拉斯哥艺术学院毕业学年期间自主发起的一个设计项目。",
-          "该项目源于我对设计本身的困惑：一些优秀的设计有时会导致人们对它们的依赖（例如智能手机、汽车等），而围绕这些设计出现的一些产品，看似满足了用户需求，实际上却加剧了成瘾行为（例如个性化推荐算法、床头手机支架等）。我将这些过度便捷的设计统称为**“过度便捷型设计”**。在本项目中，我将以手机为例进行探讨。",
+          "该项目源于我对设计本身的困惑：一些优秀的设计有时会导致人们对它们的依赖 （例如智能手机、汽车等），而围绕这些设计出现的一些产品，看似满足了用户需求，实际上却加剧了成瘾行为 （例如个性化推荐算法、床头手机支架等）。我将这些过度便捷的设计统称为**“过度便捷型设计”**。在本项目中，我将以手机为例进行探讨。",
           "智能手机从根本上改变了人们的生活方式、沟通方式以及体验世界的方式。它们也重塑了日常行为，催生了以持续连接为核心的习惯。如今，许多产品都在支持并优化以智能手机为中心的日常流程，往往在不知不觉中加深了用户的依赖。",
           "“以手机为中心的设计”是一个批判性设计项目，它提出了这样一个问题：如果手机使用成为产品设计的主要驱动力，情况会怎样？受苹果设计语言的启发，该项目围绕智能手机的使用行为重新设计了日常用品，并创作了三款“过度便捷型”产品。",
           "通过将“过度便捷型设计”作为一种批判性视角，该项目为讨论与反思创造了空间——质疑过度便捷如何加剧依赖，以及我们如今应如何使用和设计产品。"
@@ -901,7 +901,7 @@ const DATA = {
         en:[
           "‘What’s the Matter’ is a learning kit to help pupils learn about materials. This project is my personal project based on the world we create in Creating Future Experience.",
           "By 2036, microplastic pollution had become a major health concern, with synthetic clothing identified as a key source of indoor airborne particles. Inhaling these non-biodegradable particles poses long-term risks to children’s respiratory health.",
-          "As a model school in Scotland, Brinton Primary(a fake primary school) adopted an indoor no-synthetic-fibre policy. Partnering with MatterLab™, the school created the ‘What’s the Matter’ learning kit, featuring material cards, a biodegradability detector, and a “micro monster” detective game to help pupils understand fabrics and make healthier material choices."
+          "As a model school in Scotland, Brinton Primary (a fake primary school) adopted an indoor no-synthetic-fibre policy. Partnering with MatterLab™, the school created the ‘What’s the Matter’ learning kit, featuring material cards, a biodegradability detector, and a “micro monster” detective game to help pupils understand fabrics and make healthier material choices."
         ],
         zh:[
           "这个项目是以MatterLabs™小组项目为背景的个人项目。",
@@ -912,7 +912,7 @@ const DATA = {
       meta:[
         { kEn:"Role",    kZh:"角色", vEn:"Concept, game design, graphic & product", vZh:"概念、游戏设计、平面与产品" },
         { kEn:"Context", kZh:"背景", vEn:"Personal project, built on the CFE future world", vZh:"个人项目，建立在 CFE 未来世界之上" },
-        { kEn:"Setting", kZh:"设定", vEn:"Brinton Primary, Scotland (fictional)", vZh:"苏格兰 Brinton 小学（虚构）" },
+        { kEn:"Setting", kZh:"设定", vEn:"Brinton Primary, Scotland (fictional)", vZh:"苏格兰 Brinton 小学 （虚构）" },
         { kEn:"Format",  kZh:"形式", vEn:"Learning kit · School policy", vZh:"学习工具 · 学校政策" }
       ],
       stages:[
@@ -945,7 +945,7 @@ const DATA = {
     {
       id:"p3", cat:"brand", year:"2026", yr:2026, team:"group",
       members:{ en:"Gregory Anderson · Yixuan Zhou (Ann) · Maryam Rashid · Mark Gillespie · Conor Quinn",
-                zh:"Gregory Anderson · 周怡萱（Ann）· Maryam Rashid · Mark Gillespie · Conor Quinn" },
+                zh:"Gregory Anderson · 周怡萱 （Ann）· Maryam Rashid · Mark Gillespie · Conor Quinn" },
       cover:"assets/matterlabs/cfe-cover.jpg", coverPos:"50% 50%",
       catEn:"Brand Design · Future Scenario", catZh:"品牌设计 · 未来情境",
       title:"MatterLabs™", titleZh:"MatterLabs™ 纤维处理实验室",
@@ -957,18 +957,20 @@ const DATA = {
           "In 2035, the climate crisis reached a critical tipping point, triggering widespread global restructuring and the strict enforcement of the Polluter Pays Principle. This shift led to a dramatic reduction in material extraction, petrochemical manufacturing, and exploitative labour practices, compelling industries to account for the environmental and social costs embedded within global production systems.",
           "As these systemic changes unfolded, society began to confront the toxic material cultures that had long underpinned consumerism and industrial growth. Efforts toward ecological repair became inseparable from broader attempts to restore relationships with land, reconfigure material circulation, and reshape collective attitudes toward consumption and responsibility.",
           "However, despite these transformations, harmful substances remain embedded in everyday life, from synthetic fibres shedding microplastics to toxic dyes and chemical residues persisting within products and environments. This raises a central question: how can society address the long-term legacy of contamination already woven into modern material culture?",
-          "In response, the team behind MatterLabs™ emerged to confront the consequences of historic manufacturing practices through a series of remediation technologies and treatment processes. Their work enables society to continue using existing materials and products while actively reducing their environmental and biological harm."
+          "In response, the team behind MatterLabs™ emerged to confront the consequences of historic manufacturing practices through a series of remediation technologies and treatment processes. Their work enables society to continue using existing materials and products while actively reducing their environmental and biological harm.",
+          "This is a group collaborative project, and all final outputs were completed by the group members. My main contributions were preliminary research, exhibition visuals, and the design of posters, packages and other brand materials."
         ],
         zh:[
-          "在我们的合作项目 Creating Future Experience 中，我们采用了一种以研究为导向的迭代方法，围绕“行星健康：公民”（Planetary Health: Civic）这一主题，为格拉斯哥高级研究中心（Advanced Research Centre）的展览开发了这个设计方案。为了给项目提供背景，我们基于当前的发展趋势以及合理的环境和社会政治变迁，构建了一个未来叙事。",
-          "2035年，气候危机达到了一个关键的临界点，引发了全球范围内的广泛重组，并严格实施了“污染者付费原则”（Polluter Pays Principle）。这一转变导致原材料开采、石化产品生产以及剥削性劳工实践大幅减少，迫使各行业正视全球生产体系中潜藏的环境与社会成本。",
+          "在我们的合作项目 Creating Future Experience 中，我们采用了一种以研究为导向的迭代方法，围绕“行星健康：公民” （Planetary Health: Civic） 这一主题，为格拉斯哥高级研究中心 （Advanced Research Centre） 的展览开发了这个设计方案。为了给项目提供背景，我们基于当前的发展趋势以及合理的环境和社会政治变迁，构建了一个未来叙事。",
+          "2035年，气候危机达到了一个关键的临界点，引发了全球范围内的广泛重组，并严格实施了“污染者付费原则” （Polluter Pays Principle）。这一转变导致原材料开采、石化产品生产以及剥削性劳工实践大幅减少，迫使各行业正视全球生产体系中潜藏的环境与社会成本。",
           "随着这些系统性变革的推进，社会开始直面长期以来支撑消费主义和工业增长的有毒物质文化。生态修复的努力与更广泛的行动密不可分——这些行动旨在重建人与土地的关系、重构物质的循环方式，并重塑公众对消费和责任的集体态度。",
           "然而，尽管发生了这些转变，有害物质依然深植于日常生活之中：从释放微纤维的合成纤维，到残留在产品和环境中的有毒染料及化学残留物。这引出了一个核心问题：社会应如何应对已然融入现代物质文化的长期污染遗留问题？",
-          "为应对这一挑战，MatterLabs™ 团队应运而生，他们通过一系列修复技术和处理工艺，致力于解决历史制造实践所带来的后果。他们的工作使社会在继续使用现有材料和产品的同时，能够积极降低其对环境及生物健康的危害。"
+          "为应对这一挑战，MatterLabs™ 团队应运而生，他们通过一系列修复技术和处理工艺，致力于解决历史制造实践所带来的后果。他们的工作使社会在继续使用现有材料和产品的同时，能够积极降低其对环境及生物健康的危害。",
+          "这是一个小组合作项目，最终产出均为小组成员共同完成。我在其中主要的贡献是前期调研、展览视觉、海报与品牌物料设计。"
         ]
       },
       meta:[
-        { kEn:"Team",    kZh:"团队", vEn:"Gregory Anderson, Yixuan Zhou (Ann), Kexin Zou, Maryam Rashid, Mark Gillespie, Conor Quinn", vZh:"Gregory Anderson、Yixuan Zhou（Ann）、Kexin Zou、Maryam Rashid、Mark Gillespie、Conor Quinn" },
+        { kEn:"Team",    kZh:"团队", vEn:"Gregory Anderson, Yixuan Zhou (Ann), Kexin Zou, Maryam Rashid, Mark Gillespie, Conor Quinn", vZh:"Gregory Anderson、Yixuan Zhou （Ann）、Kexin Zou、Maryam Rashid、Mark Gillespie、Conor Quinn" },
         { kEn:"Context", kZh:"背景", vEn:"Creating Future Experience · Planetary Health: Civic", vZh:"创造未来体验 · 行星健康：公民" },
         { kEn:"Output",  kZh:"产出", vEn:"Identity, packaging, exhibit, facility mock-up", vZh:"品牌识别、包装、展览、装置模型" },
         { kEn:"Venue",   kZh:"场地", vEn:"Advanced Research Centre, Glasgow", vZh:"格拉斯哥高级研究中心" }
@@ -978,8 +980,8 @@ const DATA = {
           { src:"assets/matterlabs/s1i1-src.jpg", alt:"MatterLabs exhibit at the Advanced Research Centre", frame:"cover", ratio:"r-3x2", capEn:"Installation view — treated products, sample trays and the project’s data wall", capZh:"展出现场——处理后的产品、样品托盘与数据墙" }
         ]},
         { layout:"grid-2", items:[
-          { src:"assets/matterlabs/cover.jpg", alt:"MatterLabs treatment facility and material samples", frame:"cover", ratio:"r-4x3", capEn:"Treatment facility and material samples", capZh:"修复装置与材料样本" },
-          { src:"assets/matterlabs/exhibition-detail.jpg", alt:"A polyester T-shirt undergoing neutralisation", frame:"cover", ratio:"r-4x3", zoom:1, tx:0, ty:0, capEn:"Neutralisation — polyester T-shirt inside the facility", capZh:"中和处理——装置内的聚酯 T 恤" }
+          { src:"assets/matterlabs/cover.jpg", alt:"MatterLabs treatment facility and material samples", frame:"cover", ratio:"r-4x3", capEn:"FUTURE WORLDS EXHIBIT - TREATEMENT, Display of Matter Labs Treatment Facility and Samples", capZh:"纤维处理装置与织物样本" },
+          { src:"assets/matterlabs/exhibition-detail.jpg", alt:"A polyester T-shirt undergoing neutralisation", frame:"cover", ratio:"r-4x3", zoom:1, tx:0, ty:0, capEn:"MatterLabs™  Brand Visual", capZh:"MatterLabs™ 品牌视觉" }
         ]}
       ]
     },
@@ -1041,7 +1043,7 @@ const DATA = {
     {
       id:"p5", cat:"service", year:"2023", yr:2023, team:"group",
       members:{ en:"Ann (YiXuan) Zhou · Gregory Anderson · Georgiana Carrington · LiMa Zhao",
-                zh:"周怡萱（Ann）· Gregory Anderson · Georgiana Carrington · LiMa Zhao" },
+                zh:"周怡萱 （Ann）· Gregory Anderson · Georgiana Carrington · LiMa Zhao" },
       cover:"assets/care-aware/cover.png",
       catEn:"Service Design", catZh:"服务设计",
       title:"Care Aware",
@@ -1061,7 +1063,7 @@ const DATA = {
         ]
       },
       meta:[
-        { kEn:"Team",    kZh:"团队", vEn:"Ann (YiXuan) Zhou, Gregory Anderson, Georgiana Carrington, LiMa Zhao", vZh:"周奕璇（Ann）、Gregory Anderson、Georgiana Carrington、LiMa Zhao" },
+        { kEn:"Team",    kZh:"团队", vEn:"Ann (YiXuan) Zhou, Gregory Anderson, Georgiana Carrington, LiMa Zhao", vZh:"周奕璇 （Ann）、Gregory Anderson、Georgiana Carrington、LiMa Zhao" },
         { kEn:"Context", kZh:"背景", vEn:"Group project, with North Ayrshire Health and Social Care Partnership", vZh:"小组作业，合作方：北艾尔郡健康与社会照料伙伴关系" },
         { kEn:"Setting", kZh:"设定", vEn:"School transition · Young carers", vZh:"学校过渡阶段 · 青年照料者" },
         { kEn:"Output",  kZh:"产出", vEn:"Prototype website · Activity journal · Exhibition", vZh:"原型网站 · 活动手册 · 展览" }
@@ -1096,7 +1098,7 @@ const DATA = {
     {
       id:"p6", cat:"brand", year:"2026", yr:2026, team:"group",
       members:{ en:"Yixuan Zhou (Ann) · Paola · Bruce Jian · Clarisse · Loris · Robin",
-                zh:"周怡萱（Ann）· Paola · Bruce Jian · Clarisse · Loris · Robin" },
+                zh:"周怡萱 （Ann）· Paola · Bruce Jian · Clarisse · Loris · Robin" },
       cover:"assets/st-laurence-church/bulletin-cover.jpg",
       catEn:"Brand Design · Community Space", catZh:"品牌设计 · 社区空间",
       title:"Rebirth: St. Laurence Church", titleZh:"圣劳伦斯教堂改造",
@@ -1173,7 +1175,7 @@ const DATA = {
       body: {
         en:[
           "This is a project proposal for GSA winter school 2026 application:",
-          "As an international student who has lived in Glasgow for 4 years, my strongest impression of Glasgow is the striking pink colour with the slogan ‘People make Glasgow’. I researched and analysed Glasgow’s city brand, trying to understand the value and identity of Glasgow. In my interviews, I discovered that due to prejudice, stereotypes, and the gap between reality and the city’s slogan-crafted image, many people use this slogan as a way to mock Glasgow. Most of the people(from my interview) thought this city’s brand and slogan is just a campaign, not related to their lives. I think this idea contradicts the slogan “people make Glasgow,” because people are the core of the slogan.",
+          "As an international student who has lived in Glasgow for 4 years, my strongest impression of Glasgow is the striking pink colour with the slogan ‘People make Glasgow’. I researched and analysed Glasgow’s city brand, trying to understand the value and identity of Glasgow. In my interviews, I discovered that due to prejudice, stereotypes, and the gap between reality and the city’s slogan-crafted image, many people use this slogan as a way to mock Glasgow. Most of the people (from my interview) thought this city’s brand and slogan is just a campaign, not related to their lives. I think this idea contradicts the slogan “people make Glasgow,” because people are the core of the slogan.",
           "I chose Sauchiehall Street as the concrete site to research and observe because it’s the party street, and it’s my daily route to school. I photographed the traces left by people on Sauchiehall Street, and I realised that these traces were the true proof of “people make Glasgow,” rather than the “people make Glasgow” slogan printed on nice and fine banners and posters. The traces on the land are the marks of people’s past activities, memories and stories. These traces combined people’s feelings, memories and lives with the land of Glasgow, have shaped Glasgow. So I want to discuss how city branding and product design reinterpret the slogan “People Make Glasgow” by revealing the physical traces of human–land interaction on Sauchiehall Street."
         ],
         zh:[
@@ -1197,7 +1199,7 @@ const DATA = {
           { src:"assets/people-make-glasgow/photo-01.jpg", alt:"Sauchiehall Street at dusk with a tower crane overhead", frame:"contain", ratio:"r-3x2", capEn:"", capZh:"" }
         ]},
         { no:"02", name:{en:"Project brief",zh:"项目提案"}, layout:"solo", items:[
-          { type:"pdf", src:"assets/people-make-glasgow/brief-lite.pdf", poster:"assets/people-make-glasgow/pdf-cover-01.jpg", alt:"People Make Glasgow — GSA Winter School project brief", frame:"contain", ratio:"r-16x9", capEn:"Project brief — People Make Glasgow (PDF, 13 pages)", capZh:"项目提案 —— People Make Glasgow（PDF，共 13 页）" }
+          { type:"pdf", src:"assets/people-make-glasgow/brief-lite.pdf", poster:"assets/people-make-glasgow/pdf-cover-01.jpg", alt:"People Make Glasgow — GSA Winter School project brief", frame:"contain", ratio:"r-16x9", capEn:"Project brief — People Make Glasgow (PDF, 13 pages)", capZh:"项目提案 —— People Make Glasgow （PDF，共 13 页）" }
         ]}
       ]
     }
@@ -2262,7 +2264,7 @@ const DATA = {
         if(pPicker) pPicker.click();
       } else if(act==='set-pdf'){
         var pp=btn.getAttribute('data-ptr');
-        var pu=prompt('粘贴 PDF 直链地址（托管在服务器上的 .pdf 文件），留空可清空',''); if(pu===null) return;
+        var pu=prompt('粘贴 PDF 直链地址 （托管在服务器上的 .pdf 文件），留空可清空',''); if(pu===null) return;
         var clean=pu.trim();
         setPtr(pp+'.src',clean); setPtr(pp+'.localPdf',''); saveProjects(); renderAll();
         if(clean) makePdfPoster(pp,clean);
@@ -2285,7 +2287,7 @@ const DATA = {
         commitImgEdit(ib,{zoom:1,tx:0,ty:0});
       } else if(act==='set-video'){
         var vptr=btn.getAttribute('data-ptr');
-        var v=prompt('粘贴视频链接（YouTube / Vimeo 等），留空可清空',''); if(v===null) return;
+        var v=prompt('粘贴视频链接 （YouTube / Vimeo 等），留空可清空',''); if(v===null) return;
         setPtr(vptr+'.url', v.trim()); setPtr(vptr+'.thumb', ''); saveProjects(); renderAll();
       } else if(act==='move-item'){
         var mo=parentItem(btn.getAttribute('data-ptr'));
@@ -2731,7 +2733,7 @@ const DATA = {
       saveProjects(); renderAll();
       setTimeout(function(){ grabPoster(key,ptr); },400);
     }).catch(function(){
-      alert('这个视频没能保存到浏览器本地存储（可能超出配额）。请改用「视频直链」。');
+      alert('这个视频没能保存到浏览器本地存储 （可能超出配额）。请改用「视频直链」。');
     });
     vPicker.value='';
   });
@@ -2749,7 +2751,7 @@ const DATA = {
       if(!blobUrls['pdf:'+key]) blobUrls['pdf:'+key]=URL.createObjectURL(file);
       makePdfPoster(ptr,blobUrls['pdf:'+key]);
     }).catch(function(){
-      alert('这个 PDF 没能保存到浏览器本地存储（可能超出配额）。请改用「PDF 直链」。');
+      alert('这个 PDF 没能保存到浏览器本地存储 （可能超出配额）。请改用「PDF 直链」。');
     });
     pPicker.value='';
   });
