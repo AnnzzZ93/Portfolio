@@ -394,7 +394,17 @@
   .about-bio .about-lead{font-size:29px;line-height:1.34;letter-spacing:-.4px;max-width:680px;}
   .about-bio .about-copy{margin-top:20px;max-width:680px;}
   .about-bio .about-copy p{margin-bottom:16px;color:#3A3A38;}
-  .about-grid{display:grid;grid-template-columns:minmax(0,540px);gap:64px;margin:64px 0 0;}
+  .about-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;margin:64px auto 0;max-width:1080px;align-items:start;}
+  /* About 右列：Email 一行与左列“毕业院校”同一水平线，下面接链接列表 */
+  .about-side{border-top:1px solid var(--line);}
+  .about-side .mails{display:block;margin-top:0;}
+  .about-side .mails>div{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:11px 0;border-bottom:1px solid var(--line);}
+  .about-side .mails .label{margin-right:0;}
+  .about-side .mails a{font-size:12.5px;padding-bottom:2px;}
+  .about-side .links{margin-top:0;}
+  .about-side .links a{padding:12px 0;font-size:11.5px;}
+  .about-side .links a:first-child{border-top:0;}
+  .about-side .links a.is-primary{background:var(--ink);color:#fff;border-bottom:0;margin-top:10px;padding:15px 16px;font-weight:600;}
   #work,#about,#cv,#contact{scroll-margin-top:84px;}
   .about-lead{font-size:34px;line-height:1.32;letter-spacing:-.6px;max-width:620px;}
   .about-copy{margin-top:24px;max-width:620px;}
@@ -603,7 +613,7 @@
     .index{grid-template-columns:repeat(2,1fr);gap:26px 18px;}
     .qband{padding:24px 22px;}
     .qband p{font-size:23px;}
-    .about-grid{grid-template-columns:1fr;gap:34px;}
+    .about-grid{grid-template-columns:minmax(0,640px);gap:34px;}
     .about-lead{font-size:27px;}
     .entry{padding-top:44px;margin-top:44px;}
     .e-head{grid-template-columns:1fr;row-gap:8px;}
@@ -752,23 +762,13 @@
   </div>
 
   <div class="about-grid">
-    <div>
+    <div class="about-facts-col">
       <div class="facts" id="hero-facts"></div>
-      <div class="about-facts">
-        <div>
-          <div class="label" style="margin-bottom:8px;"><span class="en">Languages</span><span class="zh">语言</span></div>
-          <div style="font-size:13.5px;color:#3A3A38;line-height:1.7;" class="en" data-eid="about-lang-en">Chinese (native)<br>English (fluent)</div>
-          <div style="font-size:13.5px;color:#3A3A38;line-height:1.7;" class="zh" data-eid="about-lang-zh">中文（母语）<br>英文（可作为工作语言）</div>
-        </div>
-      </div>
+    </div>
 
-      <div class="about-contact-mini" id="contact">
-        <div class="label" style="margin-bottom:14px;"><span class="en">Contact</span><span class="zh">联系</span></div>
-        <div class="mails" id="contact-mails"></div>
-        <div class="links" id="contact-links" style="margin-top:16px;"></div>
-        <p class="body en" data-eid="contact-note-en" style="margin-top:18px;color:#767674;font-size:14px;max-width:480px;"></p>
-        <p class="body zh" data-eid="contact-note-zh" style="margin-top:18px;color:#767674;font-size:14px;max-width:480px;"></p>
-      </div>
+    <div class="about-side" id="contact">
+      <div class="mails" id="contact-mails"></div>
+      <div class="links" id="contact-links"></div>
     </div>
   </div>
 
@@ -807,7 +807,8 @@ const DATA = {
   facts: [
     { kEn:"Graduate School", kZh:"毕业院校", vEn:"Glasgow School of Art", vZh:"格拉斯哥艺术学院" },
     { kEn:"Based in",   kZh:"所在地",   vEn:"Guangzhou", vZh:"广州" },
-    { kEn:"Focus",      kZh:"专业领域", vEn:"Product design, service design, brand design", vZh:"产品设计，服务设计，品牌设计" }
+    { kEn:"Focus",      kZh:"专业领域", vEn:"Product design, service design, brand design", vZh:"产品设计，服务设计，品牌设计" },
+    { kEn:"Languages",  kZh:"语言",     vEn:"Chinese (native), English (working proficiency)", vZh:"中文（母语），英文（可作为工作语言）" }
   ],
 
   /* 简历文件（下载入口在「联系」里的 Download CV 一行） */
@@ -1419,7 +1420,7 @@ const DATA = {
     var linkData=(SEED&&Array.isArray(SEED.links))?SEED.links:DATA.links;
     document.getElementById("contact-links").innerHTML=linkData.map(function(l){
       var lh=l.cv?((SEED&&SEED.cvPdf)?SEED.cvPdf:DATA.cv.pdf):(l.href||"");
-      return '<a href="'+esc(lh)+'"'+(l.dl?' download':'')+' target="_blank" rel="noopener"><span class="en">'+esc(l.en)+'</span><span class="zh">'+esc(l.zh)+'</span><span>'+esc(l.arrow)+'</span></a>';
+      return '<a class="'+(l.dl?'is-primary':'')+'" href="'+esc(lh)+'"'+(l.dl?' download':'')+' target="_blank" rel="noopener"><span class="en">'+esc(l.en)+'</span><span class="zh">'+esc(l.zh)+'</span><span>'+esc(l.arrow)+'</span></a>';
     }).join("");
     document.querySelectorAll('[data-eid]').forEach(function(el){
       var id=el.getAttribute('data-eid');
