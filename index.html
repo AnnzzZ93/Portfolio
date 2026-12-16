@@ -166,6 +166,7 @@
   .r-3x2{--ar:1.5;aspect-ratio:3/2;}
   .r-4x3{--ar:1.3333;aspect-ratio:4/3;}
   .r-4x5{--ar:0.8;aspect-ratio:4/5;}
+  .r-3x4{--ar:0.75;aspect-ratio:3/4;}
   .r-1x1{--ar:1;aspect-ratio:1/1;}
   .r-a4l{--ar:1.4142;aspect-ratio:1.414/1;}
 
@@ -203,6 +204,9 @@
   .m-wall .frame,.m-wall .frame--free{aspect-ratio:3/2;background:#fff;}
   .m-wall .cap{margin-top:6px;font-size:10px;letter-spacing:.2px;line-height:1.45;}
   .m-wall .rs-handle{width:16px;height:16px;}
+  /* ---- Photo wall（竖图 3:4）：沿用四列照片墙，等宽等高竖图；图注小字左对齐 ---- */
+  .m-wall--portrait .frame,.m-wall--portrait .frame--free{aspect-ratio:3/4;background:#fff;}
+  .m-wall--portrait .cap{text-align:left;}
 
   /* ---- 内嵌视频播放器 ---- */
   .vid-el{display:block;width:100%;height:100%;object-fit:contain;background:#141412;}
@@ -707,15 +711,15 @@
       <div class="label" style="margin-bottom:12px;"><span class="en">Selected Work</span><span class="zh">精选作品</span></div>
       <h2 class="h-sec"><span class="en">Work</span><span class="zh">作品</span></h2>
     </div>
-    <div class="sec-note"><span id="work-count">04</span> <span class="en">projects · 4 categories</span><span class="zh">个项目 · 4 个类别</span></div>
+    <div class="sec-note"><span id="work-count">08</span> <span class="en">projects · 4 categories</span><span class="zh">个项目 · 4 个类别</span></div>
   </div>
 
   <div class="filters" role="group" aria-label="Filter projects by category">
-    <button class="chip on" type="button" data-filter="all"><span class="en">All work</span><span class="zh">全部作品</span><b data-count="all">04</b></button>
+    <button class="chip on" type="button" data-filter="all"><span class="en">All work</span><span class="zh">全部作品</span><b data-count="all">08</b></button>
     <button class="chip" type="button" data-filter="product"><span class="en">Product Design</span><span class="zh">产品设计</span><b data-count="product">02</b></button>
-    <button class="chip" type="button" data-filter="service"><span class="en">Service Design</span><span class="zh">服务设计</span><b data-count="service">01</b></button>
-    <button class="chip" type="button" data-filter="brand"><span class="en">Brand Design</span><span class="zh">品牌设计</span><b data-count="brand">01</b></button>
-    <button class="chip" type="button" data-filter="other"><span class="en">Other</span><span class="zh">其他</span><b data-count="other">00</b></button>
+    <button class="chip" type="button" data-filter="service"><span class="en">Service Design</span><span class="zh">服务设计</span><b data-count="service">02</b></button>
+    <button class="chip" type="button" data-filter="brand"><span class="en">Brand Design</span><span class="zh">品牌设计</span><b data-count="brand">02</b></button>
+    <button class="chip" type="button" data-filter="other"><span class="en">Other</span><span class="zh">其他</span><b data-count="other">02</b></button>
   </div>
 
   <!-- ===== PROJECT INDEX（由 DATA.projects 渲染） ===== -->
@@ -1202,6 +1206,21 @@ const DATA = {
           { type:"pdf", src:"assets/people-make-glasgow/brief-lite.pdf", poster:"assets/people-make-glasgow/pdf-cover-01.jpg", alt:"People Make Glasgow — GSA Winter School project brief", frame:"contain", ratio:"r-16x9", capEn:"Project brief — People Make Glasgow (PDF, 13 pages)", capZh:"项目提案 —— People Make Glasgow （PDF，共 13 页）" }
         ]}
       ]
+    },
+    {
+      id:"p8", cat:"other", year:"", yr:2026, team:"individual",
+      cover:"更多图片/产品图/IMG_9036_产品图.png",
+      catEn:"Other · Ceramic Practice", catZh:"其他 · 陶艺实践",
+      title:"Ceramic Work", titleZh:"陶艺作品",
+      cardEn:"A collection of ceramic works", cardZh:"陶艺作品合集",
+      body:{ en:[], zh:[] },
+      stages:[
+        { layout:"wall-portrait", items:[
+          { src:"更多图片/产品图/IMG_9034_产品图.png", alt:"Wave-edged red clay plate with dark speckled mid-fire glaze", frame:"contain", ratio:"r-3x4", capEn:"2025  Mid-fire special glaze · red clay plate", capZh:"2025  中温特殊釉 红陶泥盘子" },
+          { src:"更多图片/产品图/IMG_9036_产品图.png", alt:"Wood-fired handmade ceramic cup", frame:"contain", ratio:"r-3x4", capEn:"2025  Wood-fired · cup", capZh:"2025  柴烧 杯子" },
+          { src:"更多图片/产品图/IMG_9043_产品图.png", alt:"Red clay plate with two handles and hand-painted birds in mid-fire clear glaze", frame:"contain", ratio:"r-3x4", capEn:"2025  Mid-fire clear glaze · red clay plate", capZh:"2025 中温透明釉 红陶泥盘子" }
+        ]}
+      ]
     }
   ]
 };
@@ -1297,7 +1316,7 @@ const DATA = {
     return it;
   }
   function normProject(p){
-    p.cat=p.cat||"product"; p.year=p.year||"2026";
+    p.cat=p.cat||"product"; if(p.year==null) p.year="2026";
     p.yr=Number.isFinite(+p.yr)?+p.yr:(parseInt(p.year,10)||2026);
     p.team=p.team==="group"?"group":"individual";
     p.catEn=p.catEn||""; p.catZh=p.catZh||""; p.title=p.title||"Untitled";
@@ -1392,7 +1411,7 @@ const DATA = {
   }
   function blankStage(){ return {no:"01",name:{en:"Overview",zh:"概览"},layout:"solo",items:[blankItem("solo")]}; }
   function blankItem(layout){
-    var ratio=layout==="grid-3"?"r-1x1":((layout==="solo"||layout==="wall")?"r-3x2":"r-4x3");
+    var ratio=layout==="grid-3"?"r-1x1":((layout==="solo"||layout==="wall")?"r-3x2":(layout==="wall-portrait"?"r-3x4":"r-4x3"));
     return {src:PLACEHOLDER,alt:"",frame:"contain",ratio:ratio,zoom:1,tx:0,ty:0,capEn:"",capZh:""};
   }
 
@@ -1402,6 +1421,7 @@ const DATA = {
     if(layout==="grid-3") return "r-1x1";
     if(layout==="partners") return "r-3x2";
     if(layout==="solo"||layout==="wall") return "r-3x2";
+    if(layout==="wall-portrait") return "r-3x4";
     return "r-4x3";
   }
   function applyAutoFit(st){
@@ -1443,7 +1463,7 @@ const DATA = {
     document.getElementById("index").innerHTML=state.projects.map(function(p,pi){
       return '<a class="card" href="#'+p.id+'" data-cat="'+esc(p.cat)+'">'+
         '<div class="frame"><img src="'+esc(p.cover||PLACEHOLDER)+'" alt="'+esc(p.title)+'"'+(p.coverPos?' style="object-position:'+esc(p.coverPos)+'"':'')+'></div>'+
-        '<div class="card-meta"><span class="en">'+esc(p.year)+'-'+(p.team==="group"?"Group":"Individual")+'</span><span class="zh">'+esc(p.year)+(p.team==="group"?"-小组":"-个人")+'</span>'+
+        '<div class="card-meta"><span class="en">'+(p.year?esc(p.year)+'-':'')+(p.team==="group"?"Group":"Individual")+'</span><span class="zh">'+(p.year?esc(p.year)+'-':'')+(p.team==="group"?"小组":"个人")+'</span>'+
           '<span class="en">'+esc(catLabel(p.cat,"en"))+'</span><span class="zh">'+esc(catLabel(p.cat,"zh"))+'</span></div>'+
         '<div class="card-t">'+
           (p.titleZh
@@ -1493,7 +1513,7 @@ const DATA = {
   }
 
   function stageControls(pi,si,st){
-    var layouts=[["solo","单列"],["grid-2","两列横排"],["grid-3","三列横排"],["wall","照片墙"],["partners","合作伙伴"],["slider","双图轮播"],["slider-grid","相册+网格"],["pdf-row","PDF并排"],["product","产品页"]];
+    var layouts=[["solo","单列"],["grid-2","两列横排"],["grid-3","三列横排"],["wall","照片墙"],["wall-portrait","照片墙·竖图"],["partners","合作伙伴"],["slider","双图轮播"],["slider-grid","相册+网格"],["pdf-row","PDF并排"],["product","产品页"]];
     var opts=layouts.map(function(l){return '<option value="'+l[0]+'"'+(st.layout===l[0]?' selected':'')+'>'+l[1]+'</option>';}).join("");
     return '<div class="pm-bar pm-stage">'+
       '<select class="pm-select" data-act="set-layout" data-pi="'+pi+'" data-si="'+si+'">'+opts+'</select>'+
@@ -1567,7 +1587,8 @@ const DATA = {
 
   function renderStage(pi,si,st){
     var items=st.items||[];
-    var head=(st.no||st.name)?'<div class="stage-h">'+
+    var hasHead=!!(st.no||(st.name&&(st.name.en||st.name.zh)));
+    var head=hasHead?'<div class="stage-h">'+
       '<span class="stage-name"><span class="en" data-ptr="projects.'+pi+'.stages['+si+'].name.en">'+esc(st.name?st.name.en:"")+'</span><span class="zh" data-ptr="projects.'+pi+'.stages['+si+'].name.zh">'+esc(st.name?st.name.zh:"")+'</span></span>'+
       stageControls(pi,si,st)+'</div>':'<div class="stage-h">'+stageControls(pi,si,st)+'</div>';
 
@@ -1644,6 +1665,7 @@ const DATA = {
     } else if(st.layout==="grid-2"){ inner='<div class="m-grid m-grid--2">'+items.map(figure).join("")+'</div>'; }
     else if(st.layout==="grid-3"){ inner='<div class="m-grid m-grid--3">'+items.map(figure).join("")+'</div>'; }
     else if(st.layout==="wall"){ inner='<div class="m-wall">'+items.map(figure).join("")+'</div>'; }
+    else if(st.layout==="wall-portrait"){ inner='<div class="m-wall m-wall--portrait">'+items.map(figure).join("")+'</div>'; }
     else if(st.layout==="partners"){ inner='<div class="m-partners">'+items.map(figure).join("")+'</div>'; }
     else if(st.layout==="slider-grid"){
       var sgItems=st.sliderItems||[];
@@ -1758,7 +1780,7 @@ const DATA = {
     else { inner='<div class="stage-solo">'+items.map(figure).join("")+'</div>'; }
 
     var gapStyle=st.soloGap?' style="margin-top:24px;"':"";
-    var cls="stage"+(st.frameless?" stage--frameless":"");
+    var cls="stage"+(st.frameless?" stage--frameless":"")+(hasHead?"":" stage--nolabel");
     return '<div class="'+cls+'"'+gapStyle+'>'+head+inner+'</div>';
   }
 
